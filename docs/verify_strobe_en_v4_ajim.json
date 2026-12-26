@@ -1,0 +1,1046 @@
+{
+  "ok": true,
+  "checks_total": 203,
+  "checks_passed": 203,
+  "failures": [],
+  "artifacts": {
+    "strobe": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\STROBE_checklist_en_v4_AJIM.md",
+      "bytes": 17195,
+      "sha256": "2cc0b5cb317e82d587bdf333fa874859c53c55328e4a5b8d0c739c7798e52906",
+      "lines": 77
+    },
+    "s1": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Supplementary_Table_S1_data_screening_flow_en_v1_AJIM.md",
+      "bytes": 6641,
+      "sha256": "2cbf7589bc5a3a6becd290b59f40b12227e44cec0b446107c7e2c36c4eb12a3f",
+      "lines": 43
+    },
+    "manuscript_sha256": "a742030ca619412689ab6caf1cdbaea65a1df09889f9e17cfc444c8b0d3bfa23",
+    "title_page_sha256": "e8afdd7188c271b001fb51e25e77d898e5848e5e5373b51addeb68a8e71fa8d4"
+  },
+  "status_counts": {
+    "Reported": 29,
+    "Partial": 0,
+    "Not applicable": 5,
+    "Other": 0
+  },
+  "failed_checks": [],
+  "all_checks": [
+    {
+      "check": "manuscript_sha256",
+      "ok": true,
+      "detail": "a742030ca619412689ab6caf1cdbaea65a1df09889f9e17cfc444c8b0d3bfa23"
+    },
+    {
+      "check": "title_page_sha256",
+      "ok": true,
+      "detail": "e8afdd7188c271b001fb51e25e77d898e5848e5e5373b51addeb68a8e71fa8d4"
+    },
+    {
+      "check": "manuscript_line_count",
+      "ok": true,
+      "detail": "272"
+    },
+    {
+      "check": "title_page_line_count",
+      "ok": true,
+      "detail": "37"
+    },
+    {
+      "check": "strobe_row_count",
+      "ok": true,
+      "detail": "34"
+    },
+    {
+      "check": "strobe_ids_and_order",
+      "ok": true,
+      "detail": "['1a', '1b', '2', '3', '4', '5', '6a', '6b', '7', '8', '9', '10', '11', '12a', '12b', '12c', '12d', '12e', '13a', '13b', '13c', '14a', '14b', '14c', '15', '16a', '16b', '16c', '17', '18', '19', '20', '21', '22']"
+    },
+    {
+      "check": "strobe_every_row_5_cols",
+      "ok": true,
+      "detail": "[5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]"
+    },
+    {
+      "check": "status_counts",
+      "ok": true,
+      "detail": "{'Reported': 29, 'Partial': 0, 'Not applicable': 5, 'Other': 0}"
+    },
+    {
+      "check": "item_1a_reported",
+      "ok": true,
+      "detail": "Reported"
+    },
+    {
+      "check": "na_items_exact",
+      "ok": true,
+      "detail": "['6b', '12b', '12d', '14c', '16c']"
+    },
+    {
+      "check": "coverage_text_100",
+      "ok": true,
+      "detail": "29/29 = 100% / 29/34 = 85.3%"
+    },
+    {
+      "check": "coverage_summary_row_counts",
+      "ok": true,
+      "detail": "summary table rows"
+    },
+    {
+      "check": "anchor_1a_Manuscript_en_v4_AJIM.md_L3",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L3 missing 'Long-term trends'"
+    },
+    {
+      "check": "anchor_1a_Manuscript_en_v4_AJIM.md_L11",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L11 missing 'This descriptive ecological analysis used'"
+    },
+    {
+      "check": "anchor_1a_Manuscript_en_v4_AJIM.md_L53",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L53 missing 'descriptive ecological analysis'"
+    },
+    {
+      "check": "anchor_1b_Manuscript_en_v4_AJIM.md_L9",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L9 missing '**Background:**'"
+    },
+    {
+      "check": "anchor_1b_Manuscript_en_v4_AJIM.md_L11",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L11 missing '**Methods:**'"
+    },
+    {
+      "check": "anchor_1b_Manuscript_en_v4_AJIM.md_L13",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L13 missing '**Results:**'"
+    },
+    {
+      "check": "anchor_1b_Manuscript_en_v4_AJIM.md_L15",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L15 missing '**Conclusions:**'"
+    },
+    {
+      "check": "anchor_1b_Manuscript_en_v4_AJIM.md_L17",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L17 missing '**Keywords:**'"
+    },
+    {
+      "check": "anchor_2_Manuscript_en_v4_AJIM.md_L21",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L21 missing 'The National Work Injury'"
+    },
+    {
+      "check": "anchor_2_Manuscript_en_v4_AJIM.md_L23",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L23 missing 'International research'"
+    },
+    {
+      "check": "anchor_2_Manuscript_en_v4_AJIM.md_L25",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L25 missing 'Three gaps remain'"
+    },
+    {
+      "check": "anchor_3_Manuscript_en_v4_AJIM.md_L25",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L25 missing 'five questions'"
+    },
+    {
+      "check": "anchor_3_Manuscript_en_v4_AJIM.md_L49",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L49 missing 'analysis plan was locked before analysis'"
+    },
+    {
+      "check": "anchor_4_Manuscript_en_v4_AJIM.md_L33",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L33 missing 'The main data came'"
+    },
+    {
+      "check": "anchor_4_Manuscript_en_v4_AJIM.md_L53",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L53 missing 'descriptive ecological analysis'"
+    },
+    {
+      "check": "anchor_5_Manuscript_en_v4_AJIM.md_L33",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L33 missing '12 jurisdictions'"
+    },
+    {
+      "check": "anchor_5_Manuscript_en_v4_AJIM.md_L37",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L37 missing '2024'"
+    },
+    {
+      "check": "anchor_6a_Manuscript_en_v4_AJIM.md_L33",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L33 missing 'Table 1'"
+    },
+    {
+      "check": "anchor_6a_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing 'Table 22'"
+    },
+    {
+      "check": "anchor_6a_Manuscript_en_v4_AJIM.md_L37",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L37 missing 'KSM'"
+    },
+    {
+      "check": "anchor_7_Manuscript_en_v4_AJIM.md_L41",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L41 missing 'log-linear regression'"
+    },
+    {
+      "check": "anchor_7_Manuscript_en_v4_AJIM.md_L47",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L47 missing 'sigma convergence'"
+    },
+    {
+      "check": "anchor_7_Manuscript_en_v4_AJIM.md_L49",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L49 missing 'within-category fatality share'"
+    },
+    {
+      "check": "anchor_8_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing 'X cells were treated as missing'"
+    },
+    {
+      "check": "anchor_8_Manuscript_en_v4_AJIM.md_L69",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L69 missing 'Note:'"
+    },
+    {
+      "check": "anchor_8_Manuscript_en_v4_AJIM.md_L94",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L94 missing 'Note:'"
+    },
+    {
+      "check": "anchor_8_Manuscript_en_v4_AJIM.md_L117",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L117 missing 'Note:'"
+    },
+    {
+      "check": "anchor_8_Manuscript_en_v4_AJIM.md_L133",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L133 missing 'Note:'"
+    },
+    {
+      "check": "anchor_8_Manuscript_en_v4_AJIM.md_L155",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L155 missing 'Note:'"
+    },
+    {
+      "check": "anchor_8_Manuscript_en_v4_AJIM.md_L176",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L176 missing 'Note:'"
+    },
+    {
+      "check": "anchor_9_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing 'historical data may be restated'"
+    },
+    {
+      "check": "anchor_9_Manuscript_en_v4_AJIM.md_L37",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L37 missing 'KSM'"
+    },
+    {
+      "check": "anchor_9_Manuscript_en_v4_AJIM.md_L43",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L43 missing 'Sensitivity analyses'"
+    },
+    {
+      "check": "anchor_9_Manuscript_en_v4_AJIM.md_L45",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L45 missing 'Anomalous years'"
+    },
+    {
+      "check": "anchor_9_Manuscript_en_v4_AJIM.md_L204",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L204 missing 'seven main limitations'"
+    },
+    {
+      "check": "anchor_10_Manuscript_en_v4_AJIM.md_L33",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L33 missing 'four workbooks'"
+    },
+    {
+      "check": "anchor_10_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing '44/44'"
+    },
+    {
+      "check": "anchor_10_Manuscript_en_v4_AJIM.md_L49",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L49 missing 'analysis plan was locked before analysis'"
+    },
+    {
+      "check": "anchor_11_Manuscript_en_v4_AJIM.md_L41",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L41 missing 'natural logarithm'"
+    },
+    {
+      "check": "anchor_11_Manuscript_en_v4_AJIM.md_L47",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L47 missing 'natural log values'"
+    },
+    {
+      "check": "anchor_11_Manuscript_en_v4_AJIM.md_L49",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L49 missing 'multiplied by 10,000'"
+    },
+    {
+      "check": "anchor_12a_Manuscript_en_v4_AJIM.md_L41",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L41 missing 'moving-block bootstrap'"
+    },
+    {
+      "check": "anchor_12a_Manuscript_en_v4_AJIM.md_L49",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L49 missing 'Python 3.14'"
+    },
+    {
+      "check": "anchor_12a_Manuscript_en_v4_AJIM.md_L53",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L53 missing 'unadjusted crude precision estimates'"
+    },
+    {
+      "check": "anchor_12c_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing 'treated as missing, not interpolated'"
+    },
+    {
+      "check": "anchor_12c_Manuscript_en_v4_AJIM.md_L45",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L45 missing 'X'"
+    },
+    {
+      "check": "anchor_12c_Manuscript_en_v4_AJIM.md_L47",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L47 missing 'n ranging from 9 to 12'"
+    },
+    {
+      "check": "anchor_12e_Manuscript_en_v4_AJIM.md_L43",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L43 missing '10 scenarios'"
+    },
+    {
+      "check": "anchor_12e_Manuscript_en_v4_AJIM.md_L43",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L43 missing '4 scenarios'"
+    },
+    {
+      "check": "anchor_12e_Manuscript_en_v4_AJIM.md_L73",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L73 missing '14 sensitivity scenarios'"
+    },
+    {
+      "check": "anchor_12e_Manuscript_en_v4_AJIM.md_L121",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L121 missing 'Table 4'"
+    },
+    {
+      "check": "anchor_12e_Manuscript_en_v4_AJIM.md_L204",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L204 missing 'sensitivity analyses'"
+    },
+    {
+      "check": "anchor_13a_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing 'Supplementary Table S1'"
+    },
+    {
+      "check": "anchor_13a_Manuscript_en_v4_AJIM.md_L176",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L176 missing '273,076'"
+    },
+    {
+      "check": "anchor_13a_Supplementary_Table_S1_data_screening_flow_en_v1_AJIM.md_L1",
+      "ok": true,
+      "detail": "Supplementary_Table_S1_data_screening_flow_en_v1_AJIM.md L1 missing 'STROBE item 13c'"
+    },
+    {
+      "check": "anchor_13b_Manuscript_en_v4_AJIM.md_L45",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L45 missing 'PE and YT are X'"
+    },
+    {
+      "check": "anchor_13b_Manuscript_en_v4_AJIM.md_L163",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L163 missing 'suppressed as X'"
+    },
+    {
+      "check": "anchor_13b_Manuscript_en_v4_AJIM.md_L165",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L165 missing 'unclassified fatalities'"
+    },
+    {
+      "check": "anchor_13b_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing '55 X cells'"
+    },
+    {
+      "check": "anchor_13c_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing 'Supplementary Table S1'"
+    },
+    {
+      "check": "anchor_13c_Supplementary_Table_S1_data_screening_flow_en_v1_AJIM.md_L1",
+      "ok": true,
+      "detail": "Supplementary_Table_S1_data_screening_flow_en_v1_AJIM.md L1 missing 'STROBE item 13c'"
+    },
+    {
+      "check": "anchor_13c_Supplementary_Table_S1_data_screening_flow_en_v1_AJIM.md_L18",
+      "ok": true,
+      "detail": "Supplementary_Table_S1_data_screening_flow_en_v1_AJIM.md L18 missing 'Data screening flow diagram'"
+    },
+    {
+      "check": "anchor_14a_Manuscript_en_v4_AJIM.md_L59",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L59 missing 'Table 1 and Figure 1'"
+    },
+    {
+      "check": "anchor_14a_Manuscript_en_v4_AJIM.md_L159",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L159 missing 'Table 6 and Figure 3'"
+    },
+    {
+      "check": "anchor_14a_Manuscript_en_v4_AJIM.md_L176",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L176 missing 'Note:'"
+    },
+    {
+      "check": "anchor_14b_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing '55 X cells (PE 21, YT 25, NT/NU 9'"
+    },
+    {
+      "check": "anchor_14b_Manuscript_en_v4_AJIM.md_L117",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L117 missing 'X marks NWISP suppression'"
+    },
+    {
+      "check": "anchor_14b_Manuscript_en_v4_AJIM.md_L176",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L176 missing 'Note:'"
+    },
+    {
+      "check": "anchor_14b_Manuscript_en_v4_AJIM.md_L204",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L204 missing '55 X-suppressed cells'"
+    },
+    {
+      "check": "anchor_15_Manuscript_en_v4_AJIM.md_L59",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L59 missing '479,558'"
+    },
+    {
+      "check": "anchor_15_Manuscript_en_v4_AJIM.md_L176",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L176 missing '273,076'"
+    },
+    {
+      "check": "anchor_15_Manuscript_en_v4_AJIM.md_L210",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L210 missing '479,558'"
+    },
+    {
+      "check": "anchor_16a_Manuscript_en_v4_AJIM.md_L41",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L41 missing '95% confidence interval'"
+    },
+    {
+      "check": "anchor_16a_Manuscript_en_v4_AJIM.md_L47",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L47 missing '95% CI'"
+    },
+    {
+      "check": "anchor_16a_Manuscript_en_v4_AJIM.md_L59",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L59 missing '95% CI'"
+    },
+    {
+      "check": "anchor_16a_Manuscript_en_v4_AJIM.md_L69",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L69 missing '95% CIs'"
+    },
+    {
+      "check": "anchor_16a_Manuscript_en_v4_AJIM.md_L137",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L137 missing '95% CI'"
+    },
+    {
+      "check": "anchor_16a_Manuscript_en_v4_AJIM.md_L155",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L155 missing '95% CI'"
+    },
+    {
+      "check": "anchor_16a_Manuscript_en_v4_AJIM.md_L182",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L182 missing '95% CI'"
+    },
+    {
+      "check": "anchor_16a_Manuscript_en_v4_AJIM.md_L210",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L210 missing '95% CI'"
+    },
+    {
+      "check": "anchor_16b_Manuscript_en_v4_AJIM.md_L33",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L33 missing 'age, event, industry, and occupation'"
+    },
+    {
+      "check": "anchor_16b_Manuscript_en_v4_AJIM.md_L41",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L41 missing 'natural logarithm'"
+    },
+    {
+      "check": "anchor_16b_Manuscript_en_v4_AJIM.md_L49",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L49 missing 'multiplied by 10,000'"
+    },
+    {
+      "check": "anchor_17_Manuscript_en_v4_AJIM.md_L43",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L43 missing 'Sensitivity analyses'"
+    },
+    {
+      "check": "anchor_17_Manuscript_en_v4_AJIM.md_L73",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L73 missing 'Table 2 presents all 14'"
+    },
+    {
+      "check": "anchor_17_Manuscript_en_v4_AJIM.md_L121",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L121 missing 'Table 4 compares'"
+    },
+    {
+      "check": "anchor_17_Manuscript_en_v4_AJIM.md_L137",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L137 missing 'Table 5 presents'"
+    },
+    {
+      "check": "anchor_18_Manuscript_en_v4_AJIM.md_L13",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L13 missing '**Results:**'"
+    },
+    {
+      "check": "anchor_18_Manuscript_en_v4_AJIM.md_L182",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L182 missing 'four findings'"
+    },
+    {
+      "check": "anchor_18_Manuscript_en_v4_AJIM.md_L210",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L210 missing '1) Across'"
+    },
+    {
+      "check": "anchor_18_Manuscript_en_v4_AJIM.md_L216",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L216 missing '4) In 2025'"
+    },
+    {
+      "check": "anchor_19_Manuscript_en_v4_AJIM.md_L204",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L204 missing 'seven main limitations'"
+    },
+    {
+      "check": "anchor_19_Manuscript_en_v4_AJIM.md_L35",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L35 missing 'historical data may be restated'"
+    },
+    {
+      "check": "anchor_19_Manuscript_en_v4_AJIM.md_L37",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L37 missing 'KSM'"
+    },
+    {
+      "check": "anchor_19_Manuscript_en_v4_AJIM.md_L53",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L53 missing 'Data versions'"
+    },
+    {
+      "check": "anchor_20_Manuscript_en_v4_AJIM.md_L53",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L53 missing 'does not estimate individual risk, identify causal effects'"
+    },
+    {
+      "check": "anchor_20_Manuscript_en_v4_AJIM.md_L182",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L182 missing 'four findings'"
+    },
+    {
+      "check": "anchor_20_Manuscript_en_v4_AJIM.md_L198",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L198 missing 'three competing explanations'"
+    },
+    {
+      "check": "anchor_20_Manuscript_en_v4_AJIM.md_L206",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L206 missing 'Policy implications require cautious wording'"
+    },
+    {
+      "check": "anchor_21_Manuscript_en_v4_AJIM.md_L53",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L53 missing 'not directly equivalent'"
+    },
+    {
+      "check": "anchor_21_Manuscript_en_v4_AJIM.md_L194",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L194 missing 'not extrapolated to China'"
+    },
+    {
+      "check": "anchor_21_Manuscript_en_v4_AJIM.md_L204",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L204 missing 'cannot be extrapolated across years'"
+    },
+    {
+      "check": "anchor_22_Title_Page_AJIM_v3.md_L21",
+      "ok": true,
+      "detail": "Title_Page_AJIM_v3.md L21 missing '**Funding:** The author received no funding'"
+    },
+    {
+      "check": "anchor_22_Title_Page_AJIM_v3.md_L33",
+      "ok": true,
+      "detail": "Title_Page_AJIM_v3.md L33 missing 'STROBE'"
+    },
+    {
+      "check": "anchor_22_Manuscript_en_v4_AJIM.md_L220",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L220 missing 'public repository'"
+    },
+    {
+      "check": "anchor_22_Title_Page_AJIM_v3.md_L29",
+      "ok": true,
+      "detail": "Title_Page_AJIM_v3.md L29 missing 'https://github.com/wangchengxuanjunhui/awcbc-work-injury-trends'"
+    },
+    {
+      "check": "anchor_22_Manuscript_en_v4_AJIM.md_L224",
+      "ok": true,
+      "detail": "Manuscript_en_v4_AJIM.md L224 missing 'ethics approval was not required'"
+    },
+    {
+      "check": "location_range_1a",
+      "ok": true,
+      "detail": "1a max=53"
+    },
+    {
+      "check": "location_range_1b",
+      "ok": true,
+      "detail": "1b max=17"
+    },
+    {
+      "check": "location_range_2",
+      "ok": true,
+      "detail": "2 max=25"
+    },
+    {
+      "check": "location_range_3",
+      "ok": true,
+      "detail": "3 max=49"
+    },
+    {
+      "check": "location_range_4",
+      "ok": true,
+      "detail": "4 max=53"
+    },
+    {
+      "check": "location_range_5",
+      "ok": true,
+      "detail": "5 max=37"
+    },
+    {
+      "check": "location_range_6a",
+      "ok": true,
+      "detail": "6a max=37"
+    },
+    {
+      "check": "location_na_6b",
+      "ok": true,
+      "detail": "6b has no L anchor and is Not applicable"
+    },
+    {
+      "check": "location_range_7",
+      "ok": true,
+      "detail": "7 max=49"
+    },
+    {
+      "check": "location_range_8",
+      "ok": true,
+      "detail": "8 max=176"
+    },
+    {
+      "check": "location_range_9",
+      "ok": true,
+      "detail": "9 max=204"
+    },
+    {
+      "check": "location_range_10",
+      "ok": true,
+      "detail": "10 max=49"
+    },
+    {
+      "check": "location_range_11",
+      "ok": true,
+      "detail": "11 max=49"
+    },
+    {
+      "check": "location_range_12a",
+      "ok": true,
+      "detail": "12a max=53"
+    },
+    {
+      "check": "location_na_12b",
+      "ok": true,
+      "detail": "12b has no L anchor and is Not applicable"
+    },
+    {
+      "check": "location_range_12c",
+      "ok": true,
+      "detail": "12c max=47"
+    },
+    {
+      "check": "location_na_12d",
+      "ok": true,
+      "detail": "12d has no L anchor and is Not applicable"
+    },
+    {
+      "check": "location_range_12e",
+      "ok": true,
+      "detail": "12e max=204"
+    },
+    {
+      "check": "location_range_13a",
+      "ok": true,
+      "detail": "13a max=176"
+    },
+    {
+      "check": "location_range_13b",
+      "ok": true,
+      "detail": "13b max=165"
+    },
+    {
+      "check": "location_range_13c",
+      "ok": true,
+      "detail": "13c max=35"
+    },
+    {
+      "check": "location_range_14a",
+      "ok": true,
+      "detail": "14a max=176"
+    },
+    {
+      "check": "location_range_14b",
+      "ok": true,
+      "detail": "14b max=204"
+    },
+    {
+      "check": "location_na_14c",
+      "ok": true,
+      "detail": "14c has no L anchor and is Not applicable"
+    },
+    {
+      "check": "location_range_15",
+      "ok": true,
+      "detail": "15 max=176"
+    },
+    {
+      "check": "location_range_16a",
+      "ok": true,
+      "detail": "16a max=210"
+    },
+    {
+      "check": "location_range_16b",
+      "ok": true,
+      "detail": "16b max=49"
+    },
+    {
+      "check": "location_na_16c",
+      "ok": true,
+      "detail": "16c has no L anchor and is Not applicable"
+    },
+    {
+      "check": "location_range_17",
+      "ok": true,
+      "detail": "17 max=204"
+    },
+    {
+      "check": "location_range_18",
+      "ok": true,
+      "detail": "18 max=216"
+    },
+    {
+      "check": "location_range_19",
+      "ok": true,
+      "detail": "19 max=204"
+    },
+    {
+      "check": "location_range_20",
+      "ok": true,
+      "detail": "20 max=206"
+    },
+    {
+      "check": "location_range_21",
+      "ok": true,
+      "detail": "21 max=204"
+    },
+    {
+      "check": "location_range_22",
+      "ok": true,
+      "detail": "22 max=224"
+    },
+    {
+      "check": "src_table1_cells",
+      "ok": true,
+      "detail": "(528, 528)"
+    },
+    {
+      "check": "src_table22_cells",
+      "ok": true,
+      "detail": "(396, 396)"
+    },
+    {
+      "check": "src_x_55",
+      "ok": true,
+      "detail": "(55, 55)"
+    },
+    {
+      "check": "src_x_breakdown",
+      "ok": true,
+      "detail": "{'PE': 21, 'YT': 25, 'NT/NU': 9}"
+    },
+    {
+      "check": "src_fat_numeric_341",
+      "ok": true,
+      "detail": "341"
+    },
+    {
+      "check": "src_zero_yt_9",
+      "ok": true,
+      "detail": "(9, 9)"
+    },
+    {
+      "check": "src_ksm_counts",
+      "ok": true,
+      "detail": "(9, 2, 1)"
+    },
+    {
+      "check": "src_structure_counts",
+      "ok": true,
+      "detail": "{'age': {'categories': 12, 'both_numeric': 11}, 'event': {'categories': 9, 'both_numeric': 9}, 'industry': {'categories': 21, 'both_numeric': 18}, 'occupation': {'categories': 12, 'both_numeric': 10}}"
+    },
+    {
+      "check": "src_sensitivity_14",
+      "ok": true,
+      "detail": "(10, 4)"
+    },
+    {
+      "check": "src_bootstrap_5_windows",
+      "ok": true,
+      "detail": "['ltc_1982_2025', 'ltc_1993_2025', 'ltc_1982_2023', 'fat_1993_2025', 'fat_1993_2023']"
+    },
+    {
+      "check": "src_sigma_3",
+      "ok": true,
+      "detail": "['sigma_ltc_all_1982_2025', 'sigma_ltc_excl_yt_1982_2025', 'sigma_fat_1993_2025', 'sigma_ltc_all_early_1982_84', 'sigma_ltc_all_late_2023_25', 'sigma_ltc_excl_yt_early_1982_84', 'sigma_ltc_excl_yt_late_2023_25']"
+    },
+    {
+      "check": "src_beta_3",
+      "ok": true,
+      "detail": "['ltc_1982_2025', 'ltc_1982_2023', 'fat_1993_2025']"
+    },
+    {
+      "check": "src_seed_and_resamples",
+      "ok": true,
+      "detail": "{'seed': 20261226, 'bootstrap_resamples': 10000, 'block_length_years': 4, 'newey_west_lag': 3, 'method_note': '成对移动块 bootstrap（非循环，块长 4 年，B=10000，seed=20261226）与 Newey-West HAC（lag=3）用于时间序列斜率；辖区重抽样用于 beta 斜率；计数比采用 Poisson 对数区间'}"
+    },
+    {
+      "check": "src_2024_ksm",
+      "ok": true,
+      "detail": "(267199, 1042)"
+    },
+    {
+      "check": "src_structure_totals",
+      "ok": true,
+      "detail": "{'age': {'sheet_ltc_total': 273076, 'sheet_fat_total': 970, 'n_categories': 12, 'n_suppressed_fat': 1, 'n_suppressed_ltc': 0, 'categories_missing_from_fat_sheet': [], 'categories_missing_from_ltc_sheet': []}, 'event': {'sheet_ltc_total': 273076, 'sheet_fat_total': 970, 'n_categories': 9, 'n_suppressed_fat': 0, 'n_suppressed_ltc': 0, 'categories_missing_from_fat_sheet': [], 'categories_missing_from_ltc_sheet': []}, 'industry': {'sheet_ltc_total': 273076, 'sheet_fat_total': 970, 'n_categories': 21, 'n_suppressed_fat': 2, 'n_suppressed_ltc': 0, 'categories_missing_from_fat_sheet': ['55 - Management of Companies and Enterprises'], 'categories_missing_from_ltc_sheet': []}, 'occupation': {'sheet_ltc_total': 273076, 'sheet_fat_total': 970, 'n_categories': 12, 'n_suppressed_fat': 1, 'n_suppressed_ltc': 0, 'categories_missing_from_fat_sheet': ['5 - Occupations in art, culture, recreation and sport'], 'categories_missing_from_ltc_sheet': []}}"
+    },
+    {
+      "check": "s1_string_528 cells",
+      "ok": true,
+      "detail": "528 cells"
+    },
+    {
+      "check": "s1_string_396 cells",
+      "ok": true,
+      "detail": "396 cells"
+    },
+    {
+      "check": "s1_string_341 cells",
+      "ok": true,
+      "detail": "341 cells"
+    },
+    {
+      "check": "s1_string_55 X-suppressed cells (PE 21, ",
+      "ok": true,
+      "detail": "55 X-suppressed cells (PE 21, YT 25, NT/NU 9)"
+    },
+    {
+      "check": "s1_string_71,781 + 2,960 + 774 equals 75",
+      "ok": true,
+      "detail": "71,781 + 2,960 + 774 equals 75,515"
+    },
+    {
+      "check": "s1_string_1,046 in NWISP versus 1,042 in",
+      "ok": true,
+      "detail": "1,046 in NWISP versus 1,042 in KSM"
+    },
+    {
+      "check": "s1_string_14 in total",
+      "ok": true,
+      "detail": "14 in total"
+    },
+    {
+      "check": "s1_string_54 categories in total",
+      "ok": true,
+      "detail": "54 categories in total"
+    },
+    {
+      "check": "s1_string_48 categories with both",
+      "ok": true,
+      "detail": "48 categories with both"
+    },
+    {
+      "check": "s1_string_273,076 lost-time claims and 9",
+      "ok": true,
+      "detail": "273,076 lost-time claims and 970 fatalities"
+    },
+    {
+      "check": "s1_string_11 for age, 9 for event, 18 fo",
+      "ok": true,
+      "detail": "11 for age, 9 for event, 18 for industry, and 10 for occupation"
+    },
+    {
+      "check": "s1_string_5 national trend windows",
+      "ok": true,
+      "detail": "5 national trend windows"
+    },
+    {
+      "check": "s1_string_3 sigma trend series",
+      "ok": true,
+      "detail": "3 sigma trend series"
+    },
+    {
+      "check": "s1_string_3 beta convergence regressions",
+      "ok": true,
+      "detail": "3 beta convergence regressions"
+    },
+    {
+      "check": "s1_string_random seed 20261226",
+      "ok": true,
+      "detail": "random seed 20261226"
+    },
+    {
+      "check": "s1_string_10,000 resamples",
+      "ok": true,
+      "detail": "10,000 resamples"
+    },
+    {
+      "check": "s1_string_block length 4 years",
+      "ok": true,
+      "detail": "block length 4 years"
+    },
+    {
+      "check": "s1_string_Newey-West (3-year lag)",
+      "ok": true,
+      "detail": "Newey-West (3-year lag)"
+    },
+    {
+      "check": "s1_mentions_english_manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "s1_does_not_refer_to_chinese_v3_only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "s1_has_13a_13b_13c",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_cites_s1_filename",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_1a_revision_note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_mentions_250_word_limit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_mentions_100",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ms_v4_design_term_L11",
+      "ok": true,
+      "detail": "**Methods:** This descriptive ecological analysis used public aggregate counts f"
+    },
+    {
+      "check": "ms_v4_abstract_245_249",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ms_v4_no_url_in_main_text",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ms_v4_das_points_to_title_page",
+      "ok": true,
+      "detail": "The original data are publicly available from the AWCBC reports and dimensional workbooks. The derived panels, analysis "
+    },
+    {
+      "check": "strobe_v4_change_log",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_v4_mentions_title_page_v3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_v4_uses_v4_manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_v4_table3_note_sentence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_v4_abstract_evidence_245_249",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "change_log_present",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

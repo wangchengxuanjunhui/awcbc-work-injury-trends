@@ -1,0 +1,23 @@
+{
+  "provider": "siliconflow",
+  "model": "meituan-longcat/LongCat-2.0",
+  "prompt_file": "gateB_en_v3_ajim_prompt_newvendor.txt",
+  "prompt_chars": 83283,
+  "prompt_sha256": "efc8869a2e2a23699331b56e0c7b2eb4e24db8ac7f595a780c745d6a94235308",
+  "request_time_utc": "2026-12-26T21:34:23Z",
+  "ok": true,
+  "elapsed_sec": 142.3,
+  "usage": {
+    "prompt_tokens": 24114,
+    "completion_tokens": 16000,
+    "total_tokens": 40114,
+    "completion_tokens_details": {
+      "reasoning_tokens": 15999
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish_reason": "length",
+  "text": ""
+}

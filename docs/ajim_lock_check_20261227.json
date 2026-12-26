@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-27T04:40:00+08:00",
+  "locks_updated": "2026-12-27T03:25:23",
+  "total_records": 55,
+  "state_locked": 49,
+  "state_released": 6,
+  "ajim_locked_hits": [],
+  "awcbc_title_hits": [],
+  "cssj_locked": [
+    {
+      "title": "美国矿山法定立即报告事件的类别构成与无伤害占比",
+      "targets": {
+        "中国安全科学学报": {
+          "outlet": "中国安全科学学报",
+          "ref": "b03d0f29002444f29e797ec06cd8e3e9",
+          "submitted": "2026-12-26"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+ "generated": "2026-12-27 05:52:47",
+ "source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v4_AJIM.md",
+ "source_sha256": "a742030ca619412689ab6caf1cdbaea65a1df09889f9e17cfc444c8b0d3bfa23",
+ "source_bytes": 68945,
+ "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v4_AJIM_submission.docx",
+ "docx_sha256": "fee7f7b4b205fb355ff9d2f26e5a198a88062c5d263b6592b3d40afc0b56960b",
+ "docx_bytes": 1508399,
+ "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v4_AJIM_submission.pdf",
+ "pdf_sha256": "189ebb98877fade2a7d1c4bb8663e78fd6b42e02287fd0343d8695a9d698fc31",
+ "pdf_bytes": 829704,
+ "pdf_pages": 34,
+ "word_pdf_pages": 34,
+ "info": {
+  "tables": 6,
+  "figures": 3,
+  "headings": [
+   "Abstract",
+   "Introduction",
+   "Materials and Methods",
+   "Results",
+   "Discussion",
+   "Conclusions",
+   "Data Availability Statement",
+   "Ethics Statement",
+   "References",
+   "Figure Legends"
+  ],
+  "table_font_pt": {
+   "Table 1": 8.0,
+   "Table 2": 8.0,
+   "Table 3": 7.0,
+   "Table 4": 8.0,
+   "Table 5": 8.0,
+   "Table 6": 8.0
+  }
+ },
+ "page_map": [
+  {
+   "page": 1,
+   "chars": 1929,
+   "head": "Page 1 of 34 Long-term trends, jurisdictional divergence, and structural mismatch of 2 accepted lost-time claims and acc"
+  },
+  {
+   "page": 2,
+   "chars": 2020,
+   "head": "Page 2 of 34 Conclusions: Accepted lost-time claims declined while accepted fatalities increased in point 26 estimates, "
+  },
+  {
+   "page": 3,
+   "chars": 2304,
+   "head": "Page 3 of 34 International research on Canadian workers' compensation data has developed along three 50 lines. The first"
+  },
+  {
+   "page": 4,
+   "chars": 2281,
+   "head": "Page 4 of 34 workers with long-term compensation claims in Ontario.[15] The third line is research on 75 accident statis"
+  },
+  {
+   "page": 5,
+   "chars": 2006,
+   "head": "Page 5 of 34 structural mismatch between fatalities and lost-time claims across age, event, industry, and 100 occupation"
+  },
+  {
+   "page": 6,
+   "chars": 2253,
+   "head": "Page 6 of 34 legislation, regulations, policies, and exempt industries, that NL and ON do not count 124 permanent disabi"
+  },
+  {
+   "page": 7,
+   "chars": 2309,
+   "head": "Page 7 of 34 change between the first and last years, the fitted R², and the peak and trough years. The 95% 149 confiden"
+  },
+  {
+   "page": 8,
+   "chars": 2253,
+   "head": "Page 8 of 34 2023 subseries served as the main sensitivity to the 2024 breakpoint. The main series retains 174 the NWISP"
+  },
+  {
+   "page": 9,
+   "chars": 2087,
+   "head": "Page 9 of 34 1993–1995 and 2023–2025 means and the annual trend. We also report the 3-year means for 199 1982–1984 and 2"
+  },
+  {
+   "page": 10,
+   "chars": 1998,
+   "head": "Page 10 of 34 Reporting guideline and positioning 222 This study is a descriptive ecological analysis of publicly availa"
+  },
+  {
+   "page": 11,
+   "chars": 2658,
+   "head": "Page 11 of 34 0.5528). Accepted fatalities rose from 758 in 1993 to 970 in 2025 (+27.97%; +0.81% per 246 year; 95% CI, −"
+  },
+  {
+   "page": 12,
+   "chars": 2179,
+   "head": "Page 12 of 34 Sensitivity analyses and anomalous years 270 Table 2 presents all 14 sensitivity scenarios. The seven lost"
+  },
+  {
+   "page": 13,
+   "chars": 2608,
+   "head": "Page 13 of 34 −2.24% and the fatality annual change was +0.86%, in the same direction as the conclusions 294 from the 20"
+  },
+  {
+   "page": 14,
+   "chars": 2731,
+   "head": "Page 14 of 34 increase of 204: QC rose from 134 to 257 (+123) and AB from 77 to 144 (+67), and the two 315 together cont"
+  },
+  {
+   "page": 15,
+   "chars": 2218,
+   "head": "Page 15 of 34 ON (143,562 vs 71,781; 2.000 times), NL (5,920 vs 2,960; 2.000 times), and YT (774 vs no 337 data), and 71"
+  },
+  {
+   "page": 16,
+   "chars": 1544,
+   "head": "Page 16 of 34 trend slope of −0.00079 (95% CI, −0.00341 to +0.00101; R² = 0.0461), close to flat. The 361 fatality sigma"
+  },
+  {
+   "page": 17,
+   "chars": 3323,
+   "head": "Page 17 of 34 Table 5 Sigma and beta convergence and concentration across 12 jurisdictions 378 Indicator Value Slope R² "
+  },
+  {
+   "page": 18,
+   "chars": 2271,
+   "head": "Page 18 of 34 same year; the numerator and denominator are again not the same claims. For age, the top 400 fatality cate"
+  },
+  {
+   "page": 19,
+   "chars": 2130,
+   "head": "Page 19 of 34 claims), and construction (58.44). The top lost-time claim category was health care and social 425 assista"
+  },
+  {
+   "page": 20,
+   "chars": 2408,
+   "head": "Page 20 of 34 Table 6 Structural mismatch across age, event, industry, and occupation in 2025 448 Dimension Top fatality"
+  },
+  {
+   "page": 21,
+   "chars": 2269,
+   "head": "Page 21 of 34 convergence was found. Lost-time claims declined in all 11 jurisdictions where the change is 468 defined, "
+  },
+  {
+   "page": 22,
+   "chars": 2323,
+   "head": "Page 22 of 34 than interchangeable. In our data, workers aged 65 years and older accounted for 57.73% of 493 accepted fa"
+  },
+  {
+   "page": 23,
+   "chars": 2253,
+   "head": "Page 23 of 34 to-lost-time-claim count ratio are not the same claims, so it is not a fatality rate per 100,000 518 worke"
+  },
+  {
+   "page": 24,
+   "chars": 2266,
+   "head": "Page 24 of 34 age, event, industry, and occupation aligns with that idea, although our endpoint is structural 543 mismat"
+  },
+  {
+   "page": 25,
+   "chars": 2386,
+   "head": "Page 25 of 34 than half and the share of workers aged 65 years and older should be markedly higher than 568 among lost-t"
+  },
+  {
+   "page": 26,
+   "chars": 2290,
+   "head": "Page 26 of 34 available publicly, and the 2.000-fold difference and the 2022 QC jump remain unexplained 593 breakpoints."
+  },
+  {
+   "page": 27,
+   "chars": 2322,
+   "head": "Page 27 of 34 differences with true differences in risk, and historical data may be restated. Sixth, the 2025 618 struct"
+  },
+  {
+   "page": 28,
+   "chars": 2149,
+   "head": "Page 28 of 34 complete source reconciliation and breakpoint registration before trend analysis and should 643 report cou"
+  },
+  {
+   "page": 29,
+   "chars": 1733,
+   "head": "Page 29 of 34 are not incidence rates, and occupational injury surveillance and comparisons should report 667 national a"
+  },
+  {
+   "page": 30,
+   "chars": 1849,
+   "head": "Page 30 of 34 5. Macpherson RA, Lane TJ, Collie A, McLeod CB. Age, sex, and the changing disability 691 burden of compen"
+  },
+  {
+   "page": 31,
+   "chars": 1643,
+   "head": "Page 31 of 34 13. McLeod CB, Macpherson RA, He A, Amick BC, Koehoorn M, Tompa E. The impact of 716 regulatory workplace "
+  },
+  {
+   "page": 32,
+   "chars": 568,
+   "head": "Page 32 of 34 Figure Legends 739 740 Figure 1 Annual trends in national accepted lost-time claims, accepted fatalities, "
+  },
+  {
+   "page": 33,
+   "chars": 380,
+   "head": "Page 33 of 34 748 Figure 2 Long-term changes in accepted lost-time claims and accepted fatalities across 12 749 jurisdic"
+  },
+  {
+   "page": 34,
+   "chars": 323,
+   "head": "Page 34 of 34 754 Figure 3 Comparison of the structure of fatalities and lost-time claims across age, event, 755 industr"
+  }
+ ]
+}

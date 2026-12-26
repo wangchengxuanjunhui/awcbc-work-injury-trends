@@ -1,0 +1,27 @@
+{
+  "source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v3_AJIM.md",
+  "source_sha256": "aa5bd375806730e5749c7d0ea01fc1378cc93916673442f9bff823cefde7de47",
+  "output": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v4_AJIM.md",
+  "output_bytes": 68945,
+  "output_sha256": "a742030ca619412689ab6caf1cdbaea65a1df09889f9e17cfc444c8b0d3bfa23",
+  "lines": 272,
+  "changed_lines": [
+    13,
+    15,
+    117,
+    200,
+    210
+  ],
+  "abstract_words_without_labels_v3": 246,
+  "abstract_words_with_labels_v3": 250,
+  "abstract_words_without_labels_v4": 245,
+  "abstract_words_with_labels_v4": 249,
+  "blinding_leaks": [],
+  "edits_applied": [
+    "L13_P1A_evidence_of",
+    "L15_P1A_trim_words",
+    "L210_P1B_point_estimates",
+    "L117_P1C_table3_note",
+    "L200_P1D_unverified"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "target_journal": "AJIM",
+  "n_figures": 3,
+  "assertions_passed": true,
+  "checks": {
+    "Figure1_AJIM": {
+      "png_bytes": 573787,
+      "tif_bytes": 671884,
+      "size_px": [
+        3634,
+        3319
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw",
+      "grayscale_only": true,
+      "max_channel_difference": 0
+    },
+    "Figure2_AJIM": {
+      "png_bytes": 321716,
+      "tif_bytes": 587190,
+      "size_px": [
+        4293,
+        2449
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw",
+      "grayscale_only": true,
+      "max_channel_difference": 0
+    },
+    "Figure3_AJIM": {
+      "png_bytes": 805125,
+      "tif_bytes": 1407802,
+      "size_px": [
+        4786,
+        5137
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "compression": "tiff_lzw",
+      "grayscale_only": true,
+      "max_channel_difference": 0
+    }
+  }
+}

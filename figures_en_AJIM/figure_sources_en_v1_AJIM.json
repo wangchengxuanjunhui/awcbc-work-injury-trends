@@ -1,0 +1,164 @@
+{
+  "target_journal": "American Journal of Industrial Medicine (AJIM)",
+  "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v2_AJIM.md",
+  "manuscript_sha256": "cd481fc8a02ae4f4f0fc91adfc5ea9d4b8f8bac80dc7d154ec81fedd97689f89",
+  "source_csv": {
+    "Figure1_source.csv": {
+      "sha256": "3c17008e88483a0ab92d0ee8d2ceb2e787260e787b48de2ddf7f6d87ba6674cf"
+    },
+    "Figure2_source.csv": {
+      "sha256": "7773f9f5f17bb33234ed180ed16eab46c1e73933649108d3b564ab6e1cbf9151"
+    },
+    "Figure3_source.csv": {
+      "sha256": "643453ae06d1651d4258ba1a27fc389460a456641f954aab0a761d20ac3350aa"
+    }
+  },
+  "results_stage2_sha256": "3de6ee35398240539421c26935c748a828fe8fd618f7484fce14ae60b96ebabc",
+  "figure_style": "black-and-white grayscale only; 600 dpi; TIFF LZW",
+  "key_values": {
+    "ltc_1982": 479558,
+    "ltc_2025": 273076,
+    "ltc_peak": [
+      1989,
+      620979
+    ],
+    "ltc_trough": [
+      2015,
+      232629
+    ],
+    "fat_1993": 758,
+    "fat_2025": 970,
+    "fat_peak": [
+      2005,
+      1098
+    ],
+    "fat_trough": [
+      1996,
+      703
+    ],
+    "ratio_1993": 17.842,
+    "ratio_peak_2010": 40.569,
+    "ratio_2025": 35.521,
+    "ratio_2024_published": 30.521,
+    "spearman": {
+      "age": -0.218,
+      "event": 0.583,
+      "industry": 0.528,
+      "occupation": 0.273
+    },
+    "top5_overlap": {
+      "age": 1,
+      "event": 4,
+      "industry": 3,
+      "occupation": 3
+    },
+    "total_ltc_2025": 273076,
+    "total_fatalities_2025": 970
+  },
+  "figures": [
+    {
+      "stem": "Figure1_AJIM",
+      "png": {
+        "name": "Figure1_AJIM.png",
+        "bytes": 573787,
+        "sha256": "bc73b2b850659971ffcf13679824046743f80f71abbfb6705fe17cc8d1b18000",
+        "size_px": [
+          3634,
+          3319
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure1_AJIM.tif",
+        "bytes": 671884,
+        "sha256": "cbeb9cbff71a6800c49519c1c11af2464d5d4d316e8b801e74c3524f5da23582",
+        "size_px": [
+          3634,
+          3319
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw",
+        "mode": "RGB"
+      },
+      "grayscale_only": true,
+      "max_channel_difference": 0
+    },
+    {
+      "stem": "Figure2_AJIM",
+      "png": {
+        "name": "Figure2_AJIM.png",
+        "bytes": 321716,
+        "sha256": "db804a0e04f1fa1dee210e0990df856f49821ac3f5b0df56a40196cb5664af98",
+        "size_px": [
+          4293,
+          2449
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure2_AJIM.tif",
+        "bytes": 587190,
+        "sha256": "8d4136c101b59bc8df97ca53a0c7ad4dc5d8aa679c0e56b2ef994af0099b52bb",
+        "size_px": [
+          4293,
+          2449
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw",
+        "mode": "RGB"
+      },
+      "grayscale_only": true,
+      "max_channel_difference": 0
+    },
+    {
+      "stem": "Figure3_AJIM",
+      "png": {
+        "name": "Figure3_AJIM.png",
+        "bytes": 805125,
+        "sha256": "4dda803c9b8fb6d9b2d5a4616bfea94ebd7695a33b0f29fbf6f5db8e2cc4a5ce",
+        "size_px": [
+          4786,
+          5137
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure3_AJIM.tif",
+        "bytes": 1407802,
+        "sha256": "05e9201df8f10fae15fd7a47d390c1cf7ba5f989d93de159cba606c8dcac596d",
+        "size_px": [
+          4786,
+          5137
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw",
+        "mode": "RGB"
+      },
+      "grayscale_only": true,
+      "max_channel_difference": 0
+    }
+  ],
+  "captions_file": {
+    "name": "figure_captions_en_AJIM.md",
+    "bytes": 1227,
+    "sha256": "5e9391b265e972d7af62643ec8b1909b5ba1f9b5c04dcfba4c0bbd5710b34481"
+  }
+}

@@ -1,0 +1,60 @@
+## Answers to four gate questions
+
+**1. Contribution in one sentence: is it supported by the evidence actually shown?**  
+The manuscript’s contribution—a first aligned descriptive quantification of two Canadian workers’ compensation acceptance series, jurisdictional divergence, the 2024 NWISP/KSM discrepancy, and 2025 count structure—is supported as a descriptive account of administrative counts, but it does not support any risk, causal, or prevention-target inference.
+
+**2. How much stronger is it than the simplest reasonable benchmark, and does the main analysis contain the appropriate comparison?**  
+It is stronger than simply opening the AWCBC tables: it adds log-linear trends, bootstrap intervals, 14 sensitivity scenarios, a cross-source reconciliation, and convergence tests. However, the main comparison is between two non-comparable administrative acceptance series—lost-time claims and accepted fatalities—and the fatality-to-lost-time-claim count ratio is explicitly not a rate; no appropriate employment or person-time denominator is used for the central 1982–2025 analysis.
+
+**3. Do the conclusions exceed what the evidence supports?**  
+Mostly no: the paper repeatedly says the fatality trend is a point estimate and its bootstrap CI includes zero, and it disclaims causal inference. But three overclaims remain: the term “structural mismatch” for a single-year, unstandardized, denominator-free 2025 cross-section is stronger than the evidence; the primary trend analysis still includes 2024 values that the paper itself identifies as a likely duplication/version artifact; and the fatality-to-lost-time-claim count ratio is featured in the abstract and headline findings despite being neither a rate nor based on the same claims.
+
+**4. Would AJIM send it for review and accept it as within scope, and what would AJIM reviewers demand?**  
+AJIM could plausibly send it for review as an occupational disease/injury surveillance analysis of workers’ compensation data. Reviewers would likely demand: removal of the identifying GitHub URL from the blinded manuscript, use of KSM-corrected or excluded 2024 as the primary series, reconciliation of the conflicting Newey-West and bootstrap fatality intervals, stronger prevention/surveillance framing, and more restrained wording around “mismatch” and the count ratio. In its current descriptive form it is borderline for AJIM’s 26% acceptance rate.
+
+## Internal consistency and verification checks
+
+- Arithmetic checks pass for the main reported values: 479,558 to 273,076 is −43.06%; 424,848 to 273,076 is −35.72%; 758 to 970 is +27.97%; the ratio change 17.842 to 35.521 is +99.09%.
+- The 2024 cross-source difference is internally consistent: 342,714 − 267,199 = 75,515; 71,781 + 2,960 + 774 = 75,515; ON and NL are exactly 2.000-fold; 1,046 − 1,042 = 4.
+- Jurisdictional arithmetic reconciles: QC +123 and AB +67 sum to 190; 190/212 = 89.62%; the other eight comparable jurisdictions sum to +14.
+- Table 3 counts and percentages are internally consistent with the text.
+- The X-cell handling is consistent: X is treated as missing, not zero, and PE/YT fatality endpoints are excluded from change comparisons.
+- Abstract numbers match Tables 1–6 and the Results text.
+- Newey-West and bootstrap CIs conflict for accepted fatalities: Table 1 note reports Newey-West 95% CI +0.39% to +1.23%, which excludes zero, while the main Results and Discussion emphasize the bootstrap interval that includes zero. This inconsistency is not explained.
+- The text states “all four fatality scenarios had positive point estimates … but the block bootstrap intervals included zero,” yet only the main and 1993–2023 fatality CIs are reported. The KSM-corrected and 1993–2019 fatality CIs are unverifiable from the text.
+- Reference numbering is in first-appearance order 1–19; the four AJIM self-citations are substantive; the Chinese references are used only as methodological comparators.
+- The blinded main document contains a Data Availability Statement URL that appears to include the author’s name/handle: `https://github.com/wangchengxuanjunhui/awcbc-work-injury-trends`. This is an anonymity breach.
+
+## Problems (P0 / P1 / P2)
+
+**P0**  
+1. The Data Availability Statement in the blinded manuscript contains a GitHub URL with the handle `wangchengxuanjunhui`, which is likely author-identifying and violates AJIM’s fully blinded requirement. Remove or anonymize the URL from the main document and place it only on the separate title page or after acceptance.
+
+**P1**  
+1. The primary trend series uses the 2024 NWISP values for lost-time claims, even though the manuscript shows that ON and NL are each exactly 2.000 times KSM, YT appears only in NWISP, and the total difference closes exactly at 75,515. Since the authors themselves state this “looks more like a data version, double counting, or definitional adjustment,” the primary analysis should exclude 2024 or use the KSM-corrected 2024 value.  
+2. Fatality trend uncertainty is inconsistent: Newey-West CI excludes zero, bootstrap CI includes zero. The paper should present both fully and justify which inferential approach is primary; otherwise the “weaker robustness” claim appears dependent on the chosen bootstrap configuration.  
+3. “Structural mismatch” is overinterpreted. The 2025 structure is a single-year, denominator-free, unstandardized cross-section of acceptance counts; it cannot identify true structural mismatch in risk or prevention priorities. Use “structural differences” or “category discordance” and keep the limitations in the abstract.  
+4. The fatality-to-lost-time-claim count ratio is not a rate and its numerator and denominator are not the same claims. It remains a headline result in the abstract, Table 1, Figure 1, and Conclusions. Reviewers may reasonably ask that it be demoted or renamed clearly as an administrative count ratio.
+
+**P2**  
+1. Provide a supplementary table with the actual QC 2022, ON/NL/YT 2024 anomalous values and adjacent-year replacements.  
+2. Report full bootstrap and Newey-West CIs for all 14 sensitivity scenarios, not selected ones.  
+3. Beta convergence uses only n = 10–11 jurisdictions; label it exploratory or remove it.  
+4. Add more direct use of the 2020–2024 KSM employment-based rates to contextualize the count trends for AJIM’s prevention-oriented readership.  
+5. Reference 7 should be checked for indexing suitability; it appears in an unusual source for an occupational surveillance manuscript.
+
+## Journal fit (AJIM)
+
+The topic fits AJIM’s scope in occupational injury/disease surveillance and workers’ compensation data. The structured abstract is within 250 words, six keywords are provided, the text order follows AJIM style, and references are in AMA numeric order. STROBE is reported, and the three black-and-white figures are acceptable. The four AJIM self-citations are substantive.
+
+The main fit concerns are that the manuscript is entirely descriptive and denominator-free, which may be seen as more suitable for a surveillance or data-quality report than a competitive AJIM research article. The prevention implications are weak and mostly limited to data-version labeling and reporting counts/rates together. The Canada-origin descriptive framing is acceptable, but it needs stronger occupational disease surveillance and prevention relevance. The anonymity breach is a journal-format problem that must be fixed before submission.
+
+## Verdict
+
+**Major revision**
+
+## Top 3 fixes
+
+1. Anonymize the data availability statement by removing the identifying GitHub URL from the blinded main document.  
+2. Make the primary trend estimates exclude or correct the likely-artifact 2024 NWISP values, and report consistent, justified uncertainty for the fatality trend.  
+3. Tone down “structural mismatch” and the fatality-to-lost-time-claim count ratio claims so the abstract, Results, and Conclusions match the descriptive, denominator-free, non-causal limitations already stated in the Methods and Discussion.

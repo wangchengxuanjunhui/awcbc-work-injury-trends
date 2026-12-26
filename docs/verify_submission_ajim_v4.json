@@ -1,0 +1,164 @@
+{
+ "checks_total": 30,
+ "checks_failed": 0,
+ "failed": [],
+ "docx_sha256": "fee7f7b4b205fb355ff9d2f26e5a198a88062c5d263b6592b3d40afc0b56960b",
+ "pdf_sha256": "189ebb98877fade2a7d1c4bb8663e78fd6b42e02287fd0343d8695a9d698fc31",
+ "pdf_pages": 34,
+ "docx_bytes": 1508399,
+ "pdf_bytes": 829704,
+ "standalone_pdf_line_numbers": 802,
+ "max_pdf_line_number": 2025,
+ "checks": [
+  {
+   "name": "source_sha256_unchanged",
+   "pass": true,
+   "detail": "a742030ca619412689ab6caf1cdbaea65a1df09889f9e17cfc444c8b0d3bfa23"
+  },
+  {
+   "name": "table_count_6",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "name": "all_tables_cellwise_match",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "table_row_counts_4_15_13_6_12_5",
+   "pass": true,
+   "detail": "[4, 15, 13, 6, 12, 5]"
+  },
+  {
+   "name": "all_source_paragraphs_present",
+   "pass": true,
+   "detail": "missing=0; "
+  },
+  {
+   "name": "all_numeric_tokens_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "name": "abstract_paragraphs_4",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "name": "abstract_words_245_no_labels",
+   "pass": true,
+   "detail": "245"
+  },
+  {
+   "name": "abstract_words_249_with_labels",
+   "pass": true,
+   "detail": "249"
+  },
+  {
+   "name": "keywords_6",
+   "pass": true,
+   "detail": "[\"workers' compensation\", 'occupational injuries', 'occupational fatalities', 'surveillance', 'long-term trends', 'Canada']"
+  },
+  {
+   "name": "references_19",
+   "pass": true,
+   "detail": "19"
+  },
+  {
+   "name": "figure_legends_3",
+   "pass": true,
+   "detail": "['Figure 1 Annual trends in', 'Figure 2 Long-term change', 'Figure 3 Comparison of th']"
+  },
+  {
+   "name": "embedded_images_3",
+   "pass": true,
+   "detail": "['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png']"
+  },
+  {
+   "name": "docx_line_numbers_continuous",
+   "pass": true,
+   "detail": "lnNumType found"
+  },
+  {
+   "name": "footer_has_PAGE_and_NUMPAGES",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "name": "docx_single_continuous_line_number_block",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "name": "page_A4",
+   "pass": true,
+   "detail": "(21.00086111111111, 29.70036111111111)"
+  },
+  {
+   "name": "margins_2_54cm",
+   "pass": true,
+   "detail": "[2.54, 2.54, 2.54, 2.54]"
+  },
+  {
+   "name": "all_paragraph_runs_times_new_roman",
+   "pass": true,
+   "detail": "runs=113, bad=0"
+  },
+  {
+   "name": "body_paragraphs_double_spaced",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "docx_core_author_empty",
+   "pass": true,
+   "detail": "<?xml version='1.0' encoding='UTF-8' standalone='yes'?>\n<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/package/2006/metadata/core-properties\" xmlns:dc=\"http://purl.org/dc/elements/1.1/"
+  },
+  {
+   "name": "blinded_docx_no_author_identity",
+   "pass": true,
+   "detail": "{'text': [], 'core': []}"
+  },
+  {
+   "name": "pdf_pages_34",
+   "pass": true,
+   "detail": "34"
+  },
+  {
+   "name": "pdf_no_replacement_char",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "name": "pdf_images_3",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "name": "pdf_line_numbers_present",
+   "pass": true,
+   "detail": "802"
+  },
+  {
+   "name": "pdf_contains_title_and_sections",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "blinded_pdf_no_author_identity",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "pdf_text_has_19_references_and_6_tables",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "line_numbers_start_1_and_reach_760",
+   "pass": true,
+   "detail": "(0, 2025)"
+  }
+ ]
+}

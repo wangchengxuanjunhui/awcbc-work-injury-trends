@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-27",
+  "journal": "American Journal of Industrial Medicine",
+  "issn": "0271-3586",
+  "eissn": "1097-0274",
+  "rule": "global rule 23: at least 3 self-citations from target journal, no upper limit, 2021-2026 preferred",
+  "search_queries": [
+    {
+      "query": "workers compensation claim rates occupational injury trends Canada United States",
+      "sources": ["crossref", "openalex", "semanticscholar", "pubmed"],
+      "year_from": 2021,
+      "year_to": 2026,
+      "returned": 14,
+      "ajim_hits": ["10.1002/ajim.23327", "10.1002/ajim.23403"],
+      "note": "OpenAlex and Semantic Scholar rate-limited, not used"
+    },
+    {
+      "query": "American Journal of Industrial Medicine occupational injury surveillance workers compensation claims trends 2022 2023 2024",
+      "sources": ["crossref", "pubmed"],
+      "year_from": 2021,
+      "year_to": 2026,
+      "returned": 16,
+      "ajim_hits": ["10.1002/ajim.23234", "10.1002/ajim.23650", "10.1002/ajim.70079", "10.1002/ajim.23531", "10.1002/ajim.23566"]
+    }
+  ],
+  "selected": [
+    {
+      "role": "new",
+      "authors": "Sears JM, Fulton-Kehoe D, Hogg-Johnson S",
+      "title": "Differential underestimation of work-related reinjury risk for older workers: challenges to producing accurate rate estimates",
+      "journal": "Am J Ind Med",
+      "year": 2022,
+      "volume": 65,
+      "issue": 8,
+      "pages": "627-643",
+      "doi": "10.1002/ajim.23403",
+      "pmid": "35665525",
+      "pmcid": "9354702",
+      "date_online": "2022-06-04",
+      "reference_verify": "VERIFIED",
+      "paper_cite_bibtex": true
+    },
+    {
+      "role": "new",
+      "authors": "Odes R, Lee SJ, Hong O, Kuo WC",
+      "title": "Measuring healthcare workers' workplace violence exposure over time using workers' compensation claims",
+      "journal": "Am J Ind Med",
+      "year": 2026,
+      "volume": 69,
+      "issue": 6,
+      "pages": "473-481",
+      "doi": "10.1002/ajim.70079",
+      "pmid": "41913349",
+      "date_online": "2026-03-30",
+      "reference_verify": "VERIFIED",
+      "paper_cite_bibtex": true
+    },
+    {
+      "role": "existing_10",
+      "authors": "Macpherson RA, Neis B, McLeod CB",
+      "title": "Differences in workers' compensation claim rates for within-province and out-of-province workers in British Columbia, Canada, 2010-2017",
+      "journal": "Am J Ind Med",
+      "year": 2022,
+      "volume": 65,
+      "issue": 3,
+      "pages": "214-227",
+      "doi": "10.1002/ajim.23327",
+      "pmid": "35092041",
+      "date_online": "2022-01-28",
+      "reference_verify": "VERIFIED",
+      "paper_cite_bibtex": true
+    },
+    {
+      "role": "existing_11",
+      "authors": "McLeod CB, Macpherson RA, He A, Amick BC, Koehoorn M, Tompa E",
+      "title": "The impact of regulatory workplace safety inspections on workers' compensation claim rates",
+      "journal": "Am J Ind Med",
+      "year": 2024,
+      "volume": 67,
+      "issue": 10,
+      "pages": "877-887",
+      "doi": "10.1002/ajim.23640",
+      "pmid": "39051851",
+      "date_online": "2024-07-25",
+      "reference_verify": "VERIFIED",
+      "paper_cite_bibtex": true
+    }
+  ],
+  "not_selected": [
+    {"doi": "10.1002/ajim.23531", "reason": "Lee 2023 COVID-19 nursing facility claims, pandemic-specific"},
+    {"doi": "10.1002/ajim.23234", "reason": "Riley & Majano 2021 day laborers and domestic workers, population-specific"},
+    {"doi": "10.1002/ajim.23650", "reason": "Wuellner 2024 syndromic heat illness surveillance, different data source"},
+    {"doi": "10.1002/ajim.23566", "reason": "Kraut 2024 carpal tunnel syndrome Manitoba, single disease"}
+  ],
+  "self_citation_count": 4,
+  "reference_verify_summary": "4 verified, 0 to check, 0 not found"
+}

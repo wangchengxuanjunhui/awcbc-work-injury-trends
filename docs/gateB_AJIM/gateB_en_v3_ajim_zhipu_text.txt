@@ -1,0 +1,38 @@
+## P0 clearance check
+The P0 issue regarding the GitHub URL with the author's full name as username in the blinded main document has been cleared. The author has moved the link to the separate Title Page v2, ensuring that the blinded main document contains no github, username, author name, affiliation, email, or ORCID.
+
+## Verification of v3 fixes
+- **P0-1 fix**: The GitHub URL has been moved to the separate Title Page v2, and the Data Availability Statement in the blinded main document is internally coherent.
+- **P1-1**: The NWISP published main series is justified as a same-source 44-year series, and the KSM-corrected-2024 and through-2023 sensitivity slopes for lost-time claims are reported.
+- **P1-2**: Both the moving-block bootstrap 95% CI and the Newey-West 3-year-lag 95% CI for fatality rise are reported, and the fatality rise is framed as a point-estimate pattern.
+- **P1-3**: Structural mismatch is defined as rank-order inconsistency of the two acceptance count distributions, and the abstract adds point estimates and accepted counts qualifiers.
+- **P1-4**: The count ratio is stated as the relative magnitude of two acceptance counts, not a risk measure.
+- **P1-5**: The abstract Results section now reads as described.
+- **P1-6**: The change from "looks more like ... than" to "is consistent with ... rather than" is consistent.
+- **P1-7**: The beta sample size and sigma series are reported, and the suggestion for publicly maintained count-definition change logs is added.
+- **P2**: Beta convergence is marked as exploratory, and a suggestion for publicly maintained count-definition change logs is added.
+
+## Answers to four gate questions
+1. **Contribution**: The study contributes to the understanding of long-term trends, jurisdictional divergence, and structural mismatch of accepted lost-time claims and accepted fatalities across 12 Canadian workers' compensation jurisdictions, providing a comprehensive analysis of the data.
+2. **Strength**: The analysis is stronger than a simple comparison of the AWCBC annual report tables or a plain descriptive table, as it includes sensitivity analyses, convergence tests, and a cross-source comparison.
+3. **Conclusions**: The conclusions do not exceed the evidence. The fatality trend's bootstrap CI includes zero, and the count ratio is not a rate. The ecological design, single-year 2025 structure, and X-suppressed cells are appropriately noted.
+4. **AJIM fit**: The study fits within the scope of AJIM, with a structured abstract, fully blinded main text, separate title page, COI form, data availability, STROBE, AMA references, and black-and-white figures. The topic and framing are suitable for AJIM's readership.
+
+## Internal consistency and format checks
+The abstract, text, and Tables 1-6 are internally consistent. Arithmetic checks are correct, and definitions and limitations are consistent throughout. Sample-flow arithmetic is consistent, and the 10 per-2025 structure categories are used consistently. Reference numbering and cited studies are accurate, and adherence to AJIM format is maintained. Anonymity is preserved, figure legends are self-contained, and the STROBE statement pointer is present.
+
+## Problems (P0 / P1 / P2)
+- **P0**: No P0.
+- **P1**: The 2024 cross-source difference with no official explanation and the X-suppressed cells in the fatality table are potential issues.
+- **P2**: The beta convergence tests have low power due to the small number of jurisdictions.
+
+## Journal fit (AJIM)
+The study fits within the scope of AJIM, adheres to the journal's format, and is suitable for its readership.
+
+## Verdict
+Verdict = Accept
+
+## Top 3 fixes
+1. Provide an official explanation for the 2024 cross-source difference between NWISP and KSM.
+2. Consider including a more detailed discussion of the limitations of the beta convergence tests due to the small number of jurisdictions.
+3. Clarify the treatment of X-suppressed cells in the fatality table and their impact on the analysis.

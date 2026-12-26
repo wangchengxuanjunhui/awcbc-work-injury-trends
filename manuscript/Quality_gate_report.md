@@ -1,7 +1,7 @@
 # 质量门禁报告（paper_quality_gate）
 
 目录：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-AWCBC索赔死亡趋势
-时间：2026-12-26 15:30
+时间：2026-12-27 05:54
 
 - 创新性：40/40
 - 学术性：30/30
