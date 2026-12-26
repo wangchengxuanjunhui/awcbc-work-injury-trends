@@ -1,0 +1,134 @@
+{
+ "stage": "阶段2-AWCBC索赔死亡趋势",
+ "built_utc": "2026-12-26",
+ "jurisdictions": [
+  "NL",
+  "PE",
+  "NS",
+  "NB",
+  "QC",
+  "ON",
+  "MB",
+  "SK",
+  "AB",
+  "BC",
+  "NT/NU",
+  "YT"
+ ],
+ "ltc_years": [
+  1982,
+  2025
+ ],
+ "fatality_years": [
+  1993,
+  2025
+ ],
+ "ltc_x_cells": 0,
+ "fatality_x_cells": 55,
+ "zero_ltc_cells": [
+  {
+   "jurisdiction": "YT",
+   "year": 1982
+  },
+  {
+   "jurisdiction": "YT",
+   "year": 1983
+  },
+  {
+   "jurisdiction": "YT",
+   "year": 1984
+  },
+  {
+   "jurisdiction": "YT",
+   "year": 1985
+  },
+  {
+   "jurisdiction": "YT",
+   "year": 1986
+  },
+  {
+   "jurisdiction": "YT",
+   "year": 1987
+  },
+  {
+   "jurisdiction": "YT",
+   "year": 1988
+  },
+  {
+   "jurisdiction": "YT",
+   "year": 1989
+  },
+  {
+   "jurisdiction": "YT",
+   "year": 1990
+  }
+ ],
+ "panel_rows_ltc": 528,
+ "panel_rows_fatality": 396,
+ "structure_rows": 54,
+ "structure_meta": {
+  "age": {
+   "sheet_ltc_total": 273076,
+   "sheet_fat_total": 970,
+   "n_categories": 12,
+   "n_suppressed_fat": 1,
+   "n_suppressed_ltc": 0,
+   "categories_missing_from_fat_sheet": [],
+   "categories_missing_from_ltc_sheet": []
+  },
+  "event": {
+   "sheet_ltc_total": 273076,
+   "sheet_fat_total": 970,
+   "n_categories": 9,
+   "n_suppressed_fat": 0,
+   "n_suppressed_ltc": 0,
+   "categories_missing_from_fat_sheet": [],
+   "categories_missing_from_ltc_sheet": []
+  },
+  "industry": {
+   "sheet_ltc_total": 273076,
+   "sheet_fat_total": 970,
+   "n_categories": 21,
+   "n_suppressed_fat": 2,
+   "n_suppressed_ltc": 0,
+   "categories_missing_from_fat_sheet": [
+    "55 - Management of Companies and Enterprises"
+   ],
+   "categories_missing_from_ltc_sheet": []
+  },
+  "occupation": {
+   "sheet_ltc_total": 273076,
+   "sheet_fat_total": 970,
+   "n_categories": 12,
+   "n_suppressed_fat": 1,
+   "n_suppressed_ltc": 0,
+   "categories_missing_from_fat_sheet": [
+    "5 - Occupations in art, culture, recreation and sport"
+   ],
+   "categories_missing_from_ltc_sheet": []
+  }
+ },
+ "tucker_table2_total_2024": [
+  267199,
+  381,
+  661
+ ],
+ "ksm_corrected_2024_national_ltc": 267199,
+ "ksm_corrected_2024_national_fatalities": 1042,
+ "sources_sha256": {
+  "National-Work-Injury-Disease-and-Fatality-Statistics-2023-2025.pdf": "8a3bfa0378bec9d91a25c3e231cec755abdf0d2b6b981cfcd53ae5fb26307f96",
+  "2026ReportonWorkplaceFatalitiesandInjuriesApril27.pdf": "df2c876e2659e643a1e50bbdfd0d4426a2b71256a3456fa50166f829338cc3af",
+  "Lost-time-claims-2025.xlsx": "8f4f1f5ba4d0cffd96e9d336f0e95900167c7551717f8320e3dbbff4065ff6ae",
+  "Lost-Time-Claims-and-Fatalities-2025-by-Age.xlsx": "60d81d57d1f74a05f92a1e66dc29977bdac804e0d37d78b7b13a92709c0d4b47",
+  "Lost-Time-Claims-and-Fatalities-2025-by-Event.xlsx": "8b60cb12113bbf7cb7a89daa6a1054775bbb4c3f5a08119595e67b35b4aaf8a3",
+  "Lost-Time-Claims-and-Fatalities-2025-by-Industry.xlsx": "93e30d48b341d9d4585644931d4c676faf90e9ba64b451b80b50028ce0dcf492",
+  "Lost-Time-Claims-and-Fatalities-2025-by-Occupation.xlsx": "c894c0223bf90d801a142e2a827c158ff2ae6b39f3a3371fac00da713c6272ea"
+ },
+ "outputs": [
+  "ltc_jurisdiction_year_panel.csv",
+  "fatality_jurisdiction_year_panel.csv",
+  "national_series_1982_2025.csv",
+  "ksm_2024_crosswalk.csv",
+  "structure_2025_long.csv"
+ ]
+}

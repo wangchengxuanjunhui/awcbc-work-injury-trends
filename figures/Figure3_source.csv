@@ -1,0 +1,55 @@
+﻿dimension,category,category_cn,lost_time_claims,fatalities,share_ltc_pct,share_fat_pct,fat_suppressed,ltc_suppressed,fat_present_in_sheet,unclassified
+age,15-19 years,15—19 岁,6458,4,2.365,0.412,0,0,1,0
+age,20-24 years,20—24 岁,25521,14,9.346,1.443,0,0,1,0
+age,25-29 years,25—29 岁,32536,23,11.915,2.371,0,0,1,0
+age,30-34 years,30—34 岁,32380,28,11.858,2.887,0,0,1,0
+age,35-39 years,35—39 岁,30698,32,11.242,3.299,0,0,1,0
+age,40-44 years,40—44 岁,30250,27,11.078,2.784,0,0,1,0
+age,45-49 years,45—49 岁,29070,44,10.645,4.536,0,0,1,0
+age,50-54 years,50—54 岁,27927,48,10.227,4.948,0,0,1,0
+age,55-59 years,55—59 岁,25551,86,9.357,8.866,0,0,1,0
+age,60-64 years,60—64 岁,20691,103,7.577,10.619,0,0,1,0
+age,65 years and over,65 岁及以上,11863,560,4.344,57.732,0,0,1,0
+age,Unknown,未知,131,,0.048,,1,0,1,1
+event,0 - Contact with objects and equipment,物体与设备接触,60814,63,22.27,6.495,0,0,1,0
+event,1 - Falls,跌倒,53593,67,19.626,6.907,0,0,1,0
+event,2 - Bodily reaction and exertion,身体反应与用力,101179,29,37.052,2.99,0,0,1,0
+event,3 - Exposure to harmful substances or environments,有害物质接触,23654,620,8.662,63.918,0,0,1,0
+event,4 - Transportation accidents,运输事故,9598,142,3.515,14.639,0,0,1,0
+event,5 - Fires and explosions,火灾与爆炸,372,8,0.136,0.825,0,0,1,0
+event,"6 - Injured by human, animal/insects(nonvenomous) including assaults, violent acts, attacks, harassment",人/动物致伤与暴力,20192,17,7.394,1.753,0,0,1,0
+event,9 - Other events or exposures,其他事件,368,6,0.135,0.619,0,0,1,0
+event,NC - Not coded,未编码,3306,18,1.211,1.856,0,0,1,1
+industry,"11 - Agriculture, Forestry, Fishing and Hunting",农林渔业,6205,183,2.272,18.866,0,0,1,0
+industry,"21 - Mining, quarrying, and oil and gas extraction",采矿与油气,2076,45,0.76,4.639,0,0,1,0
+industry,22 - Utilities,公用事业,757,8,0.277,0.825,0,0,1,0
+industry,23 - Construction,建筑业,26525,155,9.713,15.979,0,0,1,0
+industry,31-33 - Manufacturing,制造业,29993,103,10.983,10.619,0,0,1,0
+industry,41 - Wholesale Trade,批发业,10668,19,3.907,1.959,0,0,1,0
+industry,44-45 - Retail Trade,零售业,22973,11,8.413,1.134,0,0,1,0
+industry,48-49 - Transportation and Warehousing,运输仓储,20414,73,7.476,7.526,0,0,1,0
+industry,51 - Information and Cultural Industries,信息与文化,1683,,0.616,,1,0,1,0
+industry,52 - Finance and Insurance,金融与保险,461,,0.169,,1,0,1,0
+industry,53 - Real Estate and Rental and Leasing,房地产与租赁,2169,5,0.794,0.515,0,0,1,0
+industry,"54 - Professional, Scientific and Technical Services",专业与科技服务,1968,4,0.721,0.412,0,0,1,0
+industry,55 - Management of Companies and Enterprises,企业管理,5,,0.002,,0,0,0,0
+industry,"56 - Administrative and Support, Waste Management and Remediation Services",行政与支持服务,8876,29,3.25,2.99,0,0,1,0
+industry,61 - Educational Services,教育服务,11295,8,4.136,0.825,0,0,1,0
+industry,62 - Health Care and Social Assistance,医疗与社会救助,64281,15,23.54,1.546,0,0,1,0
+industry,"71 - Arts, Entertainment and Recreation",艺术与娱乐,2666,4,0.976,0.412,0,0,1,0
+industry,72 - Accommodation and Food Services,住宿与餐饮,13721,8,5.025,0.825,0,0,1,0
+industry,81 - Other Services (except Public Administration),其他服务,6756,10,2.474,1.031,0,0,1,0
+industry,91 - Public Administration,公共管理,17469,90,6.397,9.278,0,0,1,0
+industry,NC - Not coded,未编码,22115,198,8.098,20.412,0,0,1,1
+occupation,NS - Occupations not stated,职业未说明,263,,0.096,,1,0,1,1
+occupation,0 - Management occupations,管理类,6385,21,2.338,2.165,0,0,1,0
+occupation,"1 - Business, finance and administration occupations",商业金融与行政,11122,15,4.073,1.546,0,0,1,0
+occupation,2 - Natural and applied sciences and related occupations,自然与应用科学,4207,25,1.541,2.577,0,0,1,0
+occupation,3 - Health occupations,卫生职业,45822,11,16.78,1.134,0,0,1,0
+occupation,"4 - Occupations in education, law and social, community and government services",教育法律与社会服务,36109,173,13.223,17.835,0,0,1,0
+occupation,"5 - Occupations in art, culture, recreation and sport",文化艺术与体育,2773,,1.015,,0,0,0,0
+occupation,6 - Sales and service occupations,销售与服务,50832,40,18.615,4.124,0,0,1,0
+occupation,"7 - Trades, transport and equipment operators and related occupations",技工与运输设备操作,85488,469,31.306,48.351,0,0,1,0
+occupation,"8 - Natural resources, agriculture and related production occupations",自然资源与农业,6217,85,2.277,8.763,0,0,1,0
+occupation,9 - Occupations in manufacturing and utilities,制造与公用事业,16576,87,6.07,8.969,0,0,1,0
+occupation,NC - Not coded,未编码,7282,43,2.667,4.433,0,0,1,1

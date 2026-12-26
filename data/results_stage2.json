@@ -1,0 +1,3301 @@
+{
+ "meta": {
+  "stage": "阶段2-AWCBC索赔死亡趋势",
+  "date": "2026-12-26",
+  "n_jurisdictions": 12,
+  "ltc_years": "1982-2025",
+  "fatality_years": "1993-2025",
+  "build_meta_sha256_sources": {
+   "National-Work-Injury-Disease-and-Fatality-Statistics-2023-2025.pdf": "8a3bfa0378bec9d91a25c3e231cec755abdf0d2b6b981cfcd53ae5fb26307f96",
+   "2026ReportonWorkplaceFatalitiesandInjuriesApril27.pdf": "df2c876e2659e643a1e50bbdfd0d4426a2b71256a3456fa50166f829338cc3af",
+   "Lost-time-claims-2025.xlsx": "8f4f1f5ba4d0cffd96e9d336f0e95900167c7551717f8320e3dbbff4065ff6ae",
+   "Lost-Time-Claims-and-Fatalities-2025-by-Age.xlsx": "60d81d57d1f74a05f92a1e66dc29977bdac804e0d37d78b7b13a92709c0d4b47",
+   "Lost-Time-Claims-and-Fatalities-2025-by-Event.xlsx": "8b60cb12113bbf7cb7a89daa6a1054775bbb4c3f5a08119595e67b35b4aaf8a3",
+   "Lost-Time-Claims-and-Fatalities-2025-by-Industry.xlsx": "93e30d48b341d9d4585644931d4c676faf90e9ba64b451b80b50028ce0dcf492",
+   "Lost-Time-Claims-and-Fatalities-2025-by-Occupation.xlsx": "c894c0223bf90d801a142e2a827c158ff2ae6b39f3a3371fac00da713c6272ea"
+  }
+ },
+ "national": {
+  "ltc_1982_2025": {
+   "first_year": 1982,
+   "first": 479558,
+   "last_year": 2025,
+   "last": 273076,
+   "change_pct": -43.06,
+   "log_slope_per_year": -0.02068,
+   "annual_pct": -2.05,
+   "r2": 0.76,
+   "n_years": 44,
+   "peak_year": 1989,
+   "peak": 620979,
+   "trough_year": 2015,
+   "trough": 232629
+  },
+  "ltc_1993_2025": {
+   "first_year": 1993,
+   "first": 424848,
+   "last_year": 2025,
+   "last": 273076,
+   "change_pct": -35.72,
+   "log_slope_per_year": -0.01512,
+   "annual_pct": -1.5,
+   "r2": 0.5528,
+   "n_years": 33,
+   "peak_year": 1994,
+   "peak": 430756,
+   "trough_year": 2015,
+   "trough": 232629
+  },
+  "fat_1993_2025": {
+   "first_year": 1993,
+   "first": 758,
+   "last_year": 2025,
+   "last": 970,
+   "change_pct": 27.97,
+   "log_slope_per_year": 0.00805,
+   "annual_pct": 0.81,
+   "r2": 0.4572,
+   "n_years": 33,
+   "peak_year": 2005,
+   "peak": 1098,
+   "trough_year": 1996,
+   "trough": 703
+  },
+  "fat_1993_2019": {
+   "first_year": 1993,
+   "first": 758,
+   "last_year": 2019,
+   "last": 925,
+   "change_pct": 22.03,
+   "log_slope_per_year": 0.00906,
+   "annual_pct": 0.91,
+   "r2": 0.391,
+   "n_years": 27,
+   "peak_year": 2005,
+   "peak": 1098,
+   "trough_year": 1996,
+   "trough": 703
+  },
+  "fat_1993_2023": {
+   "first_year": 1993,
+   "first": 758,
+   "last_year": 2023,
+   "last": 1057,
+   "change_pct": 39.45,
+   "log_slope_per_year": 0.00854,
+   "annual_pct": 0.86,
+   "r2": 0.4473,
+   "n_years": 31,
+   "peak_year": 2005,
+   "peak": 1098,
+   "trough_year": 1996,
+   "trough": 703
+  },
+  "ratio_per_10000_ltc": {
+   "1993": 17.842,
+   "2025": 35.521,
+   "peak": {
+    "year": 2010,
+    "value": 40.569
+   },
+   "by_year": {
+    "1993": 17.842,
+    "1994": 16.831,
+    "1995": 18.223,
+    "1996": 18.604,
+    "1997": 21.93,
+    "1998": 21.26,
+    "1999": 22.006,
+    "2000": 22.471,
+    "2001": 24.624,
+    "2002": 26.013,
+    "2003": 27.616,
+    "2004": 27.254,
+    "2005": 32.492,
+    "2006": 29.633,
+    "2007": 33.226,
+    "2008": 33.626,
+    "2009": 36.076,
+    "2010": 40.569,
+    "2011": 36.832,
+    "2012": 39.818,
+    "2013": 37.283,
+    "2014": 38.349,
+    "2015": 36.625,
+    "2016": 37.56,
+    "2017": 37.794,
+    "2018": 38.837,
+    "2019": 34.032,
+    "2020": 36.465,
+    "2021": 38.995,
+    "2022": 28.473,
+    "2023": 38.574,
+    "2024": 30.521,
+    "2025": 35.521
+   },
+   "2024_published": 30.521,
+   "2024_ksm_corrected": 38.997
+  },
+  "corr_log_levels_1993_2025": -0.484,
+  "corr_log_yoy_1994_2025": 0.094,
+  "sensitivity_ltc": {
+   "published_1982_2025": {
+    "first_year": 1982,
+    "first": 479558,
+    "last_year": 2025,
+    "last": 273076,
+    "change_pct": -43.06,
+    "log_slope_per_year": -0.02068,
+    "annual_pct": -2.05,
+    "r2": 0.76,
+    "n_years": 44,
+    "peak_year": 1989,
+    "peak": 620979,
+    "trough_year": 2015,
+    "trough": 232629
+   },
+   "published_1982_2023": {
+    "first_year": 1982,
+    "first": 479558,
+    "last_year": 2023,
+    "last": 274022,
+    "change_pct": -42.86,
+    "log_slope_per_year": -0.02268,
+    "annual_pct": -2.24,
+    "r2": 0.8097,
+    "n_years": 42,
+    "peak_year": 1989,
+    "peak": 620979,
+    "trough_year": 2015,
+    "trough": 232629
+   },
+   "published_1993_2025": {
+    "first_year": 1993,
+    "first": 424848,
+    "last_year": 2025,
+    "last": 273076,
+    "change_pct": -35.72,
+    "log_slope_per_year": -0.01512,
+    "annual_pct": -1.5,
+    "r2": 0.5528,
+    "n_years": 33,
+    "peak_year": 1994,
+    "peak": 430756,
+    "trough_year": 2015,
+    "trough": 232629
+   },
+   "published_1993_2023": {
+    "first_year": 1993,
+    "first": 424848,
+    "last_year": 2023,
+    "last": 274022,
+    "change_pct": -35.5,
+    "log_slope_per_year": -0.01805,
+    "annual_pct": -1.79,
+    "r2": 0.6668,
+    "n_years": 31,
+    "peak_year": 1994,
+    "peak": 430756,
+    "trough_year": 2015,
+    "trough": 232629
+   },
+   "ksm2024_1982_2025": {
+    "first_year": 1982,
+    "first": 479558,
+    "last_year": 2025,
+    "last": 273076,
+    "change_pct": -43.06,
+    "log_slope_per_year": -0.0214,
+    "annual_pct": -2.12,
+    "r2": 0.7978,
+    "n_years": 44,
+    "peak_year": 1989,
+    "peak": 620979,
+    "trough_year": 2015,
+    "trough": 232629
+   },
+   "qc2022_adj_1982_2025": {
+    "first_year": 1982,
+    "first": 479558,
+    "last_year": 2025,
+    "last": 273076,
+    "change_pct": -43.06,
+    "log_slope_per_year": -0.02103,
+    "annual_pct": -2.08,
+    "r2": 0.7815,
+    "n_years": 44,
+    "peak_year": 1989,
+    "peak": 620979,
+    "trough_year": 2015,
+    "trough": 232629
+   },
+   "on2024_adj_1982_2025": {
+    "first_year": 1982,
+    "first": 479558,
+    "last_year": 2025,
+    "last": 273076,
+    "change_pct": -43.06,
+    "log_slope_per_year": -0.02133,
+    "annual_pct": -2.11,
+    "r2": 0.7952,
+    "n_years": 44,
+    "peak_year": 1989,
+    "peak": 620979,
+    "trough_year": 2015,
+    "trough": 232629
+   },
+   "breaks_adj_1982_2025": {
+    "first_year": 1982,
+    "first": 479558,
+    "last_year": 2025,
+    "last": 273076,
+    "change_pct": -43.06,
+    "log_slope_per_year": -0.02169,
+    "annual_pct": -2.15,
+    "r2": 0.8173,
+    "n_years": 44,
+    "peak_year": 1989,
+    "peak": 620979,
+    "trough_year": 2015,
+    "trough": 232629
+   },
+   "ksm2024_qc2022_adj_1982_2025": {
+    "first_year": 1982,
+    "first": 479558,
+    "last_year": 2025,
+    "last": 273076,
+    "change_pct": -43.06,
+    "log_slope_per_year": -0.02175,
+    "annual_pct": -2.15,
+    "r2": 0.8199,
+    "n_years": 44,
+    "peak_year": 1989,
+    "peak": 620979,
+    "trough_year": 2015,
+    "trough": 232629
+   },
+   "qc2022_adj_1993_2025": {
+    "first_year": 1993,
+    "first": 424848,
+    "last_year": 2025,
+    "last": 273076,
+    "change_pct": -35.72,
+    "log_slope_per_year": -0.01571,
+    "annual_pct": -1.56,
+    "r2": 0.6037,
+    "n_years": 33,
+    "peak_year": 1994,
+    "peak": 430756,
+    "trough_year": 2015,
+    "trough": 232629
+   }
+  },
+  "sensitivity_fat": {
+   "published_1993_2025": {
+    "first_year": 1993,
+    "first": 758,
+    "last_year": 2025,
+    "last": 970,
+    "change_pct": 27.97,
+    "log_slope_per_year": 0.00805,
+    "annual_pct": 0.81,
+    "r2": 0.4572,
+    "n_years": 33,
+    "peak_year": 2005,
+    "peak": 1098,
+    "trough_year": 1996,
+    "trough": 703
+   },
+   "published_1993_2019": {
+    "first_year": 1993,
+    "first": 758,
+    "last_year": 2019,
+    "last": 925,
+    "change_pct": 22.03,
+    "log_slope_per_year": 0.00906,
+    "annual_pct": 0.91,
+    "r2": 0.391,
+    "n_years": 27,
+    "peak_year": 2005,
+    "peak": 1098,
+    "trough_year": 1996,
+    "trough": 703
+   },
+   "published_1993_2023": {
+    "first_year": 1993,
+    "first": 758,
+    "last_year": 2023,
+    "last": 1057,
+    "change_pct": 39.45,
+    "log_slope_per_year": 0.00854,
+    "annual_pct": 0.86,
+    "r2": 0.4473,
+    "n_years": 31,
+    "peak_year": 2005,
+    "peak": 1098,
+    "trough_year": 1996,
+    "trough": 703
+   },
+   "ksm2024_1993_2025": {
+    "first_year": 1993,
+    "first": 758,
+    "last_year": 2025,
+    "last": 970,
+    "change_pct": 27.97,
+    "log_slope_per_year": 0.00803,
+    "annual_pct": 0.81,
+    "r2": 0.4561,
+    "n_years": 33,
+    "peak_year": 2005,
+    "peak": 1098,
+    "trough_year": 1996,
+    "trough": 703
+   }
+  }
+ },
+ "jurisdiction": {
+  "NL": {
+   "ltc_1982": 7766,
+   "ltc_1993": 6116,
+   "ltc_2025": 2910,
+   "ltc_change_pct_1982_2025": -62.53,
+   "ltc_change_pct_1993_2025": -52.42,
+   "ltc_share_1982_pct": 1.62,
+   "ltc_share_2025_pct": 1.07,
+   "ltc_slope_1982_2025": {
+    "slope": -0.02676,
+    "annual_pct": -2.64,
+    "r2": 0.8224,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.02898,
+    "annual_pct": -2.86,
+    "r2": 0.8934,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 5920,
+   "ksm_2024_ltc": 2960,
+   "ltc_2024_vs_2023_pct": 86.4,
+   "ltc_2024_vs_2025_pct": 103.44,
+   "ltc_2022_vs_2021_pct": 8.82,
+   "fat_1993": 11,
+   "fat_2025": 17,
+   "fat_change_pct_1993_2025": 54.55,
+   "fat_change_abs_1993_2025": 6,
+   "fat_numeric_years_1993_2025": 33,
+   "fat_x_years_1993_2025": 0,
+   "fat_slope_1993_2025": {
+    "slope": 0.00336,
+    "annual_pct": 0.34,
+    "r2": 0.0113,
+    "n": 33
+   },
+   "fat_share_1993_pct": 1.45,
+   "fat_share_2025_pct": 1.75,
+   "fat_per_10000_ltc_1993": 17.99,
+   "fat_per_10000_ltc_2025": 58.42,
+   "fat_per_10000_ltc_2024_published": 43.92,
+   "fat_per_10000_ltc_2024_ksm": 87.84
+  },
+  "PE": {
+   "ltc_1982": 1499,
+   "ltc_1993": 2009,
+   "ltc_2025": 1180,
+   "ltc_change_pct_1982_2025": -21.28,
+   "ltc_change_pct_1993_2025": -41.26,
+   "ltc_share_1982_pct": 0.31,
+   "ltc_share_2025_pct": 0.43,
+   "ltc_slope_1982_2025": {
+    "slope": -0.02258,
+    "annual_pct": -2.23,
+    "r2": 0.555,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.02467,
+    "annual_pct": -2.44,
+    "r2": 0.5823,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 1102,
+   "ksm_2024_ltc": 1102,
+   "ltc_2024_vs_2023_pct": 8.79,
+   "ltc_2024_vs_2025_pct": -6.61,
+   "ltc_2022_vs_2021_pct": 2.82,
+   "fat_1993": null,
+   "fat_2025": 9,
+   "fat_change_pct_1993_2025": null,
+   "fat_change_abs_1993_2025": null,
+   "fat_numeric_years_1993_2025": 12,
+   "fat_x_years_1993_2025": 21,
+   "fat_slope_1993_2025": null,
+   "fat_share_1993_pct": null,
+   "fat_share_2025_pct": 0.93,
+   "fat_per_10000_ltc_1993": null,
+   "fat_per_10000_ltc_2025": 76.27,
+   "fat_per_10000_ltc_2024_published": 54.45,
+   "fat_per_10000_ltc_2024_ksm": 54.45
+  },
+  "NS": {
+   "ltc_1982": 12501,
+   "ltc_1993": 13332,
+   "ltc_2025": 5065,
+   "ltc_change_pct_1982_2025": -59.48,
+   "ltc_change_pct_1993_2025": -62.01,
+   "ltc_share_1982_pct": 2.61,
+   "ltc_share_2025_pct": 1.85,
+   "ltc_slope_1982_2025": {
+    "slope": -0.02353,
+    "annual_pct": -2.33,
+    "r2": 0.9051,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.02375,
+    "annual_pct": -2.35,
+    "r2": 0.8951,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 5491,
+   "ksm_2024_ltc": 5491,
+   "ltc_2024_vs_2023_pct": 0.29,
+   "ltc_2024_vs_2025_pct": 8.41,
+   "ltc_2022_vs_2021_pct": 2.28,
+   "fat_1993": 40,
+   "fat_2025": 27,
+   "fat_change_pct_1993_2025": -32.5,
+   "fat_change_abs_1993_2025": -13,
+   "fat_numeric_years_1993_2025": 33,
+   "fat_x_years_1993_2025": 0,
+   "fat_slope_1993_2025": {
+    "slope": 0.00063,
+    "annual_pct": 0.06,
+    "r2": 0.0003,
+    "n": 33
+   },
+   "fat_share_1993_pct": 5.28,
+   "fat_share_2025_pct": 2.78,
+   "fat_per_10000_ltc_1993": 30.0,
+   "fat_per_10000_ltc_2025": 53.31,
+   "fat_per_10000_ltc_2024_published": 30.96,
+   "fat_per_10000_ltc_2024_ksm": 30.96
+  },
+  "NB": {
+   "ltc_1982": 9696,
+   "ltc_1993": 5647,
+   "ltc_2025": 4130,
+   "ltc_change_pct_1982_2025": -57.41,
+   "ltc_change_pct_1993_2025": -26.86,
+   "ltc_share_1982_pct": 2.02,
+   "ltc_share_2025_pct": 1.51,
+   "ltc_slope_1982_2025": {
+    "slope": -0.02439,
+    "annual_pct": -2.41,
+    "r2": 0.6075,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.02592,
+    "annual_pct": -2.56,
+    "r2": 0.6133,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 4052,
+   "ksm_2024_ltc": 4052,
+   "ltc_2024_vs_2023_pct": 9.87,
+   "ltc_2024_vs_2025_pct": -1.89,
+   "ltc_2022_vs_2021_pct": 1.54,
+   "fat_1993": 14,
+   "fat_2025": 13,
+   "fat_change_pct_1993_2025": -7.14,
+   "fat_change_abs_1993_2025": -1,
+   "fat_numeric_years_1993_2025": 33,
+   "fat_x_years_1993_2025": 0,
+   "fat_slope_1993_2025": {
+    "slope": 0.00549,
+    "annual_pct": 0.55,
+    "r2": 0.0327,
+    "n": 33
+   },
+   "fat_share_1993_pct": 1.85,
+   "fat_share_2025_pct": 1.34,
+   "fat_per_10000_ltc_1993": 24.79,
+   "fat_per_10000_ltc_2025": 31.48,
+   "fat_per_10000_ltc_2024_published": 46.89,
+   "fat_per_10000_ltc_2024_ksm": 46.89
+  },
+  "QC": {
+   "ltc_1982": 159288,
+   "ltc_1993": 135411,
+   "ltc_2025": 75133,
+   "ltc_change_pct_1982_2025": -52.83,
+   "ltc_change_pct_1993_2025": -44.51,
+   "ltc_share_1982_pct": 33.22,
+   "ltc_share_2025_pct": 27.51,
+   "ltc_slope_1982_2025": {
+    "slope": -0.02624,
+    "annual_pct": -2.59,
+    "r2": 0.7644,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.02753,
+    "annual_pct": -2.72,
+    "r2": 0.7663,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 75642,
+   "ksm_2024_ltc": 75642,
+   "ltc_2024_vs_2023_pct": -6.95,
+   "ltc_2024_vs_2025_pct": 0.68,
+   "ltc_2022_vs_2021_pct": 57.49,
+   "fat_1993": 134,
+   "fat_2025": 257,
+   "fat_change_pct_1993_2025": 91.79,
+   "fat_change_abs_1993_2025": 123,
+   "fat_numeric_years_1993_2025": 33,
+   "fat_x_years_1993_2025": 0,
+   "fat_slope_1993_2025": {
+    "slope": 0.01337,
+    "annual_pct": 1.35,
+    "r2": 0.4325,
+    "n": 33
+   },
+   "fat_share_1993_pct": 17.68,
+   "fat_share_2025_pct": 26.49,
+   "fat_per_10000_ltc_1993": 9.9,
+   "fat_per_10000_ltc_2025": 34.21,
+   "fat_per_10000_ltc_2024_published": 32.52,
+   "fat_per_10000_ltc_2024_ksm": 32.52
+  },
+  "ON": {
+   "ltc_1982": 141917,
+   "ltc_1993": 125118,
+   "ltc_2025": 76912,
+   "ltc_change_pct_1982_2025": -45.8,
+   "ltc_change_pct_1993_2025": -38.53,
+   "ltc_share_1982_pct": 29.59,
+   "ltc_share_2025_pct": 28.17,
+   "ltc_slope_1982_2025": {
+    "slope": -0.02693,
+    "annual_pct": -2.66,
+    "r2": 0.6607,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.03148,
+    "annual_pct": -3.1,
+    "r2": 0.8072,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 143562,
+   "ksm_2024_ltc": 71781,
+   "ltc_2024_vs_2023_pct": 99.32,
+   "ltc_2024_vs_2025_pct": 86.66,
+   "ltc_2022_vs_2021_pct": 17.74,
+   "fat_1993": 292,
+   "fat_2025": 317,
+   "fat_change_pct_1993_2025": 8.56,
+   "fat_change_abs_1993_2025": 25,
+   "fat_numeric_years_1993_2025": 33,
+   "fat_x_years_1993_2025": 0,
+   "fat_slope_1993_2025": {
+    "slope": 0.00642,
+    "annual_pct": 0.64,
+    "r2": 0.1184,
+    "n": 33
+   },
+   "fat_share_1993_pct": 38.52,
+   "fat_share_2025_pct": 32.68,
+   "fat_per_10000_ltc_1993": 23.34,
+   "fat_per_10000_ltc_2025": 41.22,
+   "fat_per_10000_ltc_2024_published": 22.29,
+   "fat_per_10000_ltc_2024_ksm": 44.58
+  },
+  "MB": {
+   "ltc_1982": 18558,
+   "ltc_1993": 15327,
+   "ltc_2025": 13988,
+   "ltc_change_pct_1982_2025": -24.63,
+   "ltc_change_pct_1993_2025": -8.74,
+   "ltc_share_1982_pct": 3.87,
+   "ltc_share_2025_pct": 5.12,
+   "ltc_slope_1982_2025": {
+    "slope": -0.01139,
+    "annual_pct": -1.13,
+    "r2": 0.7536,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.01177,
+    "annual_pct": -1.17,
+    "r2": 0.7442,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 14035,
+   "ksm_2024_ltc": 14035,
+   "ltc_2024_vs_2023_pct": 3.02,
+   "ltc_2024_vs_2025_pct": 0.34,
+   "ltc_2022_vs_2021_pct": 9.9,
+   "fat_1993": 25,
+   "fat_2025": 15,
+   "fat_change_pct_1993_2025": -40.0,
+   "fat_change_abs_1993_2025": -10,
+   "fat_numeric_years_1993_2025": 33,
+   "fat_x_years_1993_2025": 0,
+   "fat_slope_1993_2025": {
+    "slope": -0.00795,
+    "annual_pct": -0.79,
+    "r2": 0.1172,
+    "n": 33
+   },
+   "fat_share_1993_pct": 3.3,
+   "fat_share_2025_pct": 1.55,
+   "fat_per_10000_ltc_1993": 16.31,
+   "fat_per_10000_ltc_2025": 10.72,
+   "fat_per_10000_ltc_2024_published": 15.68,
+   "fat_per_10000_ltc_2024_ksm": 15.68
+  },
+  "SK": {
+   "ltc_1982": 15239,
+   "ltc_1993": 12277,
+   "ltc_2025": 8306,
+   "ltc_change_pct_1982_2025": -45.5,
+   "ltc_change_pct_1993_2025": -32.35,
+   "ltc_share_1982_pct": 3.18,
+   "ltc_share_2025_pct": 3.04,
+   "ltc_slope_1982_2025": {
+    "slope": -0.01598,
+    "annual_pct": -1.58,
+    "r2": 0.7354,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.01559,
+    "annual_pct": -1.55,
+    "r2": 0.6997,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 8156,
+   "ksm_2024_ltc": 8156,
+   "ltc_2024_vs_2023_pct": 2.91,
+   "ltc_2024_vs_2025_pct": -1.81,
+   "ltc_2022_vs_2021_pct": 1.73,
+   "fat_1993": 33,
+   "fat_2025": 27,
+   "fat_change_pct_1993_2025": -18.18,
+   "fat_change_abs_1993_2025": -6,
+   "fat_numeric_years_1993_2025": 33,
+   "fat_x_years_1993_2025": 0,
+   "fat_slope_1993_2025": {
+    "slope": 0.00234,
+    "annual_pct": 0.23,
+    "r2": 0.0133,
+    "n": 33
+   },
+   "fat_share_1993_pct": 4.35,
+   "fat_share_2025_pct": 2.78,
+   "fat_per_10000_ltc_1993": 26.88,
+   "fat_per_10000_ltc_2025": 32.51,
+   "fat_per_10000_ltc_2024_published": 33.1,
+   "fat_per_10000_ltc_2024_ksm": 33.1
+  },
+  "AB": {
+   "ltc_1982": 44941,
+   "ltc_1993": 29602,
+   "ltc_2025": 28707,
+   "ltc_change_pct_1982_2025": -36.12,
+   "ltc_change_pct_1993_2025": -3.02,
+   "ltc_share_1982_pct": 9.37,
+   "ltc_share_2025_pct": 10.51,
+   "ltc_slope_1982_2025": {
+    "slope": -0.00965,
+    "annual_pct": -0.96,
+    "r2": 0.5013,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.00995,
+    "annual_pct": -0.99,
+    "r2": 0.4836,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 28286,
+   "ksm_2024_ltc": 28286,
+   "ltc_2024_vs_2023_pct": -3.18,
+   "ltc_2024_vs_2025_pct": -1.47,
+   "ltc_2022_vs_2021_pct": 14.05,
+   "fat_1993": 77,
+   "fat_2025": 144,
+   "fat_change_pct_1993_2025": 87.01,
+   "fat_change_abs_1993_2025": 67,
+   "fat_numeric_years_1993_2025": 33,
+   "fat_x_years_1993_2025": 0,
+   "fat_slope_1993_2025": {
+    "slope": 0.02118,
+    "annual_pct": 2.14,
+    "r2": 0.694,
+    "n": 33
+   },
+   "fat_share_1993_pct": 10.16,
+   "fat_share_2025_pct": 14.85,
+   "fat_per_10000_ltc_1993": 26.01,
+   "fat_per_10000_ltc_2025": 50.16,
+   "fat_per_10000_ltc_2024_published": 71.77,
+   "fat_per_10000_ltc_2024_ksm": 71.77
+  },
+  "BC": {
+   "ltc_1982": 66882,
+   "ltc_1993": 78495,
+   "ltc_2025": 55681,
+   "ltc_change_pct_1982_2025": -16.75,
+   "ltc_change_pct_1993_2025": -29.06,
+   "ltc_share_1982_pct": 13.95,
+   "ltc_share_2025_pct": 20.39,
+   "ltc_slope_1982_2025": {
+    "slope": -0.00874,
+    "annual_pct": -0.87,
+    "r2": 0.4875,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.00927,
+    "annual_pct": -0.92,
+    "r2": 0.4881,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 54993,
+   "ksm_2024_ltc": 54993,
+   "ltc_2024_vs_2023_pct": -0.88,
+   "ltc_2024_vs_2025_pct": -1.24,
+   "ltc_2022_vs_2021_pct": 11.93,
+   "fat_1993": 124,
+   "fat_2025": 138,
+   "fat_change_pct_1993_2025": 11.29,
+   "fat_change_abs_1993_2025": 14,
+   "fat_numeric_years_1993_2025": 33,
+   "fat_x_years_1993_2025": 0,
+   "fat_slope_1993_2025": {
+    "slope": 0.00109,
+    "annual_pct": 0.11,
+    "r2": 0.0082,
+    "n": 33
+   },
+   "fat_share_1993_pct": 16.36,
+   "fat_share_2025_pct": 14.23,
+   "fat_per_10000_ltc_1993": 15.8,
+   "fat_per_10000_ltc_2025": 24.78,
+   "fat_per_10000_ltc_2024_published": 26.55,
+   "fat_per_10000_ltc_2024_ksm": 26.55
+  },
+  "NT/NU": {
+   "ltc_1982": 1271,
+   "ltc_1993": 1058,
+   "ltc_2025": 691,
+   "ltc_change_pct_1982_2025": -45.63,
+   "ltc_change_pct_1993_2025": -34.69,
+   "ltc_share_1982_pct": 0.27,
+   "ltc_share_2025_pct": 0.25,
+   "ltc_slope_1982_2025": {
+    "slope": -0.00887,
+    "annual_pct": -0.88,
+    "r2": 0.5717,
+    "n": 44
+   },
+   "ltc_slope_1982_2023": {
+    "slope": -0.00805,
+    "annual_pct": -0.8,
+    "r2": 0.5087,
+    "n": 42
+   },
+   "nwisp_2024_ltc": 701,
+   "ksm_2024_ltc": 701,
+   "ltc_2024_vs_2023_pct": -5.65,
+   "ltc_2024_vs_2025_pct": 1.45,
+   "ltc_2022_vs_2021_pct": -4.18,
+   "fat_1993": 5,
+   "fat_2025": 4,
+   "fat_change_pct_1993_2025": -20.0,
+   "fat_change_abs_1993_2025": -1,
+   "fat_numeric_years_1993_2025": 24,
+   "fat_x_years_1993_2025": 9,
+   "fat_slope_1993_2025": {
+    "slope": -0.00334,
+    "annual_pct": -0.33,
+    "r2": 0.0054,
+    "n": 24
+   },
+   "fat_share_1993_pct": 0.66,
+   "fat_share_2025_pct": 0.41,
+   "fat_per_10000_ltc_1993": 47.26,
+   "fat_per_10000_ltc_2025": 57.89,
+   "fat_per_10000_ltc_2024_published": 142.65,
+   "fat_per_10000_ltc_2024_ksm": 142.65
+  },
+  "YT": {
+   "ltc_1982": 0,
+   "ltc_1993": 456,
+   "ltc_2025": 373,
+   "ltc_change_pct_1982_2025": null,
+   "ltc_change_pct_1993_2025": -18.2,
+   "ltc_share_1982_pct": 0.0,
+   "ltc_share_2025_pct": 0.14,
+   "ltc_slope_1982_2025": null,
+   "ltc_slope_1982_2023": null,
+   "nwisp_2024_ltc": 774,
+   "ksm_2024_ltc": null,
+   "ltc_2024_vs_2023_pct": 110.9,
+   "ltc_2024_vs_2025_pct": 107.51,
+   "ltc_2022_vs_2021_pct": 20.42,
+   "fat_1993": null,
+   "fat_2025": null,
+   "fat_change_pct_1993_2025": null,
+   "fat_change_abs_1993_2025": null,
+   "fat_numeric_years_1993_2025": 8,
+   "fat_x_years_1993_2025": 25,
+   "fat_slope_1993_2025": null,
+   "fat_share_1993_pct": null,
+   "fat_share_2025_pct": null,
+   "fat_per_10000_ltc_1993": null,
+   "fat_per_10000_ltc_2025": null,
+   "fat_per_10000_ltc_2024_published": 51.68,
+   "fat_per_10000_ltc_2024_ksm": null
+  }
+ },
+ "jurisdiction_counts": {
+  "n_ltc_change_defined": 11,
+  "n_ltc_declined": 11,
+  "n_fat_change_defined": 10,
+  "fat_change_defined_codes": [
+   "NL",
+   "NS",
+   "NB",
+   "QC",
+   "ON",
+   "MB",
+   "SK",
+   "AB",
+   "BC",
+   "NT/NU"
+  ],
+  "n_fat_up": 5,
+  "fat_up_codes": [
+   "NL",
+   "QC",
+   "ON",
+   "AB",
+   "BC"
+  ],
+  "fat_down_codes": [
+   "NS",
+   "NB",
+   "MB",
+   "SK",
+   "NT/NU"
+  ],
+  "fat_per_10000_ltc_2025_min": {
+   "jurisdiction": "MB",
+   "value": 10.72
+  },
+  "fat_per_10000_ltc_2025_max": {
+   "jurisdiction": "PE",
+   "value": 76.27
+  }
+ },
+ "convergence": {
+  "sigma_ln_ltc_by_year": {
+   "1982": 1.612,
+   "1983": 1.623,
+   "1984": 1.644,
+   "1985": 1.649,
+   "1986": 1.696,
+   "1987": 1.668,
+   "1988": 1.625,
+   "1989": 1.624,
+   "1990": 1.642,
+   "1991": 1.934,
+   "1992": 1.854,
+   "1993": 1.822,
+   "1994": 1.82,
+   "1995": 1.781,
+   "1996": 1.784,
+   "1997": 1.815,
+   "1998": 1.849,
+   "1999": 1.818,
+   "2000": 1.847,
+   "2001": 1.815,
+   "2002": 1.805,
+   "2003": 1.823,
+   "2004": 1.851,
+   "2005": 1.851,
+   "2006": 1.845,
+   "2007": 1.795,
+   "2008": 1.782,
+   "2009": 1.753,
+   "2010": 1.727,
+   "2011": 1.699,
+   "2012": 1.718,
+   "2013": 1.733,
+   "2014": 1.697,
+   "2015": 1.721,
+   "2016": 1.706,
+   "2017": 1.704,
+   "2018": 1.733,
+   "2019": 1.739,
+   "2020": 1.792,
+   "2021": 1.802,
+   "2022": 1.871,
+   "2023": 1.829,
+   "2024": 1.783,
+   "2025": 1.82
+  },
+  "sigma_ln_ltc_early_1982_84_mean": 1.626,
+  "sigma_ln_ltc_late_2023_25_mean": 1.811,
+  "sigma_ln_ltc_trend": {
+   "slope": 0.00205,
+   "r2": 0.1078
+  },
+  "sigma_ln_ltc_excl_yt_by_year": {
+   "1982": 1.612,
+   "1983": 1.623,
+   "1984": 1.644,
+   "1985": 1.649,
+   "1986": 1.696,
+   "1987": 1.668,
+   "1988": 1.625,
+   "1989": 1.624,
+   "1990": 1.642,
+   "1991": 1.622,
+   "1992": 1.594,
+   "1993": 1.595,
+   "1994": 1.59,
+   "1995": 1.578,
+   "1996": 1.582,
+   "1997": 1.632,
+   "1998": 1.617,
+   "1999": 1.583,
+   "2000": 1.603,
+   "2001": 1.594,
+   "2002": 1.612,
+   "2003": 1.619,
+   "2004": 1.668,
+   "2005": 1.665,
+   "2006": 1.682,
+   "2007": 1.65,
+   "2008": 1.631,
+   "2009": 1.589,
+   "2010": 1.555,
+   "2011": 1.543,
+   "2012": 1.555,
+   "2013": 1.552,
+   "2014": 1.518,
+   "2015": 1.548,
+   "2016": 1.54,
+   "2017": 1.541,
+   "2018": 1.546,
+   "2019": 1.563,
+   "2020": 1.622,
+   "2021": 1.612,
+   "2022": 1.712,
+   "2023": 1.648,
+   "2024": 1.693,
+   "2025": 1.639
+  },
+  "sigma_ln_ltc_excl_yt_early_mean": 1.626,
+  "sigma_ln_ltc_excl_yt_late_mean": 1.66,
+  "sigma_ln_ltc_excl_yt_trend": {
+   "slope": -0.00079,
+   "r2": 0.0461
+  },
+  "sigma_2024_published": 1.783,
+  "sigma_2024_excl_yt_published": 1.693,
+  "sigma_2024_excl_yt_ksm_corrected": 1.633,
+  "sigma_ln_ltc_excl_yt_late_mean_ksm2024": 1.64,
+  "sigma_ln_fat_by_year": {
+   "1993": 1.268,
+   "1994": 1.347,
+   "1995": 1.078,
+   "1996": 1.348,
+   "1997": 1.344,
+   "1998": 1.123,
+   "1999": 1.076,
+   "2000": 1.291,
+   "2001": 1.408,
+   "2002": 1.367,
+   "2003": 1.461,
+   "2004": 1.376,
+   "2005": 1.327,
+   "2006": 1.361,
+   "2007": 1.404,
+   "2008": 1.413,
+   "2009": 1.133,
+   "2010": 1.406,
+   "2011": 1.2,
+   "2012": 1.379,
+   "2013": 1.29,
+   "2014": 1.502,
+   "2015": 1.077,
+   "2016": 1.231,
+   "2017": 1.467,
+   "2018": 1.249,
+   "2019": 1.378,
+   "2020": 1.216,
+   "2021": 1.38,
+   "2022": 1.297,
+   "2023": 1.305,
+   "2024": 1.492,
+   "2025": 1.47
+  },
+  "sigma_ln_fat_early_1993_95_mean": 1.231,
+  "sigma_ln_fat_late_2023_25_mean": 1.422,
+  "beta_ltc_1982_2025": {
+   "slope": 0.0025,
+   "intercept": -0.6125,
+   "r2": 0.0002,
+   "n": 11
+  },
+  "beta_ltc_1982_2023": {
+   "slope": 0.0104,
+   "intercept": -0.6962,
+   "r2": 0.0045,
+   "n": 11
+  },
+  "beta_fat_1993_2025": {
+   "slope": 0.1206,
+   "intercept": -0.3936,
+   "r2": 0.1394,
+   "n": 10
+  },
+  "top3_share_ltc_1982_pct": 76.8,
+  "top3_share_ltc_2025_pct": 76.1,
+  "hhi_ltc_1982": 0.23,
+  "hhi_ltc_2025": 0.2119
+ },
+ "breaks": {
+  "national_yoy_ltc_top8": [
+   {
+    "year": 2022,
+    "pct": 25.8
+   },
+   {
+    "year": 2024,
+    "pct": 25.07
+   },
+   {
+    "year": 2023,
+    "pct": -21.43
+   },
+   {
+    "year": 2025,
+    "pct": -20.32
+   },
+   {
+    "year": 2009,
+    "pct": -15.44
+   },
+   {
+    "year": 1992,
+    "pct": -12.36
+   },
+   {
+    "year": 1991,
+    "pct": -12.33
+   },
+   {
+    "year": 2021,
+    "pct": 9.4
+   }
+  ],
+  "national_yoy_fat_top8": [
+   {
+    "year": 1997,
+    "pct": 18.49
+   },
+   {
+    "year": 2005,
+    "pct": 18.32
+   },
+   {
+    "year": 2021,
+    "pct": 16.99
+   },
+   {
+    "year": 2006,
+    "pct": -11.11
+   },
+   {
+    "year": 2019,
+    "pct": -9.93
+   },
+   {
+    "year": 2011,
+    "pct": -9.37
+   },
+   {
+    "year": 2009,
+    "pct": -9.28
+   },
+   {
+    "year": 2022,
+    "pct": -8.14
+   }
+  ],
+  "jur_ltc_jumps_ge20": [
+   {
+    "jurisdiction": "YT",
+    "year": 2024,
+    "prev": 367,
+    "cur": 774,
+    "pct": 110.9
+   },
+   {
+    "jurisdiction": "ON",
+    "year": 2024,
+    "prev": 72027,
+    "cur": 143562,
+    "pct": 99.32
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2024,
+    "prev": 3176,
+    "cur": 5920,
+    "pct": 86.4
+   },
+   {
+    "jurisdiction": "QC",
+    "year": 2022,
+    "prev": 78813,
+    "cur": 124123,
+    "pct": 57.49
+   },
+   {
+    "jurisdiction": "YT",
+    "year": 2025,
+    "prev": 774,
+    "cur": 373,
+    "pct": -51.81
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2025,
+    "prev": 5920,
+    "cur": 2910,
+    "pct": -50.84
+   },
+   {
+    "jurisdiction": "ON",
+    "year": 2025,
+    "prev": 143562,
+    "cur": 76912,
+    "pct": -46.43
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 1993,
+    "prev": 10018,
+    "cur": 5647,
+    "pct": -43.63
+   },
+   {
+    "jurisdiction": "QC",
+    "year": 2023,
+    "prev": 124123,
+    "cur": 81291,
+    "pct": -34.51
+   },
+   {
+    "jurisdiction": "YT",
+    "year": 1992,
+    "prev": 321,
+    "cur": 408,
+    "pct": 27.1
+   },
+   {
+    "jurisdiction": "PE",
+    "year": 1997,
+    "prev": 2436,
+    "cur": 1794,
+    "pct": -26.35
+   },
+   {
+    "jurisdiction": "YT",
+    "year": 1998,
+    "prev": 520,
+    "cur": 393,
+    "pct": -24.42
+   },
+   {
+    "jurisdiction": "PE",
+    "year": 2002,
+    "prev": 1779,
+    "cur": 1347,
+    "pct": -24.28
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 1996,
+    "prev": 10463,
+    "cur": 7940,
+    "pct": -24.11
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 1989,
+    "prev": 11219,
+    "cur": 13897,
+    "pct": 23.87
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2020,
+    "prev": 5314,
+    "cur": 4095,
+    "pct": -22.94
+   },
+   {
+    "jurisdiction": "AB",
+    "year": 2023,
+    "prev": 37814,
+    "cur": 29214,
+    "pct": -22.74
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 1993,
+    "prev": 7793,
+    "cur": 6116,
+    "pct": -21.52
+   },
+   {
+    "jurisdiction": "ON",
+    "year": 2021,
+    "prev": 60248,
+    "cur": 72921,
+    "pct": 21.03
+   },
+   {
+    "jurisdiction": "BC",
+    "year": 2009,
+    "prev": 63159,
+    "cur": 49945,
+    "pct": -20.92
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 1995,
+    "prev": 13223,
+    "cur": 10463,
+    "pct": -20.87
+   },
+   {
+    "jurisdiction": "YT",
+    "year": 2022,
+    "prev": 377,
+    "cur": 454,
+    "pct": 20.42
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 1984,
+    "prev": 17759,
+    "cur": 21358,
+    "pct": 20.27
+   },
+   {
+    "jurisdiction": "NT/NU",
+    "year": 1986,
+    "prev": 1198,
+    "cur": 956,
+    "pct": -20.2
+   }
+  ],
+  "jur_fat_jumps_ge30": [
+   {
+    "jurisdiction": "NT/NU",
+    "year": 2011,
+    "prev": 5,
+    "cur": 18,
+    "pct": 260.0
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2018,
+    "prev": 14,
+    "cur": 34,
+    "pct": 142.86
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2004,
+    "prev": 18,
+    "cur": 41,
+    "pct": 127.78
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2001,
+    "prev": 7,
+    "cur": 15,
+    "pct": 114.29
+   },
+   {
+    "jurisdiction": "QC",
+    "year": 1997,
+    "prev": 95,
+    "cur": 202,
+    "pct": 112.63
+   },
+   {
+    "jurisdiction": "PE",
+    "year": 2013,
+    "prev": 4,
+    "cur": 0,
+    "pct": -100.0
+   },
+   {
+    "jurisdiction": "NT/NU",
+    "year": 1995,
+    "prev": 6,
+    "cur": 12,
+    "pct": 100.0
+   },
+   {
+    "jurisdiction": "NT/NU",
+    "year": 2005,
+    "prev": 5,
+    "cur": 10,
+    "pct": 100.0
+   },
+   {
+    "jurisdiction": "YT",
+    "year": 1997,
+    "prev": 4,
+    "cur": 0,
+    "pct": -100.0
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2017,
+    "prev": 13,
+    "cur": 25,
+    "pct": 92.31
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2005,
+    "prev": 14,
+    "cur": 26,
+    "pct": 85.71
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2009,
+    "prev": 23,
+    "cur": 42,
+    "pct": 82.61
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 1994,
+    "prev": 11,
+    "cur": 20,
+    "pct": 81.82
+   },
+   {
+    "jurisdiction": "SK",
+    "year": 2018,
+    "prev": 27,
+    "cur": 48,
+    "pct": 77.78
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2002,
+    "prev": 8,
+    "cur": 14,
+    "pct": 75.0
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2024,
+    "prev": 15,
+    "cur": 26,
+    "pct": 73.33
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2021,
+    "prev": 14,
+    "cur": 24,
+    "pct": 71.43
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2004,
+    "prev": 7,
+    "cur": 12,
+    "pct": 71.43
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 1998,
+    "prev": 19,
+    "cur": 32,
+    "pct": 68.42
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2022,
+    "prev": 18,
+    "cur": 30,
+    "pct": 66.67
+   },
+   {
+    "jurisdiction": "NT/NU",
+    "year": 1996,
+    "prev": 12,
+    "cur": 4,
+    "pct": -66.67
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2000,
+    "prev": 20,
+    "cur": 7,
+    "pct": -65.0
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2008,
+    "prev": 14,
+    "cur": 23,
+    "pct": 64.29
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2012,
+    "prev": 22,
+    "cur": 36,
+    "pct": 63.64
+   },
+   {
+    "jurisdiction": "SK",
+    "year": 2012,
+    "prev": 37,
+    "cur": 60,
+    "pct": 62.16
+   },
+   {
+    "jurisdiction": "NT/NU",
+    "year": 2025,
+    "prev": 10,
+    "cur": 4,
+    "pct": -60.0
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2025,
+    "prev": 17,
+    "cur": 27,
+    "pct": 58.82
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2003,
+    "prev": 17,
+    "cur": 7,
+    "pct": -58.82
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2006,
+    "prev": 27,
+    "cur": 12,
+    "pct": -55.56
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2015,
+    "prev": 18,
+    "cur": 28,
+    "pct": 55.56
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2008,
+    "prev": 9,
+    "cur": 14,
+    "pct": 55.56
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2012,
+    "prev": 9,
+    "cur": 14,
+    "pct": 55.56
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 1995,
+    "prev": 11,
+    "cur": 17,
+    "pct": 54.55
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2010,
+    "prev": 15,
+    "cur": 23,
+    "pct": 53.33
+   },
+   {
+    "jurisdiction": "SK",
+    "year": 2003,
+    "prev": 23,
+    "cur": 35,
+    "pct": 52.17
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2023,
+    "prev": 30,
+    "cur": 15,
+    "pct": -50.0
+   },
+   {
+    "jurisdiction": "PE",
+    "year": 2025,
+    "prev": 6,
+    "cur": 9,
+    "pct": 50.0
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2001,
+    "prev": 16,
+    "cur": 8,
+    "pct": -50.0
+   },
+   {
+    "jurisdiction": "SK",
+    "year": 2010,
+    "prev": 30,
+    "cur": 45,
+    "pct": 50.0
+   },
+   {
+    "jurisdiction": "NT/NU",
+    "year": 2018,
+    "prev": 4,
+    "cur": 6,
+    "pct": 50.0
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2021,
+    "prev": 35,
+    "cur": 18,
+    "pct": -48.57
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2018,
+    "prev": 15,
+    "cur": 22,
+    "pct": 46.67
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2015,
+    "prev": 13,
+    "cur": 19,
+    "pct": 46.15
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2023,
+    "prev": 13,
+    "cur": 19,
+    "pct": 46.15
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2016,
+    "prev": 24,
+    "cur": 13,
+    "pct": -45.83
+   },
+   {
+    "jurisdiction": "NT/NU",
+    "year": 2002,
+    "prev": 11,
+    "cur": 6,
+    "pct": -45.45
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 1994,
+    "prev": 40,
+    "cur": 22,
+    "pct": -45.0
+   },
+   {
+    "jurisdiction": "NT/NU",
+    "year": 2008,
+    "prev": 9,
+    "cur": 5,
+    "pct": -44.44
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2018,
+    "prev": 25,
+    "cur": 36,
+    "pct": 44.0
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2023,
+    "prev": 16,
+    "cur": 23,
+    "pct": 43.75
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2010,
+    "prev": 28,
+    "cur": 16,
+    "pct": -42.86
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2021,
+    "prev": 14,
+    "cur": 20,
+    "pct": 42.86
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2017,
+    "prev": 24,
+    "cur": 14,
+    "pct": -41.67
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2022,
+    "prev": 24,
+    "cur": 14,
+    "pct": -41.67
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2004,
+    "prev": 24,
+    "cur": 14,
+    "pct": -41.67
+   },
+   {
+    "jurisdiction": "SK",
+    "year": 2013,
+    "prev": 60,
+    "cur": 35,
+    "pct": -41.67
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2018,
+    "prev": 17,
+    "cur": 24,
+    "pct": 41.18
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2000,
+    "prev": 27,
+    "cur": 38,
+    "pct": 40.74
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2007,
+    "prev": 15,
+    "cur": 9,
+    "pct": -40.0
+   },
+   {
+    "jurisdiction": "BC",
+    "year": 2005,
+    "prev": 136,
+    "cur": 189,
+    "pct": 38.97
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2019,
+    "prev": 34,
+    "cur": 21,
+    "pct": -38.24
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2011,
+    "prev": 16,
+    "cur": 22,
+    "pct": 37.5
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2014,
+    "prev": 24,
+    "cur": 15,
+    "pct": -37.5
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2021,
+    "prev": 19,
+    "cur": 12,
+    "pct": -36.84
+   },
+   {
+    "jurisdiction": "QC",
+    "year": 1996,
+    "prev": 148,
+    "cur": 95,
+    "pct": -35.81
+   },
+   {
+    "jurisdiction": "BC",
+    "year": 2014,
+    "prev": 128,
+    "cur": 173,
+    "pct": 35.16
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 1998,
+    "prev": 20,
+    "cur": 13,
+    "pct": -35.0
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2009,
+    "prev": 23,
+    "cur": 15,
+    "pct": -34.78
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 1996,
+    "prev": 26,
+    "cur": 17,
+    "pct": -34.62
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2020,
+    "prev": 26,
+    "cur": 35,
+    "pct": 34.62
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2025,
+    "prev": 26,
+    "cur": 17,
+    "pct": -34.62
+   },
+   {
+    "jurisdiction": "SK",
+    "year": 2002,
+    "prev": 35,
+    "cur": 23,
+    "pct": -34.29
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2005,
+    "prev": 41,
+    "cur": 27,
+    "pct": -34.15
+   },
+   {
+    "jurisdiction": "AB",
+    "year": 2009,
+    "prev": 166,
+    "cur": 110,
+    "pct": -33.73
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2020,
+    "prev": 21,
+    "cur": 14,
+    "pct": -33.33
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2013,
+    "prev": 36,
+    "cur": 24,
+    "pct": -33.33
+   },
+   {
+    "jurisdiction": "NT/NU",
+    "year": 2019,
+    "prev": 6,
+    "cur": 4,
+    "pct": -33.33
+   },
+   {
+    "jurisdiction": "AB",
+    "year": 1997,
+    "prev": 91,
+    "cur": 120,
+    "pct": 31.87
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2025,
+    "prev": 22,
+    "cur": 15,
+    "pct": -31.82
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 2001,
+    "prev": 38,
+    "cur": 26,
+    "pct": -31.58
+   },
+   {
+    "jurisdiction": "NB",
+    "year": 2025,
+    "prev": 19,
+    "cur": 13,
+    "pct": -31.58
+   },
+   {
+    "jurisdiction": "MB",
+    "year": 2001,
+    "prev": 19,
+    "cur": 25,
+    "pct": 31.58
+   },
+   {
+    "jurisdiction": "SK",
+    "year": 1997,
+    "prev": 29,
+    "cur": 38,
+    "pct": 31.03
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 1999,
+    "prev": 13,
+    "cur": 17,
+    "pct": 30.77
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2014,
+    "prev": 26,
+    "cur": 18,
+    "pct": -30.77
+   },
+   {
+    "jurisdiction": "NL",
+    "year": 1995,
+    "prev": 20,
+    "cur": 26,
+    "pct": 30.0
+   },
+   {
+    "jurisdiction": "NS",
+    "year": 2013,
+    "prev": 20,
+    "cur": 26,
+    "pct": 30.0
+   }
+  ],
+  "anomalies_2022_2024": {
+   "QC_2022": {
+    "jurisdiction": "QC",
+    "year": 2022,
+    "prev_year_value": 78813,
+    "value": 124123,
+    "next_year_value": 81291,
+    "pct_vs_prev": 57.49,
+    "pct_vs_next": 52.69,
+    "ratio_to_prev": 1.5749,
+    "ratio_to_next": 1.5269
+   },
+   "ON_2024": {
+    "jurisdiction": "ON",
+    "year": 2024,
+    "prev_year_value": 72027,
+    "value": 143562,
+    "next_year_value": 76912,
+    "pct_vs_prev": 99.32,
+    "pct_vs_next": 86.66,
+    "ratio_to_prev": 1.9932,
+    "ratio_to_next": 1.8666
+   },
+   "NL_2024": {
+    "jurisdiction": "NL",
+    "year": 2024,
+    "prev_year_value": 3176,
+    "value": 5920,
+    "next_year_value": 2910,
+    "pct_vs_prev": 86.4,
+    "pct_vs_next": 103.44,
+    "ratio_to_prev": 1.864,
+    "ratio_to_next": 2.0344
+   },
+   "YT_2024": {
+    "jurisdiction": "YT",
+    "year": 2024,
+    "prev_year_value": 367,
+    "value": 774,
+    "next_year_value": 373,
+    "pct_vs_prev": 110.9,
+    "pct_vs_next": 107.51,
+    "ratio_to_prev": 2.109,
+    "ratio_to_next": 2.0751
+   }
+  },
+  "ksm_cross_source": {
+   "n_jurisdictions": 12,
+   "n_jurisdictions_identical": 9,
+   "differing_with_ksm": [
+    {
+     "jurisdiction": "NL",
+     "nwisp_2024": 5920,
+     "ksm_2024": 2960,
+     "difference": 2960,
+     "ratio": 2.0
+    },
+    {
+     "jurisdiction": "ON",
+     "nwisp_2024": 143562,
+     "ksm_2024": 71781,
+     "difference": 71781,
+     "ratio": 2.0
+    }
+   ],
+   "not_in_ksm": [
+    {
+     "jurisdiction": "YT",
+     "nwisp_2024": 774
+    }
+   ],
+   "national_nwisp_2024": 342714,
+   "national_ksm_2024": 267199,
+   "national_difference": 75515,
+   "sum_of_differing_differences": 75515,
+   "fatalities_nwisp_2024": 1046,
+   "fatalities_ksm_2024_injury_plus_disease": 1042,
+   "fatalities_difference": 4,
+   "yt_2024_fatalities": 4,
+   "ksm_injury_2024": 381,
+   "ksm_disease_2024": 661
+  },
+  "external_check": {
+   "checked_date": "2026-12-26",
+   "sources": [
+    "AWCBC NWISP 2023-2025 报告附录 DATA CONSIDERATIONS（第 4-5 页，9 页）",
+    "Tucker 与 Keefe 2026 报告（第 15-16 页 Table 2）",
+    "web_search 三组（Ontario WSIB 2024 lost-time claims、Quebec CNESST 2022、AWCBC 2024 data）"
+   ],
+   "findings": [
+    "NWISP 附录写明各辖区会更新编码结构，Past years' data may be restated；2024 年 ON 与 NL 恰为 KSM 2.000 倍，与重复计数一致，但报告未作解释",
+    "Tucker 与 Keefe 2026 第 15 页注 Yukon Territories 2024 summary data 在 AWCBC 网站不可得，故 YT 2024 不在 KSM",
+    "公开检索未找到 AWCBC 或省机构对 2022 年 QC 与 2024 年 ON/NL/YT 跳升原因的说明"
+   ],
+   "status": "未解释（列为口径断点，按双来源与断点敏感性处理）"
+  }
+ },
+ "structure_2025": {
+  "age": {
+   "total_ltc": 273076,
+   "total_fatalities": 970,
+   "n_categories": 12,
+   "categories": [
+    {
+     "label": "15-19 years",
+     "ltc": 6458,
+     "fat": 4,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 2.365,
+     "share_fat_pct": 0.412,
+     "fatality_share_pct": 0.062,
+     "fat_to_ltc_per_10000": 6.19,
+     "unclassified": false
+    },
+    {
+     "label": "20-24 years",
+     "ltc": 25521,
+     "fat": 14,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 9.346,
+     "share_fat_pct": 1.443,
+     "fatality_share_pct": 0.055,
+     "fat_to_ltc_per_10000": 5.49,
+     "unclassified": false
+    },
+    {
+     "label": "25-29 years",
+     "ltc": 32536,
+     "fat": 23,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 11.915,
+     "share_fat_pct": 2.371,
+     "fatality_share_pct": 0.071,
+     "fat_to_ltc_per_10000": 7.07,
+     "unclassified": false
+    },
+    {
+     "label": "30-34 years",
+     "ltc": 32380,
+     "fat": 28,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 11.858,
+     "share_fat_pct": 2.887,
+     "fatality_share_pct": 0.086,
+     "fat_to_ltc_per_10000": 8.65,
+     "unclassified": false
+    },
+    {
+     "label": "35-39 years",
+     "ltc": 30698,
+     "fat": 32,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 11.242,
+     "share_fat_pct": 3.299,
+     "fatality_share_pct": 0.104,
+     "fat_to_ltc_per_10000": 10.42,
+     "unclassified": false
+    },
+    {
+     "label": "40-44 years",
+     "ltc": 30250,
+     "fat": 27,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 11.078,
+     "share_fat_pct": 2.784,
+     "fatality_share_pct": 0.089,
+     "fat_to_ltc_per_10000": 8.93,
+     "unclassified": false
+    },
+    {
+     "label": "45-49 years",
+     "ltc": 29070,
+     "fat": 44,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 10.645,
+     "share_fat_pct": 4.536,
+     "fatality_share_pct": 0.151,
+     "fat_to_ltc_per_10000": 15.14,
+     "unclassified": false
+    },
+    {
+     "label": "50-54 years",
+     "ltc": 27927,
+     "fat": 48,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 10.227,
+     "share_fat_pct": 4.948,
+     "fatality_share_pct": 0.172,
+     "fat_to_ltc_per_10000": 17.19,
+     "unclassified": false
+    },
+    {
+     "label": "55-59 years",
+     "ltc": 25551,
+     "fat": 86,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 9.357,
+     "share_fat_pct": 8.866,
+     "fatality_share_pct": 0.335,
+     "fat_to_ltc_per_10000": 33.66,
+     "unclassified": false
+    },
+    {
+     "label": "60-64 years",
+     "ltc": 20691,
+     "fat": 103,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 7.577,
+     "share_fat_pct": 10.619,
+     "fatality_share_pct": 0.495,
+     "fat_to_ltc_per_10000": 49.78,
+     "unclassified": false
+    },
+    {
+     "label": "65 years and over",
+     "ltc": 11863,
+     "fat": 560,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 4.344,
+     "share_fat_pct": 57.732,
+     "fatality_share_pct": 4.508,
+     "fat_to_ltc_per_10000": 472.06,
+     "unclassified": false
+    },
+    {
+     "label": "Unknown",
+     "ltc": 131,
+     "fat": null,
+     "ltc_suppressed": false,
+     "fat_suppressed": true,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.048,
+     "share_fat_pct": null,
+     "fatality_share_pct": null,
+     "fat_to_ltc_per_10000": null,
+     "unclassified": true
+    }
+   ],
+   "suppressed_fat_categories": [
+    "Unknown"
+   ],
+   "suppressed_ltc_categories": [],
+   "not_listed_in_fatalities_sheet": [],
+   "unclassified_fatalities": 0,
+   "unclassified_fatalities_share_pct": 0.0,
+   "unclassified_ltc": 131,
+   "unclassified_ltc_share_pct": 0.05,
+   "top5_fatal": [
+    {
+     "label": "65 years and over",
+     "n": 560,
+     "share_pct": 57.73
+    },
+    {
+     "label": "60-64 years",
+     "n": 103,
+     "share_pct": 10.62
+    },
+    {
+     "label": "55-59 years",
+     "n": 86,
+     "share_pct": 8.87
+    },
+    {
+     "label": "50-54 years",
+     "n": 48,
+     "share_pct": 4.95
+    },
+    {
+     "label": "45-49 years",
+     "n": 44,
+     "share_pct": 4.54
+    }
+   ],
+   "top5_ltc": [
+    {
+     "label": "25-29 years",
+     "n": 32536,
+     "share_pct": 11.91
+    },
+    {
+     "label": "30-34 years",
+     "n": 32380,
+     "share_pct": 11.86
+    },
+    {
+     "label": "35-39 years",
+     "n": 30698,
+     "share_pct": 11.24
+    },
+    {
+     "label": "40-44 years",
+     "n": 30250,
+     "share_pct": 11.08
+    },
+    {
+     "label": "45-49 years",
+     "n": 29070,
+     "share_pct": 10.65
+    }
+   ],
+   "top5_fatality_share_pct": [
+    {
+     "label": "65 years and over",
+     "f": 560,
+     "l": 11863,
+     "fatality_share_pct": 4.508
+    },
+    {
+     "label": "60-64 years",
+     "f": 103,
+     "l": 20691,
+     "fatality_share_pct": 0.495
+    },
+    {
+     "label": "55-59 years",
+     "f": 86,
+     "l": 25551,
+     "fatality_share_pct": 0.335
+    },
+    {
+     "label": "50-54 years",
+     "f": 48,
+     "l": 27927,
+     "fatality_share_pct": 0.172
+    },
+    {
+     "label": "45-49 years",
+     "f": 44,
+     "l": 29070,
+     "fatality_share_pct": 0.151
+    }
+   ],
+   "top5_fat_to_ltc_per_10000": [
+    {
+     "label": "65 years and over",
+     "f": 560,
+     "l": 11863,
+     "per_10000": 472.06
+    },
+    {
+     "label": "60-64 years",
+     "f": 103,
+     "l": 20691,
+     "per_10000": 49.78
+    },
+    {
+     "label": "55-59 years",
+     "f": 86,
+     "l": 25551,
+     "per_10000": 33.66
+    },
+    {
+     "label": "50-54 years",
+     "f": 48,
+     "l": 27927,
+     "per_10000": 17.19
+    },
+    {
+     "label": "45-49 years",
+     "f": 44,
+     "l": 29070,
+     "per_10000": 15.14
+    }
+   ],
+   "spearman_ltc_vs_fat_all": -0.218,
+   "spearman_ltc_vs_fat_classified": -0.218,
+   "n_both_numeric": 11,
+   "n_both_classified": 11,
+   "fatal_top_category": "65 years and over",
+   "fatal_top_category_ltc_rank": 10,
+   "ltc_top_category": "25-29 years",
+   "ltc_top_category_fat_rank": 9,
+   "top5_overlap_n": 1
+  },
+  "event": {
+   "total_ltc": 273076,
+   "total_fatalities": 970,
+   "n_categories": 9,
+   "categories": [
+    {
+     "label": "0 - Contact with objects and equipment",
+     "ltc": 60814,
+     "fat": 63,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 22.27,
+     "share_fat_pct": 6.495,
+     "fatality_share_pct": 0.103,
+     "fat_to_ltc_per_10000": 10.36,
+     "unclassified": false
+    },
+    {
+     "label": "1 - Falls",
+     "ltc": 53593,
+     "fat": 67,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 19.626,
+     "share_fat_pct": 6.907,
+     "fatality_share_pct": 0.125,
+     "fat_to_ltc_per_10000": 12.5,
+     "unclassified": false
+    },
+    {
+     "label": "2 - Bodily reaction and exertion",
+     "ltc": 101179,
+     "fat": 29,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 37.052,
+     "share_fat_pct": 2.99,
+     "fatality_share_pct": 0.029,
+     "fat_to_ltc_per_10000": 2.87,
+     "unclassified": false
+    },
+    {
+     "label": "3 - Exposure to harmful substances or environments",
+     "ltc": 23654,
+     "fat": 620,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 8.662,
+     "share_fat_pct": 63.918,
+     "fatality_share_pct": 2.554,
+     "fat_to_ltc_per_10000": 262.11,
+     "unclassified": false
+    },
+    {
+     "label": "4 - Transportation accidents",
+     "ltc": 9598,
+     "fat": 142,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 3.515,
+     "share_fat_pct": 14.639,
+     "fatality_share_pct": 1.458,
+     "fat_to_ltc_per_10000": 147.95,
+     "unclassified": false
+    },
+    {
+     "label": "5 - Fires and explosions",
+     "ltc": 372,
+     "fat": 8,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.136,
+     "share_fat_pct": 0.825,
+     "fatality_share_pct": 2.105,
+     "fat_to_ltc_per_10000": 215.05,
+     "unclassified": false
+    },
+    {
+     "label": "6 - Injured by human, animal/insects(nonvenomous) including assaults, violent acts, attacks, harassment",
+     "ltc": 20192,
+     "fat": 17,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 7.394,
+     "share_fat_pct": 1.753,
+     "fatality_share_pct": 0.084,
+     "fat_to_ltc_per_10000": 8.42,
+     "unclassified": false
+    },
+    {
+     "label": "9 - Other events or exposures",
+     "ltc": 368,
+     "fat": 6,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.135,
+     "share_fat_pct": 0.619,
+     "fatality_share_pct": 1.604,
+     "fat_to_ltc_per_10000": 163.04,
+     "unclassified": false
+    },
+    {
+     "label": "NC - Not coded",
+     "ltc": 3306,
+     "fat": 18,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 1.211,
+     "share_fat_pct": 1.856,
+     "fatality_share_pct": 0.542,
+     "fat_to_ltc_per_10000": 54.45,
+     "unclassified": true
+    }
+   ],
+   "suppressed_fat_categories": [],
+   "suppressed_ltc_categories": [],
+   "not_listed_in_fatalities_sheet": [],
+   "unclassified_fatalities": 18,
+   "unclassified_fatalities_share_pct": 1.86,
+   "unclassified_ltc": 3306,
+   "unclassified_ltc_share_pct": 1.21,
+   "top5_fatal": [
+    {
+     "label": "3 - Exposure to harmful substances or environments",
+     "n": 620,
+     "share_pct": 63.92
+    },
+    {
+     "label": "4 - Transportation accidents",
+     "n": 142,
+     "share_pct": 14.64
+    },
+    {
+     "label": "1 - Falls",
+     "n": 67,
+     "share_pct": 6.91
+    },
+    {
+     "label": "0 - Contact with objects and equipment",
+     "n": 63,
+     "share_pct": 6.49
+    },
+    {
+     "label": "2 - Bodily reaction and exertion",
+     "n": 29,
+     "share_pct": 2.99
+    }
+   ],
+   "top5_ltc": [
+    {
+     "label": "2 - Bodily reaction and exertion",
+     "n": 101179,
+     "share_pct": 37.05
+    },
+    {
+     "label": "0 - Contact with objects and equipment",
+     "n": 60814,
+     "share_pct": 22.27
+    },
+    {
+     "label": "1 - Falls",
+     "n": 53593,
+     "share_pct": 19.63
+    },
+    {
+     "label": "3 - Exposure to harmful substances or environments",
+     "n": 23654,
+     "share_pct": 8.66
+    },
+    {
+     "label": "6 - Injured by human, animal/insects(nonvenomous) including assaults, violent acts, attacks, harassment",
+     "n": 20192,
+     "share_pct": 7.39
+    }
+   ],
+   "top5_fatality_share_pct": [
+    {
+     "label": "3 - Exposure to harmful substances or environments",
+     "f": 620,
+     "l": 23654,
+     "fatality_share_pct": 2.554
+    },
+    {
+     "label": "5 - Fires and explosions",
+     "f": 8,
+     "l": 372,
+     "fatality_share_pct": 2.105
+    },
+    {
+     "label": "9 - Other events or exposures",
+     "f": 6,
+     "l": 368,
+     "fatality_share_pct": 1.604
+    },
+    {
+     "label": "4 - Transportation accidents",
+     "f": 142,
+     "l": 9598,
+     "fatality_share_pct": 1.458
+    },
+    {
+     "label": "NC - Not coded",
+     "f": 18,
+     "l": 3306,
+     "fatality_share_pct": 0.542
+    }
+   ],
+   "top5_fat_to_ltc_per_10000": [
+    {
+     "label": "3 - Exposure to harmful substances or environments",
+     "f": 620,
+     "l": 23654,
+     "per_10000": 262.11
+    },
+    {
+     "label": "5 - Fires and explosions",
+     "f": 8,
+     "l": 372,
+     "per_10000": 215.05
+    },
+    {
+     "label": "9 - Other events or exposures",
+     "f": 6,
+     "l": 368,
+     "per_10000": 163.04
+    },
+    {
+     "label": "4 - Transportation accidents",
+     "f": 142,
+     "l": 9598,
+     "per_10000": 147.95
+    },
+    {
+     "label": "NC - Not coded",
+     "f": 18,
+     "l": 3306,
+     "per_10000": 54.45
+    }
+   ],
+   "spearman_ltc_vs_fat_all": 0.583,
+   "spearman_ltc_vs_fat_classified": 0.452,
+   "n_both_numeric": 9,
+   "n_both_classified": 8,
+   "fatal_top_category": "3 - Exposure to harmful substances or environments",
+   "fatal_top_category_ltc_rank": 4,
+   "ltc_top_category": "2 - Bodily reaction and exertion",
+   "ltc_top_category_fat_rank": 5,
+   "top5_overlap_n": 4
+  },
+  "industry": {
+   "total_ltc": 273076,
+   "total_fatalities": 970,
+   "n_categories": 21,
+   "categories": [
+    {
+     "label": "11 - Agriculture, Forestry, Fishing and Hunting",
+     "ltc": 6205,
+     "fat": 183,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 2.272,
+     "share_fat_pct": 18.866,
+     "fatality_share_pct": 2.865,
+     "fat_to_ltc_per_10000": 294.92,
+     "unclassified": false
+    },
+    {
+     "label": "21 - Mining, quarrying, and oil and gas extraction",
+     "ltc": 2076,
+     "fat": 45,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.76,
+     "share_fat_pct": 4.639,
+     "fatality_share_pct": 2.122,
+     "fat_to_ltc_per_10000": 216.76,
+     "unclassified": false
+    },
+    {
+     "label": "22 - Utilities",
+     "ltc": 757,
+     "fat": 8,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.277,
+     "share_fat_pct": 0.825,
+     "fatality_share_pct": 1.046,
+     "fat_to_ltc_per_10000": 105.68,
+     "unclassified": false
+    },
+    {
+     "label": "23 - Construction",
+     "ltc": 26525,
+     "fat": 155,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 9.713,
+     "share_fat_pct": 15.979,
+     "fatality_share_pct": 0.581,
+     "fat_to_ltc_per_10000": 58.44,
+     "unclassified": false
+    },
+    {
+     "label": "31-33 - Manufacturing",
+     "ltc": 29993,
+     "fat": 103,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 10.983,
+     "share_fat_pct": 10.619,
+     "fatality_share_pct": 0.342,
+     "fat_to_ltc_per_10000": 34.34,
+     "unclassified": false
+    },
+    {
+     "label": "41 - Wholesale Trade",
+     "ltc": 10668,
+     "fat": 19,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 3.907,
+     "share_fat_pct": 1.959,
+     "fatality_share_pct": 0.178,
+     "fat_to_ltc_per_10000": 17.81,
+     "unclassified": false
+    },
+    {
+     "label": "44-45 - Retail Trade",
+     "ltc": 22973,
+     "fat": 11,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 8.413,
+     "share_fat_pct": 1.134,
+     "fatality_share_pct": 0.048,
+     "fat_to_ltc_per_10000": 4.79,
+     "unclassified": false
+    },
+    {
+     "label": "48-49 - Transportation and Warehousing",
+     "ltc": 20414,
+     "fat": 73,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 7.476,
+     "share_fat_pct": 7.526,
+     "fatality_share_pct": 0.356,
+     "fat_to_ltc_per_10000": 35.76,
+     "unclassified": false
+    },
+    {
+     "label": "51 - Information and Cultural Industries",
+     "ltc": 1683,
+     "fat": null,
+     "ltc_suppressed": false,
+     "fat_suppressed": true,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.616,
+     "share_fat_pct": null,
+     "fatality_share_pct": null,
+     "fat_to_ltc_per_10000": null,
+     "unclassified": false
+    },
+    {
+     "label": "52 - Finance and Insurance",
+     "ltc": 461,
+     "fat": null,
+     "ltc_suppressed": false,
+     "fat_suppressed": true,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.169,
+     "share_fat_pct": null,
+     "fatality_share_pct": null,
+     "fat_to_ltc_per_10000": null,
+     "unclassified": false
+    },
+    {
+     "label": "53 - Real Estate and Rental and Leasing",
+     "ltc": 2169,
+     "fat": 5,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.794,
+     "share_fat_pct": 0.515,
+     "fatality_share_pct": 0.23,
+     "fat_to_ltc_per_10000": 23.05,
+     "unclassified": false
+    },
+    {
+     "label": "54 - Professional, Scientific and Technical Services",
+     "ltc": 1968,
+     "fat": 4,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.721,
+     "share_fat_pct": 0.412,
+     "fatality_share_pct": 0.203,
+     "fat_to_ltc_per_10000": 20.33,
+     "unclassified": false
+    },
+    {
+     "label": "55 - Management of Companies and Enterprises",
+     "ltc": 5,
+     "fat": null,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": false,
+     "share_ltc_pct": 0.002,
+     "share_fat_pct": null,
+     "fatality_share_pct": null,
+     "fat_to_ltc_per_10000": null,
+     "unclassified": false
+    },
+    {
+     "label": "56 - Administrative and Support, Waste Management and Remediation Services",
+     "ltc": 8876,
+     "fat": 29,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 3.25,
+     "share_fat_pct": 2.99,
+     "fatality_share_pct": 0.326,
+     "fat_to_ltc_per_10000": 32.67,
+     "unclassified": false
+    },
+    {
+     "label": "61 - Educational Services",
+     "ltc": 11295,
+     "fat": 8,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 4.136,
+     "share_fat_pct": 0.825,
+     "fatality_share_pct": 0.071,
+     "fat_to_ltc_per_10000": 7.08,
+     "unclassified": false
+    },
+    {
+     "label": "62 - Health Care and Social Assistance",
+     "ltc": 64281,
+     "fat": 15,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 23.54,
+     "share_fat_pct": 1.546,
+     "fatality_share_pct": 0.023,
+     "fat_to_ltc_per_10000": 2.33,
+     "unclassified": false
+    },
+    {
+     "label": "71 - Arts, Entertainment and Recreation",
+     "ltc": 2666,
+     "fat": 4,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.976,
+     "share_fat_pct": 0.412,
+     "fatality_share_pct": 0.15,
+     "fat_to_ltc_per_10000": 15.0,
+     "unclassified": false
+    },
+    {
+     "label": "72 - Accommodation and Food Services",
+     "ltc": 13721,
+     "fat": 8,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 5.025,
+     "share_fat_pct": 0.825,
+     "fatality_share_pct": 0.058,
+     "fat_to_ltc_per_10000": 5.83,
+     "unclassified": false
+    },
+    {
+     "label": "81 - Other Services (except Public Administration)",
+     "ltc": 6756,
+     "fat": 10,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 2.474,
+     "share_fat_pct": 1.031,
+     "fatality_share_pct": 0.148,
+     "fat_to_ltc_per_10000": 14.8,
+     "unclassified": false
+    },
+    {
+     "label": "91 - Public Administration",
+     "ltc": 17469,
+     "fat": 90,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 6.397,
+     "share_fat_pct": 9.278,
+     "fatality_share_pct": 0.513,
+     "fat_to_ltc_per_10000": 51.52,
+     "unclassified": false
+    },
+    {
+     "label": "NC - Not coded",
+     "ltc": 22115,
+     "fat": 198,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 8.098,
+     "share_fat_pct": 20.412,
+     "fatality_share_pct": 0.887,
+     "fat_to_ltc_per_10000": 89.53,
+     "unclassified": true
+    }
+   ],
+   "suppressed_fat_categories": [
+    "51 - Information and Cultural Industries",
+    "52 - Finance and Insurance"
+   ],
+   "suppressed_ltc_categories": [],
+   "not_listed_in_fatalities_sheet": [
+    "55 - Management of Companies and Enterprises"
+   ],
+   "unclassified_fatalities": 198,
+   "unclassified_fatalities_share_pct": 20.41,
+   "unclassified_ltc": 22115,
+   "unclassified_ltc_share_pct": 8.1,
+   "top5_fatal": [
+    {
+     "label": "NC - Not coded",
+     "n": 198,
+     "share_pct": 20.41
+    },
+    {
+     "label": "11 - Agriculture, Forestry, Fishing and Hunting",
+     "n": 183,
+     "share_pct": 18.87
+    },
+    {
+     "label": "23 - Construction",
+     "n": 155,
+     "share_pct": 15.98
+    },
+    {
+     "label": "31-33 - Manufacturing",
+     "n": 103,
+     "share_pct": 10.62
+    },
+    {
+     "label": "91 - Public Administration",
+     "n": 90,
+     "share_pct": 9.28
+    }
+   ],
+   "top5_ltc": [
+    {
+     "label": "62 - Health Care and Social Assistance",
+     "n": 64281,
+     "share_pct": 23.54
+    },
+    {
+     "label": "31-33 - Manufacturing",
+     "n": 29993,
+     "share_pct": 10.98
+    },
+    {
+     "label": "23 - Construction",
+     "n": 26525,
+     "share_pct": 9.71
+    },
+    {
+     "label": "44-45 - Retail Trade",
+     "n": 22973,
+     "share_pct": 8.41
+    },
+    {
+     "label": "NC - Not coded",
+     "n": 22115,
+     "share_pct": 8.1
+    }
+   ],
+   "top5_fatality_share_pct": [
+    {
+     "label": "11 - Agriculture, Forestry, Fishing and Hunting",
+     "f": 183,
+     "l": 6205,
+     "fatality_share_pct": 2.865
+    },
+    {
+     "label": "21 - Mining, quarrying, and oil and gas extraction",
+     "f": 45,
+     "l": 2076,
+     "fatality_share_pct": 2.122
+    },
+    {
+     "label": "22 - Utilities",
+     "f": 8,
+     "l": 757,
+     "fatality_share_pct": 1.046
+    },
+    {
+     "label": "NC - Not coded",
+     "f": 198,
+     "l": 22115,
+     "fatality_share_pct": 0.887
+    },
+    {
+     "label": "23 - Construction",
+     "f": 155,
+     "l": 26525,
+     "fatality_share_pct": 0.581
+    }
+   ],
+   "top5_fat_to_ltc_per_10000": [
+    {
+     "label": "11 - Agriculture, Forestry, Fishing and Hunting",
+     "f": 183,
+     "l": 6205,
+     "per_10000": 294.92
+    },
+    {
+     "label": "21 - Mining, quarrying, and oil and gas extraction",
+     "f": 45,
+     "l": 2076,
+     "per_10000": 216.76
+    },
+    {
+     "label": "22 - Utilities",
+     "f": 8,
+     "l": 757,
+     "per_10000": 105.68
+    },
+    {
+     "label": "NC - Not coded",
+     "f": 198,
+     "l": 22115,
+     "per_10000": 89.53
+    },
+    {
+     "label": "23 - Construction",
+     "f": 155,
+     "l": 26525,
+     "per_10000": 58.44
+    }
+   ],
+   "spearman_ltc_vs_fat_all": 0.528,
+   "spearman_ltc_vs_fat_classified": 0.498,
+   "n_both_numeric": 18,
+   "n_both_classified": 17,
+   "fatal_top_category": "NC - Not coded",
+   "fatal_top_category_ltc_rank": 5,
+   "ltc_top_category": "62 - Health Care and Social Assistance",
+   "ltc_top_category_fat_rank": 10,
+   "top5_overlap_n": 3
+  },
+  "occupation": {
+   "total_ltc": 273076,
+   "total_fatalities": 970,
+   "n_categories": 12,
+   "categories": [
+    {
+     "label": "NS - Occupations not stated",
+     "ltc": 263,
+     "fat": null,
+     "ltc_suppressed": false,
+     "fat_suppressed": true,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 0.096,
+     "share_fat_pct": null,
+     "fatality_share_pct": null,
+     "fat_to_ltc_per_10000": null,
+     "unclassified": true
+    },
+    {
+     "label": "0 - Management occupations",
+     "ltc": 6385,
+     "fat": 21,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 2.338,
+     "share_fat_pct": 2.165,
+     "fatality_share_pct": 0.328,
+     "fat_to_ltc_per_10000": 32.89,
+     "unclassified": false
+    },
+    {
+     "label": "1 - Business, finance and administration occupations",
+     "ltc": 11122,
+     "fat": 15,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 4.073,
+     "share_fat_pct": 1.546,
+     "fatality_share_pct": 0.135,
+     "fat_to_ltc_per_10000": 13.49,
+     "unclassified": false
+    },
+    {
+     "label": "2 - Natural and applied sciences and related occupations",
+     "ltc": 4207,
+     "fat": 25,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 1.541,
+     "share_fat_pct": 2.577,
+     "fatality_share_pct": 0.591,
+     "fat_to_ltc_per_10000": 59.42,
+     "unclassified": false
+    },
+    {
+     "label": "3 - Health occupations",
+     "ltc": 45822,
+     "fat": 11,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 16.78,
+     "share_fat_pct": 1.134,
+     "fatality_share_pct": 0.024,
+     "fat_to_ltc_per_10000": 2.4,
+     "unclassified": false
+    },
+    {
+     "label": "4 - Occupations in education, law and social, community and government services",
+     "ltc": 36109,
+     "fat": 173,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 13.223,
+     "share_fat_pct": 17.835,
+     "fatality_share_pct": 0.477,
+     "fat_to_ltc_per_10000": 47.91,
+     "unclassified": false
+    },
+    {
+     "label": "5 - Occupations in art, culture, recreation and sport",
+     "ltc": 2773,
+     "fat": null,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": false,
+     "share_ltc_pct": 1.015,
+     "share_fat_pct": null,
+     "fatality_share_pct": null,
+     "fat_to_ltc_per_10000": null,
+     "unclassified": false
+    },
+    {
+     "label": "6 - Sales and service occupations",
+     "ltc": 50832,
+     "fat": 40,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 18.615,
+     "share_fat_pct": 4.124,
+     "fatality_share_pct": 0.079,
+     "fat_to_ltc_per_10000": 7.87,
+     "unclassified": false
+    },
+    {
+     "label": "7 - Trades, transport and equipment operators and related occupations",
+     "ltc": 85488,
+     "fat": 469,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 31.306,
+     "share_fat_pct": 48.351,
+     "fatality_share_pct": 0.546,
+     "fat_to_ltc_per_10000": 54.86,
+     "unclassified": false
+    },
+    {
+     "label": "8 - Natural resources, agriculture and related production occupations",
+     "ltc": 6217,
+     "fat": 85,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 2.277,
+     "share_fat_pct": 8.763,
+     "fatality_share_pct": 1.349,
+     "fat_to_ltc_per_10000": 136.72,
+     "unclassified": false
+    },
+    {
+     "label": "9 - Occupations in manufacturing and utilities",
+     "ltc": 16576,
+     "fat": 87,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 6.07,
+     "share_fat_pct": 8.969,
+     "fatality_share_pct": 0.522,
+     "fat_to_ltc_per_10000": 52.49,
+     "unclassified": false
+    },
+    {
+     "label": "NC - Not coded",
+     "ltc": 7282,
+     "fat": 43,
+     "ltc_suppressed": false,
+     "fat_suppressed": false,
+     "fat_present_in_sheet": true,
+     "share_ltc_pct": 2.667,
+     "share_fat_pct": 4.433,
+     "fatality_share_pct": 0.587,
+     "fat_to_ltc_per_10000": 59.05,
+     "unclassified": true
+    }
+   ],
+   "suppressed_fat_categories": [
+    "NS - Occupations not stated"
+   ],
+   "suppressed_ltc_categories": [],
+   "not_listed_in_fatalities_sheet": [
+    "5 - Occupations in art, culture, recreation and sport"
+   ],
+   "unclassified_fatalities": 43,
+   "unclassified_fatalities_share_pct": 4.43,
+   "unclassified_ltc": 7545,
+   "unclassified_ltc_share_pct": 2.76,
+   "top5_fatal": [
+    {
+     "label": "7 - Trades, transport and equipment operators and related occupations",
+     "n": 469,
+     "share_pct": 48.35
+    },
+    {
+     "label": "4 - Occupations in education, law and social, community and government services",
+     "n": 173,
+     "share_pct": 17.84
+    },
+    {
+     "label": "9 - Occupations in manufacturing and utilities",
+     "n": 87,
+     "share_pct": 8.97
+    },
+    {
+     "label": "8 - Natural resources, agriculture and related production occupations",
+     "n": 85,
+     "share_pct": 8.76
+    },
+    {
+     "label": "NC - Not coded",
+     "n": 43,
+     "share_pct": 4.43
+    }
+   ],
+   "top5_ltc": [
+    {
+     "label": "7 - Trades, transport and equipment operators and related occupations",
+     "n": 85488,
+     "share_pct": 31.31
+    },
+    {
+     "label": "6 - Sales and service occupations",
+     "n": 50832,
+     "share_pct": 18.61
+    },
+    {
+     "label": "3 - Health occupations",
+     "n": 45822,
+     "share_pct": 16.78
+    },
+    {
+     "label": "4 - Occupations in education, law and social, community and government services",
+     "n": 36109,
+     "share_pct": 13.22
+    },
+    {
+     "label": "9 - Occupations in manufacturing and utilities",
+     "n": 16576,
+     "share_pct": 6.07
+    }
+   ],
+   "top5_fatality_share_pct": [
+    {
+     "label": "8 - Natural resources, agriculture and related production occupations",
+     "f": 85,
+     "l": 6217,
+     "fatality_share_pct": 1.349
+    },
+    {
+     "label": "2 - Natural and applied sciences and related occupations",
+     "f": 25,
+     "l": 4207,
+     "fatality_share_pct": 0.591
+    },
+    {
+     "label": "NC - Not coded",
+     "f": 43,
+     "l": 7282,
+     "fatality_share_pct": 0.587
+    },
+    {
+     "label": "7 - Trades, transport and equipment operators and related occupations",
+     "f": 469,
+     "l": 85488,
+     "fatality_share_pct": 0.546
+    },
+    {
+     "label": "9 - Occupations in manufacturing and utilities",
+     "f": 87,
+     "l": 16576,
+     "fatality_share_pct": 0.522
+    }
+   ],
+   "top5_fat_to_ltc_per_10000": [
+    {
+     "label": "8 - Natural resources, agriculture and related production occupations",
+     "f": 85,
+     "l": 6217,
+     "per_10000": 136.72
+    },
+    {
+     "label": "2 - Natural and applied sciences and related occupations",
+     "f": 25,
+     "l": 4207,
+     "per_10000": 59.42
+    },
+    {
+     "label": "NC - Not coded",
+     "f": 43,
+     "l": 7282,
+     "per_10000": 59.05
+    },
+    {
+     "label": "7 - Trades, transport and equipment operators and related occupations",
+     "f": 469,
+     "l": 85488,
+     "per_10000": 54.86
+    },
+    {
+     "label": "9 - Occupations in manufacturing and utilities",
+     "f": 87,
+     "l": 16576,
+     "per_10000": 52.49
+    }
+   ],
+   "spearman_ltc_vs_fat_all": 0.273,
+   "spearman_ltc_vs_fat_classified": 0.317,
+   "n_both_numeric": 10,
+   "n_both_classified": 9,
+   "fatal_top_category": "7 - Trades, transport and equipment operators and related occupations",
+   "fatal_top_category_ltc_rank": 1,
+   "ltc_top_category": "7 - Trades, transport and equipment operators and related occupations",
+   "ltc_top_category_fat_rank": 1,
+   "top5_overlap_n": 3
+  }
+ }
+}

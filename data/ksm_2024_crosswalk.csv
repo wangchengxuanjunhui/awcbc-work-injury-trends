@@ -1,0 +1,13 @@
+jurisdiction,jurisdiction_full,nwisp_2024_ltc,ksm_2024_ltc,ltc_difference_nwisp_minus_ksm,ratio_nwisp_to_ksm,nwisp_2024_fatalities,ksm_2024_injury_fatalities,ksm_2024_disease_fatalities,ksm_2024_fatalities_total
+NL,Newfoundland and Labrador,5920,2960,2960,2.0,26,11,15,26
+PE,Prince Edward Island,1102,1102,0,1.0,6,1,5,6
+NS,Nova Scotia,5491,5491,0,1.0,17,7,10,17
+NB,New Brunswick,4052,4052,0,1.0,19,13,6,19
+QC,Quebec,75642,75642,0,1.0,246,74,172,246
+ON,Ontario,143562,71781,71781,2.0,320,78,242,320
+MB,Manitoba,14035,14035,0,1.0,22,11,11,22
+SK,Saskatchewan,8156,8156,0,1.0,27,18,9,27
+AB,Alberta,28286,28286,0,1.0,203,91,112,203
+BC,British Columbia,54993,54993,0,1.0,146,68,78,146
+NT/NU,Northwest Territories and Nunavut,701,701,0,1.0,10,9,1,10
+YT,Yukon,774,,,,4,,,

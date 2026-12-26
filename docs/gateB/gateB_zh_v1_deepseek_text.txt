@@ -1,0 +1,39 @@
+## Answers to four gate questions
+
+1. **Contribution:** The manuscript provides a modest descriptive contribution: it aligns two long-run AWCBC count series, quantifies count-based divergence, and documents a 2024 source discrepancy. The evidence supports the arithmetic of “趋势背离” and “结构错位” as count patterns, but not as risk or burden findings; the authors themselves state “受理数不是发生率”.
+
+2. **Strength over benchmark:** It is stronger than a plain table or first/last subtraction because it adds log-linear slopes, 14 sensitivity scenarios, the claims-based count ratio, jurisdiction-level dual-source closure, convergence measures, HHI, and 2025 structure comparisons. However, the headline result remains essentially a count trend; the main analysis lacks the appropriate exposure-normalized comparison, with KSM used only for 2024 counts rather than as a systematic rate benchmark.
+
+3. **Overreach:** The text is mostly disciplined, but the claim “σ与β收敛均不成立” overstates a weak null result from n=10–12 jurisdictions and R² near zero. Policy-like statements such as “监测与预防资源配置不能只看一种指标” and “提示职业病预防、老年劳动者保护” go beyond what count shares without employment denominators can support. The use of 2025 as the main endpoint after the unresolved 2024 source break also weakens the headline conclusions.
+
+4. **Journal fit:** 中国安全科学学报 would likely send a revised version for review because the topic fits occupational health and safety statistics and the journal has no geographic restriction. Reviewers would demand resolution of the NWISP-KSM discrepancy, exposure-normalized rates or a stronger defense of count-only analysis, uncertainty intervals, STROBE closure, and public data access. The absence of China data except three self-citations may require a transferability statement.
+
+## Problems (P0 / P1 / P2)
+
+**Arithmetic check:** The main numbers reconcile: 479,558 to 273,076 = −43.06%; 758 to 970 = +27.97%; 17.842/35.521 per 10,000 and 2010 peak 40.569; 71,781+2,960+774=75,515; 1,046−1,042=4; sensitivity count 10+4; jurisdiction comparisons and Table 5 values are internally consistent. Reference numbering and self-citation placement appear orderly.
+
+**P0**
+- **Unresolved 2024/2025 data-version break undermines the main endpoint.** The manuscript shows 2024 NWISP claims are 342,714 versus KSM 267,199, with ON and NL exactly 2.000× and YT 774 only in NWISP, and states “未找到官方说明”. Nevertheless the abstract, Table 1, and conclusions use 2025 NWISP values as the main endpoint. If the same double-counting or version difference affects 2025, the headline −43.06% and 2025 per-10,000 ratio are not credible. The authors must obtain an AWCBC explanation and correct the series, or demote 2025 to provisional and use 2023/KSM-corrected endpoints for the main claims.
+
+**P1**
+- **No exposure denominator.** Accepted counts are not incidence rates; the ratio “每万例受理失时索赔对应的受理死亡” is a count ratio, not a fatality rate. The manuscript acknowledges this, but policy/monitoring statements still rely on count-based patterns. Add KSM employment-normalized rates or equivalent Canadian labour-force denominators as a benchmark.
+- **Overstated convergence conclusions.** “σ与β收敛均不成立” should be “未发现收敛证据”. With n=10–11 jurisdictions and R² of 0.0002, 0.0045, and 0.139, power is very low; no interval estimates are given. Also, OLS trends on 44 annual count observations require autocorrelation-robust or bootstrap uncertainty.
+- **Structural “mismatch” is compositionally vulnerable.** Age, industry, and occupation shares are not adjusted for workforce size or composition. For example, “65岁及以上占57.73%” of fatalities may partly reflect an aging workforce, not elevated risk. Present these as count-share differences or add denominators.
+- **STROBE and reproducibility.** Items 13c and 16a remain partial; the data statement says only “可向通信作者索取”, with no public repository. This is below the journal’s reproducibility expectations.
+
+**P2**
+- The source file still begins “中文投稿稿 v1”; fix before submission.
+- Chinese abstract is ~496 characters, above the journal’s ~400 target; shorten.
+- The manuscript with 6 tables and 3 figures likely exceeds the 7–8 page limit; move sensitivity detail to supplement.
+- References [2] and [5] are future-dated 2026 sources; ensure stable public access/DOI.
+- Add a brief transferability sentence linking Canadian count-surveillance lessons to Chinese monitoring; otherwise Chinese relevance rests only on refs [14]–[16].
+
+## Verdict
+
+**Major revision** before submission. The current version is not ready for journal acceptance because the main 2025 endpoint is undermined by an unresolved source discrepancy and the statistical/policy language overstates the evidence.
+
+## Top 3 fixes
+
+1. **Resolve the data-version break:** obtain or infer an AWCBC explanation for the 2024 NWISP–KSM discrepancy and the 2022/2024 jumps; either correct the main series or move the primary endpoint to 2023/KSM-corrected values and clearly label 2025 as provisional.  
+2. **Add exposure-normalized benchmarks and uncertainty:** include employment or KSM-rate comparisons, bootstrap/Newey–West intervals for trend and convergence tests, and change “σ与β收敛均不成立” to “未发现收敛证据”.  
+3. **Fix reporting and framing:** close STROBE 13c/16a, provide a public data/code repository, remove the v1 header and shorten the abstract/length, and rephrase structural and policy statements as count-share surveillance signals rather than prevention priorities.

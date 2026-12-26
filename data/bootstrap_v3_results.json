@@ -1,0 +1,332 @@
+{
+ "meta": {
+  "seed": 20261226,
+  "bootstrap_resamples": 10000,
+  "block_length_years": 4,
+  "newey_west_lag": 3,
+  "method_note": "成对移动块 bootstrap（非循环，块长 4 年，B=10000，seed=20261226）与 Newey-West HAC（lag=3）用于时间序列斜率；辖区重抽样用于 beta 斜率；计数比采用 Poisson 对数区间"
+ },
+ "trend_slope_ci": {
+  "ltc_1982_2025": {
+   "name": "ltc_1982_2025",
+   "n_years": 44,
+   "log_slope_per_year": -0.02068,
+   "annual_pct": -2.05,
+   "r2": 0.76,
+   "mbb95_annual_pct": [
+    -3.21,
+    -1.47
+   ],
+   "mbb95_log_slope": [
+    -0.03263,
+    -0.01483
+   ],
+   "nw_lag": 3,
+   "nw95_annual_pct": [
+    -2.73,
+    -1.36
+   ],
+   "nw_se_log_slope": 0.003592
+  },
+  "ltc_1993_2025": {
+   "name": "ltc_1993_2025",
+   "n_years": 33,
+   "log_slope_per_year": -0.01512,
+   "annual_pct": -1.5,
+   "r2": 0.5528,
+   "mbb95_annual_pct": [
+    -2.98,
+    -0.57
+   ],
+   "mbb95_log_slope": [
+    -0.03022,
+    -0.00573
+   ],
+   "nw_lag": 3,
+   "nw95_annual_pct": [
+    -2.28,
+    -0.72
+   ],
+   "nw_se_log_slope": 0.004032
+  },
+  "ltc_1982_2023": {
+   "name": "ltc_1982_2023",
+   "n_years": 42,
+   "log_slope_per_year": -0.02268,
+   "annual_pct": -2.24,
+   "r2": 0.8097,
+   "mbb95_annual_pct": [
+    -3.32,
+    -1.81
+   ],
+   "mbb95_log_slope": [
+    -0.03377,
+    -0.01826
+   ],
+   "nw_lag": 3,
+   "nw95_annual_pct": [
+    -2.91,
+    -1.57
+   ],
+   "nw_se_log_slope": 0.003474
+  },
+  "fat_1993_2025": {
+   "name": "fat_1993_2025",
+   "n_years": 33,
+   "log_slope_per_year": 0.00805,
+   "annual_pct": 0.81,
+   "r2": 0.4572,
+   "mbb95_annual_pct": [
+    -0.12,
+    1.34
+   ],
+   "mbb95_log_slope": [
+    -0.00123,
+    0.0133
+   ],
+   "nw_lag": 3,
+   "nw95_annual_pct": [
+    0.39,
+    1.23
+   ],
+   "nw_se_log_slope": 0.002134
+  },
+  "fat_1993_2023": {
+   "name": "fat_1993_2023",
+   "n_years": 31,
+   "log_slope_per_year": 0.00854,
+   "annual_pct": 0.86,
+   "r2": 0.4473,
+   "mbb95_annual_pct": [
+    -0.28,
+    1.62
+   ],
+   "mbb95_log_slope": [
+    -0.00284,
+    0.01604
+   ],
+   "nw_lag": 3,
+   "nw95_annual_pct": [
+    0.39,
+    1.32
+   ],
+   "nw_se_log_slope": 0.002349
+  }
+ },
+ "ratio_poisson_ci": {
+  "1993": {
+   "point": 17.842,
+   "se_log": 0.036354,
+   "low": 16.615,
+   "high": 19.159
+  },
+  "2025": {
+   "point": 35.521,
+   "se_log": 0.032165,
+   "low": 33.351,
+   "high": 37.833
+  },
+  "2023": {
+   "point": 38.574,
+   "se_log": 0.030818,
+   "low": 36.313,
+   "high": 40.975
+  },
+  "2021": {
+   "point": 38.995,
+   "se_log": 0.030474,
+   "low": 36.734,
+   "high": 41.395
+  },
+  "ratio_of_ratios_2025_vs_1993": {
+   "point": 1.9909,
+   "low": 1.8102,
+   "high": 2.1896,
+   "pct_change_point": 99.09,
+   "pct_change_low": 81.02,
+   "pct_change_high": 118.96,
+   "se_log": 0.048541
+  },
+  "ratio_change_2025_vs_2023_pct": {
+   "point": -7.91,
+   "low": -15.61,
+   "high": 0.49
+  }
+ },
+ "sigma_ci": {
+  "sigma_ltc_all_1982_2025": {
+   "n_years": 44,
+   "slope_per_year": 0.00205,
+   "r2": 0.1078,
+   "mbb95_slope": [
+    -0.00375,
+    0.00465
+   ]
+  },
+  "sigma_ltc_excl_yt_1982_2025": {
+   "n_years": 44,
+   "slope_per_year": -0.00079,
+   "r2": 0.0461,
+   "mbb95_slope": [
+    -0.00341,
+    0.00101
+   ]
+  },
+  "sigma_fat_1993_2025": {
+   "n_years": 33,
+   "slope_per_year": 0.00313,
+   "r2": 0.0621,
+   "mbb95_slope": [
+    -0.00435,
+    0.00605
+   ]
+  },
+  "sigma_ltc_all_early_1982_84": 1.626,
+  "sigma_ltc_all_late_2023_25": 1.811,
+  "sigma_ltc_excl_yt_early_1982_84": 1.626,
+  "sigma_ltc_excl_yt_late_2023_25": 1.66
+ },
+ "beta_boot_ci": {
+  "ltc_1982_2025": {
+   "n_jurisdictions": 11,
+   "slope": 0.0025,
+   "intercept": -0.6125,
+   "r2": 0.0002,
+   "boot95_slope": [
+    -0.0782,
+    0.1633
+   ],
+   "n_reps": 10000
+  },
+  "ltc_1982_2023": {
+   "n_jurisdictions": 11,
+   "slope": 0.0104,
+   "intercept": -0.6962,
+   "r2": 0.0045,
+   "boot95_slope": [
+    -0.0501,
+    0.1555
+   ],
+   "n_reps": 10000
+  },
+  "fat_1993_2025": {
+   "n_jurisdictions": 10,
+   "slope": 0.1206,
+   "intercept": -0.3936,
+   "r2": 0.1394,
+   "boot95_slope": [
+    -0.0508,
+    0.3567
+   ],
+   "n_reps": 10000
+  }
+ },
+ "endpoint_2025": {
+  "national_ltc": {
+   "2023": 274022,
+   "2024": 342714,
+   "2025": 273076,
+   "pct_2025_vs_2023": -0.35,
+   "pct_2024_vs_2023": 25.07
+  },
+  "jurisdiction_ltc_2023_2024_2025": {
+   "ON": {
+    "2023": 72027,
+    "2024": 143562,
+    "2025": 76912,
+    "pct_2025_vs_2023": 6.78
+   },
+   "NL": {
+    "2023": 3176,
+    "2024": 5920,
+    "2025": 2910,
+    "pct_2025_vs_2023": -8.38
+   },
+   "YT": {
+    "2023": 367,
+    "2024": 774,
+    "2025": 373,
+    "pct_2025_vs_2023": 1.63
+   },
+   "QC": {
+    "2023": 81291,
+    "2024": 75642,
+    "2025": 75133,
+    "pct_2025_vs_2023": -7.58
+   }
+  },
+  "ratio_2021_2023_2024pub_2024ksm_2025": {
+   "2021": 38.995,
+   "2023": 38.574,
+   "2024_published": 30.521,
+   "2024_ksm_corrected": 38.997,
+   "2025": 35.521,
+   "pct_2025_vs_2023": -7.91
+  }
+ },
+ "flow_counts": {
+  "table1_ltc_cells": 528,
+  "table1_ltc_suppressed_x": 0,
+  "table1_ltc_numeric": 528,
+  "table1_ltc_zero_cells": 9,
+  "table1_ltc_zero_years": "YT 1982-1990 (9 cells)",
+  "table1_ltc_national_years_complete": 44,
+  "table22_fat_cells": 396,
+  "table22_fat_suppressed_x": 55,
+  "table22_fat_numeric": 341,
+  "table22_fat_x_by_jur": {
+   "NL": 0,
+   "PE": 21,
+   "NS": 0,
+   "NB": 0,
+   "QC": 0,
+   "ON": 0,
+   "MB": 0,
+   "SK": 0,
+   "AB": 0,
+   "BC": 0,
+   "NT/NU": 9,
+   "YT": 25
+  },
+  "table22_fat_numeric_by_jur": {
+   "NL": 33,
+   "PE": 12,
+   "NS": 33,
+   "NB": 33,
+   "QC": 33,
+   "ON": 33,
+   "MB": 33,
+   "SK": 33,
+   "AB": 33,
+   "BC": 33,
+   "NT/NU": 24,
+   "YT": 8
+  },
+  "table22_fat_national_years_complete": 33,
+  "ltc_change_defined_jurisdictions": 11,
+  "fat_change_defined_jurisdictions": 10,
+  "ksm_2024_crosswalk_jurisdictions": 12,
+  "ksm_identical": 9,
+  "ksm_differing": 2,
+  "ksm_not_in_ksm": 1,
+  "structure_2025_categories": 54,
+  "structure_by_dim": {
+   "age": {
+    "categories": 12,
+    "both_numeric": 11
+   },
+   "event": {
+    "categories": 9,
+    "both_numeric": 9
+   },
+   "industry": {
+    "categories": 21,
+    "both_numeric": 18
+   },
+   "occupation": {
+    "categories": 12,
+    "both_numeric": 10
+   }
+  }
+ }
+}

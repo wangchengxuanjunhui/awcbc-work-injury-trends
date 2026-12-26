@@ -1,0 +1,36 @@
+## Answers to four gate questions
+
+1. **Contribution:** The evidence supports the descriptive contribution. Aligning the 44-year claims and 33-year fatality series, computing the per-10,000-claim fatality ratio, reconciling the 2024 NWISP–KSM discrepancy, and testing sigma/beta convergence are all faithfully executed and reported. However, the contribution remains purely ecological and descriptive; no causal or theoretical advance is demonstrated.
+
+2. **Benchmark strength:** The analysis is stronger than a plain AWCBC table because it provides 14 sensitivity scenarios, cross-series alignment, jurisdiction-level decomposition, convergence tests, and four-dimensional structural mismatch. Yet the manuscript never explicitly contrasts its findings against a naive first-last benchmark to prove the extra machinery changes any conclusion; the sensitivity ranges are narrow (claims −2.05% to −2.24%), suggesting the simplest table would yield the same directional inference.
+
+3. **Conclusion bounds:** Conclusions are generally cautious and appropriately bounded; the authors repeatedly state “受理数不是发生率” and avoid causal language. Minor slippage occurs where “提示……值得持续关注” frames descriptive mismatch as policy guidance, and “结构错位” implies a normative divergence rather than a natural severity gradient, but these are largely contained.
+
+4. **Journal fit:** CSSJ does publish international research and covers occupational health monitoring, so Canadian data are not out of scope a priori. However, with no China data, no exposure-normalized rates, and only three thin domestic citations for window-dressing, reviewers will ask what Chinese safety science gains from another country’s unreconciled administrative counts. The 7–8 page limit will also be challenged by six tables and three figures. It might be sent for review, but reviewers would demand a clear comparative or methodological rationale for the Chinese readership, plus closure of STROBE gaps and a public repository.
+
+## Problems (P0 / P1 / P2)
+
+**P0**
+- STROBE subitems 13c (data-flow diagram) and 16a (interval estimates) remain Partial; the manuscript claims STROBE adherence [17] but currently falls short of complete reporting and the authors’ own 95 % threshold.
+- Data and code availability lacks a public repository DOI; “available from the corresponding author on request” is insufficient for a journal at this tier.
+- Typographic residue: the source header still reads “中文投稿稿 v1” and must be corrected to v2.
+
+**P1**
+- Length and density likely exceed the 7–8 A4-page limit including six tables and three figures; condense or move supplementary material.
+- No explicit relevance argument for Chinese safety science; the three CSSJ self-citations ([14]–[16]) are descriptive parallels rather than a comparative framework.
+- The 2024 ON/NL exact 2.000× anomaly and the 2022 QC jump are reconciled arithmetically but left analytically unexplained; the manuscript should at least hypothesize data versioning or duplication.
+
+**P2**
+- Log-linear trends on annual aggregates should use autocorrelation-robust inference (e.g., Newey-West) rather than plain OLS R².
+- The 2025 structural mismatch is a single cross-section; adding a second year (e.g., 2019) would strengthen the “mismatch” claim.
+- A brief mapping of Canadian workers’ compensation concepts to China’s 工伤保险 terminology would improve accessibility.
+
+## Verdict
+
+Major revision (before submission).
+
+## Top 3 fixes
+
+1. Close STROBE 13c and 16a by adding a data-flow diagram and bootstrap or block-bootstrap 95 % confidence intervals for the main trend slopes and convergence coefficients.
+2. Deposit derived panels, code, and analysis plan in a public repository (Zenodo/Figshare/GitHub) and replace the “available on request” statement with a DOI link.
+3. Add a concise paragraph in the Introduction or Discussion explicitly stating the methodological or comparative value for Chinese occupational injury surveillance (e.g., lessons on multi-jurisdiction alignment, 口径边界澄清, or aging-workforce severity tracking), and condense tables/figures to meet the 7–8 page limit.

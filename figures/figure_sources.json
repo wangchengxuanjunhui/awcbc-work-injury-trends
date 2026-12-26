@@ -1,0 +1,233 @@
+{
+  "generated_from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-AWCBC索赔死亡趋势\\results_stage2.json",
+  "results_sha256": "3de6ee35398240539421c26935c748a828fe8fd618f7484fce14ae60b96ebabc",
+  "national_series_sha256": "03c18b84fae9538629f45b2a8c2a3d84d6a95a938b57261bc662360f92f832f4",
+  "figures": {
+    "Figure1": {
+      "png": {
+        "name": "Figure1.png",
+        "bytes": 706595,
+        "sha256": "22bb7126d09b34463660feac49e4eace7417e5c487310686bff4fb941be9f279",
+        "size_px": [
+          3588,
+          3313
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure1.tif",
+        "bytes": 1040180,
+        "sha256": "136e5410082259d3d63aebd4fd7f34bcc4bf26f9e12c64964a10de4a065e7562",
+        "size_px": [
+          3588,
+          3313
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure1_source.csv",
+        "bytes": 1809,
+        "sha256": "3c17008e88483a0ab92d0ee8d2ceb2e787260e787b48de2ddf7f6d87ba6674cf"
+      }
+    },
+    "Figure2": {
+      "png": {
+        "name": "Figure2.png",
+        "bytes": 400916,
+        "sha256": "56f03bd52059abd14d9e5f23c27a7fa5c125d50a8a92e0a48c8adb496b7d8b72",
+        "size_px": [
+          4071,
+          2354
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure2.tif",
+        "bytes": 865890,
+        "sha256": "9f2ec5ca038bddc3585df905bf3c77e2205d29ec5522ac81f0ce643bf7fd1905",
+        "size_px": [
+          4071,
+          2354
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure2_source.csv",
+        "bytes": 988,
+        "sha256": "7773f9f5f17bb33234ed180ed16eab46c1e73933649108d3b564ab6e1cbf9151"
+      }
+    },
+    "Figure3": {
+      "png": {
+        "name": "Figure3.png",
+        "bytes": 755699,
+        "sha256": "a288649ff1824205ab1b86b2c880827e2a9c7763fd84a53713dc08cc2af2ef85",
+        "size_px": [
+          4169,
+          4469
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure3.tif",
+        "bytes": 1472234,
+        "sha256": "b8713b3540f6a02346028874cbc6bc8354ce7741af225eb056512bb56b53d524",
+        "size_px": [
+          4169,
+          4469
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure3_source.csv",
+        "bytes": 4784,
+        "sha256": "643453ae06d1651d4258ba1a27fc389460a456641f954aab0a761d20ac3350aa"
+      }
+    }
+  },
+  "key_values": {
+    "national": {
+      "ltc_1982": 479558,
+      "ltc_2025": 273076,
+      "ltc_change_pct": -43.06,
+      "ltc_annual_pct": -2.05,
+      "ltc_r2": 0.76,
+      "ltc_peak": [
+        1989,
+        620979
+      ],
+      "ltc_trough": [
+        2015,
+        232629
+      ],
+      "fat_1993": 758,
+      "fat_2025": 970,
+      "fat_change_pct": 27.97,
+      "fat_annual_pct": 0.81,
+      "fat_r2": 0.4572,
+      "fat_peak": [
+        2005,
+        1098
+      ],
+      "fat_trough": [
+        1996,
+        703
+      ],
+      "ratio_1993": 17.842,
+      "ratio_2025": 35.521,
+      "ratio_peak": {
+        "year": 2010,
+        "value": 40.569
+      },
+      "ratio_2024_published": 30.521,
+      "ratio_2024_ksm": 38.997
+    },
+    "jurisdiction_counts": {
+      "n_ltc_change_defined": 11,
+      "n_ltc_declined": 11,
+      "n_fat_change_defined": 10,
+      "fat_change_defined_codes": [
+        "NL",
+        "NS",
+        "NB",
+        "QC",
+        "ON",
+        "MB",
+        "SK",
+        "AB",
+        "BC",
+        "NT/NU"
+      ],
+      "n_fat_up": 5,
+      "fat_up_codes": [
+        "NL",
+        "QC",
+        "ON",
+        "AB",
+        "BC"
+      ],
+      "fat_down_codes": [
+        "NS",
+        "NB",
+        "MB",
+        "SK",
+        "NT/NU"
+      ],
+      "fat_per_10000_ltc_2025_min": {
+        "jurisdiction": "MB",
+        "value": 10.72
+      },
+      "fat_per_10000_ltc_2025_max": {
+        "jurisdiction": "PE",
+        "value": 76.27
+      }
+    },
+    "structure_2025": {
+      "total_ltc": 273076,
+      "total_fatalities": 970,
+      "spearman": {
+        "age": -0.218,
+        "event": 0.583,
+        "industry": 0.528,
+        "occupation": 0.273
+      },
+      "top5_overlap": {
+        "age": 1,
+        "event": 4,
+        "industry": 3,
+        "occupation": 3
+      },
+      "top_fatality_category": {
+        "age": [
+          "65 years and over",
+          560,
+          57.732,
+          11863,
+          4.344
+        ],
+        "event": [
+          "3 - Exposure to harmful substances or environments",
+          620,
+          63.918,
+          23654,
+          8.662
+        ],
+        "industry": [
+          "NC - Not coded",
+          198,
+          20.412,
+          22115,
+          8.098
+        ],
+        "occupation": [
+          "7 - Trades, transport and equipment operators and related occupations",
+          469,
+          48.351,
+          85488,
+          31.306
+        ]
+      }
+    }
+  }
+}

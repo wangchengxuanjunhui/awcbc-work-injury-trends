@@ -1,0 +1,1961 @@
+{
+ "n_checks": 311,
+ "n_pass": 311,
+ "n_fail": 0,
+ "fails": [],
+ "checks": [
+  {
+   "name": "A01_ltc_years_44",
+   "got": 44,
+   "expected": 44,
+   "pass": true
+  },
+  {
+   "name": "A02_ltc_first_1982",
+   "got": 1982,
+   "expected": 1982,
+   "pass": true
+  },
+  {
+   "name": "A03_ltc_last_2025",
+   "got": 2025,
+   "expected": 2025,
+   "pass": true
+  },
+  {
+   "name": "A04_fat_years_33",
+   "got": 33,
+   "expected": 33,
+   "pass": true
+  },
+  {
+   "name": "A05_fat_first_1993",
+   "got": 1993,
+   "expected": 1993,
+   "pass": true
+  },
+  {
+   "name": "A06_fat_last_2025",
+   "got": 2025,
+   "expected": 2025,
+   "pass": true
+  },
+  {
+   "name": "A07_ltc_sums_all",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "A08_ltc_no_x",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "A09_fat_total_bounds_all",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "A10_fat_x_total_55",
+   "got": 55,
+   "expected": 55,
+   "pass": true
+  },
+  {
+   "name": "A11_fat_x_PE_21",
+   "got": 21,
+   "expected": 21,
+   "pass": true
+  },
+  {
+   "name": "A12_fat_x_YT_25",
+   "got": 25,
+   "expected": 25,
+   "pass": true
+  },
+  {
+   "name": "A13_fat_x_NTNU_9",
+   "got": 9,
+   "expected": 9,
+   "pass": true
+  },
+  {
+   "name": "A14_fat_x_others_0",
+   "got": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "expected": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pass": true
+  },
+  {
+   "name": "A15_ltc_2025_total",
+   "got": 273076,
+   "expected": 273076,
+   "pass": true
+  },
+  {
+   "name": "A16_fat_2025_total",
+   "got": 970,
+   "expected": 970,
+   "pass": true
+  },
+  {
+   "name": "A17_zero_ltc_cells_9",
+   "got": 9,
+   "expected": 9,
+   "pass": true
+  },
+  {
+   "name": "A18_zero_ltc_all_YT_1982_1990",
+   "got": [
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990
+   ],
+   "expected": [
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990
+   ],
+   "pass": true
+  },
+  {
+   "name": "A19_zero_ltc_only_YT",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "B01_ltc82_first",
+   "got": 479558,
+   "expected": 479558,
+   "pass": true
+  },
+  {
+   "name": "B02_ltc82_last",
+   "got": 273076,
+   "expected": 273076,
+   "pass": true
+  },
+  {
+   "name": "B03_ltc82_change",
+   "got": -43.06,
+   "expected": -43.06,
+   "pass": true
+  },
+  {
+   "name": "B04_ltc82_annual",
+   "got": -2.05,
+   "expected": -2.05,
+   "pass": true
+  },
+  {
+   "name": "B05_ltc82_r2",
+   "got": 0.76,
+   "expected": 0.76,
+   "pass": true
+  },
+  {
+   "name": "B06_ltc82_peak_year",
+   "got": 1989,
+   "expected": 1989,
+   "pass": true
+  },
+  {
+   "name": "B07_ltc82_peak",
+   "got": 620979,
+   "expected": 620979,
+   "pass": true
+  },
+  {
+   "name": "B08_ltc82_trough_year",
+   "got": 2015,
+   "expected": 2015,
+   "pass": true
+  },
+  {
+   "name": "B09_ltc82_trough",
+   "got": 232629,
+   "expected": 232629,
+   "pass": true
+  },
+  {
+   "name": "B10_ltc93_change",
+   "got": -35.72,
+   "expected": -35.72,
+   "pass": true
+  },
+  {
+   "name": "B11_ltc93_annual",
+   "got": -1.5,
+   "expected": -1.5,
+   "pass": true
+  },
+  {
+   "name": "B12_ltc93_r2",
+   "got": 0.5528,
+   "expected": 0.5528,
+   "pass": true
+  },
+  {
+   "name": "B13_fat93_first",
+   "got": 758,
+   "expected": 758,
+   "pass": true
+  },
+  {
+   "name": "B14_fat93_last",
+   "got": 970,
+   "expected": 970,
+   "pass": true
+  },
+  {
+   "name": "B15_fat93_change",
+   "got": 27.97,
+   "expected": 27.97,
+   "pass": true
+  },
+  {
+   "name": "B16_fat93_annual",
+   "got": 0.81,
+   "expected": 0.81,
+   "pass": true
+  },
+  {
+   "name": "B17_fat93_r2",
+   "got": 0.4572,
+   "expected": 0.4572,
+   "pass": true
+  },
+  {
+   "name": "B18_fat93_peak_year",
+   "got": 2005,
+   "expected": 2005,
+   "pass": true
+  },
+  {
+   "name": "B19_fat93_peak",
+   "got": 1098,
+   "expected": 1098,
+   "pass": true
+  },
+  {
+   "name": "B20_fat93_trough_year",
+   "got": 1996,
+   "expected": 1996,
+   "pass": true
+  },
+  {
+   "name": "B21_fat93_trough",
+   "got": 703,
+   "expected": 703,
+   "pass": true
+  },
+  {
+   "name": "B22_stage1_ltc_annual",
+   "got": -2.05,
+   "expected": -2.05,
+   "pass": true
+  },
+  {
+   "name": "B23_stage1_fat_annual",
+   "got": 0.81,
+   "expected": 0.81,
+   "pass": true
+  },
+  {
+   "name": "B24_stage1_ltc_change",
+   "got": -43.06,
+   "expected": -43.06,
+   "pass": true
+  },
+  {
+   "name": "B25_stage1_fat_change",
+   "got": 27.97,
+   "expected": 27.97,
+   "pass": true
+  },
+  {
+   "name": "B26_ratio_1993",
+   "got": 17.842,
+   "expected": 17.842,
+   "pass": true
+  },
+  {
+   "name": "B27_ratio_1993_value",
+   "got": 17.842,
+   "expected": 17.842,
+   "pass": true
+  },
+  {
+   "name": "B28_ratio_2025",
+   "got": 35.521,
+   "expected": 35.521,
+   "pass": true
+  },
+  {
+   "name": "B29_ratio_2025_value",
+   "got": 35.521,
+   "expected": 35.521,
+   "pass": true
+  },
+  {
+   "name": "B30_ratio_peak_year",
+   "got": 2010,
+   "expected": 2010,
+   "pass": true
+  },
+  {
+   "name": "B31_ratio_peak_year_2010",
+   "got": 2010,
+   "expected": 2010,
+   "pass": true
+  },
+  {
+   "name": "B32_ratio_peak_value",
+   "got": 40.569,
+   "expected": 40.569,
+   "pass": true
+  },
+  {
+   "name": "B33_ratio_2024_pub",
+   "got": 30.521,
+   "expected": 30.521,
+   "pass": true
+  },
+  {
+   "name": "B34_ratio_2024_ksm",
+   "got": 38.997,
+   "expected": 38.997,
+   "pass": true
+  },
+  {
+   "name": "B35_corr_levels",
+   "got": -0.484,
+   "expected": -0.484,
+   "pass": true
+  },
+  {
+   "name": "B36_corr_yoy",
+   "got": 0.094,
+   "expected": 0.094,
+   "pass": true
+  },
+  {
+   "name": "C01_sens_full",
+   "got": -2.05,
+   "expected": -2.05,
+   "pass": true
+  },
+  {
+   "name": "C02_sens_to2023",
+   "got": -2.24,
+   "expected": -2.24,
+   "pass": true
+  },
+  {
+   "name": "C03_sens_ksm2024",
+   "got": -2.12,
+   "expected": -2.12,
+   "pass": true
+  },
+  {
+   "name": "C04_sens_qc2022adj",
+   "got": -2.08,
+   "expected": -2.08,
+   "pass": true
+  },
+  {
+   "name": "C05_sens_on2024adj",
+   "got": -2.11,
+   "expected": -2.11,
+   "pass": true
+  },
+  {
+   "name": "C06_sens_breaks_adj",
+   "got": -2.15,
+   "expected": -2.15,
+   "pass": true
+  },
+  {
+   "name": "C07_sens_ksm_qc_adj",
+   "got": -2.15,
+   "expected": -2.15,
+   "pass": true
+  },
+  {
+   "name": "C08_sens_1993_2025",
+   "got": -1.5,
+   "expected": -1.5,
+   "pass": true
+  },
+  {
+   "name": "C09_sens_1993_2023",
+   "got": -1.79,
+   "expected": -1.79,
+   "pass": true
+  },
+  {
+   "name": "C10_fat_sens_full",
+   "got": 0.81,
+   "expected": 0.81,
+   "pass": true
+  },
+  {
+   "name": "C11_fat_sens_2019",
+   "got": 0.91,
+   "expected": 0.91,
+   "pass": true
+  },
+  {
+   "name": "C12_fat_sens_2023",
+   "got": 0.86,
+   "expected": 0.86,
+   "pass": true
+  },
+  {
+   "name": "C13_fat_sens_ksm",
+   "got": 0.81,
+   "expected": 0.81,
+   "pass": true
+  },
+  {
+   "name": "C14_ltc_sens_range",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "D_NL_ltc82",
+   "got": 7766,
+   "expected": 7766,
+   "pass": true
+  },
+  {
+   "name": "D_NL_ltc93",
+   "got": 6116,
+   "expected": 6116,
+   "pass": true
+  },
+  {
+   "name": "D_NL_ltc25",
+   "got": 2910,
+   "expected": 2910,
+   "pass": true
+  },
+  {
+   "name": "D_NL_fat93",
+   "got": 11,
+   "expected": 11,
+   "pass": true
+  },
+  {
+   "name": "D_NL_fat25",
+   "got": 17,
+   "expected": 17,
+   "pass": true
+  },
+  {
+   "name": "D_NL_fat_change",
+   "got": 54.55,
+   "expected": 54.55,
+   "pass": true
+  },
+  {
+   "name": "D_NL_ltc_change",
+   "got": -62.53,
+   "expected": -62.53,
+   "pass": true
+  },
+  {
+   "name": "D_PE_ltc82",
+   "got": 1499,
+   "expected": 1499,
+   "pass": true
+  },
+  {
+   "name": "D_PE_ltc93",
+   "got": 2009,
+   "expected": 2009,
+   "pass": true
+  },
+  {
+   "name": "D_PE_ltc25",
+   "got": 1180,
+   "expected": 1180,
+   "pass": true
+  },
+  {
+   "name": "D_PE_fat93",
+   "got": null,
+   "expected": null,
+   "pass": true
+  },
+  {
+   "name": "D_PE_fat25",
+   "got": 9,
+   "expected": 9,
+   "pass": true
+  },
+  {
+   "name": "D_PE_ltc_change",
+   "got": -21.28,
+   "expected": -21.28,
+   "pass": true
+  },
+  {
+   "name": "D_NS_ltc82",
+   "got": 12501,
+   "expected": 12501,
+   "pass": true
+  },
+  {
+   "name": "D_NS_ltc93",
+   "got": 13332,
+   "expected": 13332,
+   "pass": true
+  },
+  {
+   "name": "D_NS_ltc25",
+   "got": 5065,
+   "expected": 5065,
+   "pass": true
+  },
+  {
+   "name": "D_NS_fat93",
+   "got": 40,
+   "expected": 40,
+   "pass": true
+  },
+  {
+   "name": "D_NS_fat25",
+   "got": 27,
+   "expected": 27,
+   "pass": true
+  },
+  {
+   "name": "D_NS_fat_change",
+   "got": -32.5,
+   "expected": -32.5,
+   "pass": true
+  },
+  {
+   "name": "D_NS_ltc_change",
+   "got": -59.48,
+   "expected": -59.48,
+   "pass": true
+  },
+  {
+   "name": "D_NB_ltc82",
+   "got": 9696,
+   "expected": 9696,
+   "pass": true
+  },
+  {
+   "name": "D_NB_ltc93",
+   "got": 5647,
+   "expected": 5647,
+   "pass": true
+  },
+  {
+   "name": "D_NB_ltc25",
+   "got": 4130,
+   "expected": 4130,
+   "pass": true
+  },
+  {
+   "name": "D_NB_fat93",
+   "got": 14,
+   "expected": 14,
+   "pass": true
+  },
+  {
+   "name": "D_NB_fat25",
+   "got": 13,
+   "expected": 13,
+   "pass": true
+  },
+  {
+   "name": "D_NB_fat_change",
+   "got": -7.14,
+   "expected": -7.14,
+   "pass": true
+  },
+  {
+   "name": "D_NB_ltc_change",
+   "got": -57.41,
+   "expected": -57.41,
+   "pass": true
+  },
+  {
+   "name": "D_QC_ltc82",
+   "got": 159288,
+   "expected": 159288,
+   "pass": true
+  },
+  {
+   "name": "D_QC_ltc93",
+   "got": 135411,
+   "expected": 135411,
+   "pass": true
+  },
+  {
+   "name": "D_QC_ltc25",
+   "got": 75133,
+   "expected": 75133,
+   "pass": true
+  },
+  {
+   "name": "D_QC_fat93",
+   "got": 134,
+   "expected": 134,
+   "pass": true
+  },
+  {
+   "name": "D_QC_fat25",
+   "got": 257,
+   "expected": 257,
+   "pass": true
+  },
+  {
+   "name": "D_QC_fat_change",
+   "got": 91.79,
+   "expected": 91.79,
+   "pass": true
+  },
+  {
+   "name": "D_QC_ltc_change",
+   "got": -52.83,
+   "expected": -52.83,
+   "pass": true
+  },
+  {
+   "name": "D_ON_ltc82",
+   "got": 141917,
+   "expected": 141917,
+   "pass": true
+  },
+  {
+   "name": "D_ON_ltc93",
+   "got": 125118,
+   "expected": 125118,
+   "pass": true
+  },
+  {
+   "name": "D_ON_ltc25",
+   "got": 76912,
+   "expected": 76912,
+   "pass": true
+  },
+  {
+   "name": "D_ON_fat93",
+   "got": 292,
+   "expected": 292,
+   "pass": true
+  },
+  {
+   "name": "D_ON_fat25",
+   "got": 317,
+   "expected": 317,
+   "pass": true
+  },
+  {
+   "name": "D_ON_fat_change",
+   "got": 8.56,
+   "expected": 8.56,
+   "pass": true
+  },
+  {
+   "name": "D_ON_ltc_change",
+   "got": -45.8,
+   "expected": -45.8,
+   "pass": true
+  },
+  {
+   "name": "D_MB_ltc82",
+   "got": 18558,
+   "expected": 18558,
+   "pass": true
+  },
+  {
+   "name": "D_MB_ltc93",
+   "got": 15327,
+   "expected": 15327,
+   "pass": true
+  },
+  {
+   "name": "D_MB_ltc25",
+   "got": 13988,
+   "expected": 13988,
+   "pass": true
+  },
+  {
+   "name": "D_MB_fat93",
+   "got": 25,
+   "expected": 25,
+   "pass": true
+  },
+  {
+   "name": "D_MB_fat25",
+   "got": 15,
+   "expected": 15,
+   "pass": true
+  },
+  {
+   "name": "D_MB_fat_change",
+   "got": -40.0,
+   "expected": -40.0,
+   "pass": true
+  },
+  {
+   "name": "D_MB_ltc_change",
+   "got": -24.63,
+   "expected": -24.63,
+   "pass": true
+  },
+  {
+   "name": "D_SK_ltc82",
+   "got": 15239,
+   "expected": 15239,
+   "pass": true
+  },
+  {
+   "name": "D_SK_ltc93",
+   "got": 12277,
+   "expected": 12277,
+   "pass": true
+  },
+  {
+   "name": "D_SK_ltc25",
+   "got": 8306,
+   "expected": 8306,
+   "pass": true
+  },
+  {
+   "name": "D_SK_fat93",
+   "got": 33,
+   "expected": 33,
+   "pass": true
+  },
+  {
+   "name": "D_SK_fat25",
+   "got": 27,
+   "expected": 27,
+   "pass": true
+  },
+  {
+   "name": "D_SK_fat_change",
+   "got": -18.18,
+   "expected": -18.18,
+   "pass": true
+  },
+  {
+   "name": "D_SK_ltc_change",
+   "got": -45.5,
+   "expected": -45.5,
+   "pass": true
+  },
+  {
+   "name": "D_AB_ltc82",
+   "got": 44941,
+   "expected": 44941,
+   "pass": true
+  },
+  {
+   "name": "D_AB_ltc93",
+   "got": 29602,
+   "expected": 29602,
+   "pass": true
+  },
+  {
+   "name": "D_AB_ltc25",
+   "got": 28707,
+   "expected": 28707,
+   "pass": true
+  },
+  {
+   "name": "D_AB_fat93",
+   "got": 77,
+   "expected": 77,
+   "pass": true
+  },
+  {
+   "name": "D_AB_fat25",
+   "got": 144,
+   "expected": 144,
+   "pass": true
+  },
+  {
+   "name": "D_AB_fat_change",
+   "got": 87.01,
+   "expected": 87.01,
+   "pass": true
+  },
+  {
+   "name": "D_AB_ltc_change",
+   "got": -36.12,
+   "expected": -36.12,
+   "pass": true
+  },
+  {
+   "name": "D_BC_ltc82",
+   "got": 66882,
+   "expected": 66882,
+   "pass": true
+  },
+  {
+   "name": "D_BC_ltc93",
+   "got": 78495,
+   "expected": 78495,
+   "pass": true
+  },
+  {
+   "name": "D_BC_ltc25",
+   "got": 55681,
+   "expected": 55681,
+   "pass": true
+  },
+  {
+   "name": "D_BC_fat93",
+   "got": 124,
+   "expected": 124,
+   "pass": true
+  },
+  {
+   "name": "D_BC_fat25",
+   "got": 138,
+   "expected": 138,
+   "pass": true
+  },
+  {
+   "name": "D_BC_fat_change",
+   "got": 11.29,
+   "expected": 11.29,
+   "pass": true
+  },
+  {
+   "name": "D_BC_ltc_change",
+   "got": -16.75,
+   "expected": -16.75,
+   "pass": true
+  },
+  {
+   "name": "D_NT/NU_ltc82",
+   "got": 1271,
+   "expected": 1271,
+   "pass": true
+  },
+  {
+   "name": "D_NT/NU_ltc93",
+   "got": 1058,
+   "expected": 1058,
+   "pass": true
+  },
+  {
+   "name": "D_NT/NU_ltc25",
+   "got": 691,
+   "expected": 691,
+   "pass": true
+  },
+  {
+   "name": "D_NT/NU_fat93",
+   "got": 5,
+   "expected": 5,
+   "pass": true
+  },
+  {
+   "name": "D_NT/NU_fat25",
+   "got": 4,
+   "expected": 4,
+   "pass": true
+  },
+  {
+   "name": "D_NT/NU_fat_change",
+   "got": -20.0,
+   "expected": -20.0,
+   "pass": true
+  },
+  {
+   "name": "D_NT/NU_ltc_change",
+   "got": -45.63,
+   "expected": -45.63,
+   "pass": true
+  },
+  {
+   "name": "D_YT_ltc82",
+   "got": 0,
+   "expected": 0,
+   "pass": true
+  },
+  {
+   "name": "D_YT_ltc93",
+   "got": 456,
+   "expected": 456,
+   "pass": true
+  },
+  {
+   "name": "D_YT_ltc25",
+   "got": 373,
+   "expected": 373,
+   "pass": true
+  },
+  {
+   "name": "D_YT_fat93",
+   "got": null,
+   "expected": null,
+   "pass": true
+  },
+  {
+   "name": "D_YT_fat25",
+   "got": null,
+   "expected": null,
+   "pass": true
+  },
+  {
+   "name": "D01_ltc_declined_11",
+   "got": 11,
+   "expected": 11,
+   "pass": true
+  },
+  {
+   "name": "D02_ltc_defined_11",
+   "got": 11,
+   "expected": 11,
+   "pass": true
+  },
+  {
+   "name": "D03_fat_defined_10",
+   "got": 10,
+   "expected": 10,
+   "pass": true
+  },
+  {
+   "name": "D04_fat_up_5",
+   "got": 5,
+   "expected": 5,
+   "pass": true
+  },
+  {
+   "name": "D05_fat_up_codes",
+   "got": [
+    "AB",
+    "BC",
+    "NL",
+    "ON",
+    "QC"
+   ],
+   "expected": [
+    "AB",
+    "BC",
+    "NL",
+    "ON",
+    "QC"
+   ],
+   "pass": true
+  },
+  {
+   "name": "D06_fat_down_codes",
+   "got": [
+    "MB",
+    "NB",
+    "NS",
+    "NT/NU",
+    "SK"
+   ],
+   "expected": [
+    "MB",
+    "NB",
+    "NS",
+    "NT/NU",
+    "SK"
+   ],
+   "pass": true
+  },
+  {
+   "name": "D07_rate2025_min",
+   "got": {
+    "jurisdiction": "MB",
+    "value": 10.72
+   },
+   "expected": {
+    "jurisdiction": "MB",
+    "value": 10.72
+   },
+   "pass": true
+  },
+  {
+   "name": "D08_rate2025_max",
+   "got": {
+    "jurisdiction": "PE",
+    "value": 76.27
+   },
+   "expected": {
+    "jurisdiction": "PE",
+    "value": 76.27
+   },
+   "pass": true
+  },
+  {
+   "name": "E01_tucker_12_rows",
+   "got": 12,
+   "expected": 12,
+   "pass": true
+  },
+  {
+   "name": "E02_tucker_total_ltc",
+   "got": 267199,
+   "expected": 267199,
+   "pass": true
+  },
+  {
+   "name": "E03_tucker_injury",
+   "got": 381,
+   "expected": 381,
+   "pass": true
+  },
+  {
+   "name": "E04_tucker_disease",
+   "got": 661,
+   "expected": 661,
+   "pass": true
+  },
+  {
+   "name": "E05_ksm_identical_9",
+   "got": 9,
+   "expected": 9,
+   "pass": true
+  },
+  {
+   "name": "E06_ksm_diff_codes",
+   "got": [
+    "NL",
+    "ON"
+   ],
+   "expected": [
+    "NL",
+    "ON"
+   ],
+   "pass": true
+  },
+  {
+   "name": "E07_ksm_ON_ratio",
+   "got": 2.0,
+   "expected": 2.0,
+   "pass": true
+  },
+  {
+   "name": "E08_ksm_NL_ratio",
+   "got": 2.0,
+   "expected": 2.0,
+   "pass": true
+  },
+  {
+   "name": "E09_ksm_diff_sum",
+   "got": 75515,
+   "expected": 75515,
+   "pass": true
+  },
+  {
+   "name": "E10_ksm_national_diff",
+   "got": 75515,
+   "expected": 75515,
+   "pass": true
+  },
+  {
+   "name": "E11_ksm_fat_diff",
+   "got": 4,
+   "expected": 4,
+   "pass": true
+  },
+  {
+   "name": "E12_ksm_yt_fat_2024",
+   "got": 4,
+   "expected": 4,
+   "pass": true
+  },
+  {
+   "name": "E13_ksm_not_in_ksm_yt",
+   "got": [
+    "YT"
+   ],
+   "expected": [
+    "YT"
+   ],
+   "pass": true
+  },
+  {
+   "name": "E_NL_ksm24",
+   "got": 2960,
+   "expected": 2960,
+   "pass": true
+  },
+  {
+   "name": "E_PE_ksm24",
+   "got": 1102,
+   "expected": 1102,
+   "pass": true
+  },
+  {
+   "name": "E_NS_ksm24",
+   "got": 5491,
+   "expected": 5491,
+   "pass": true
+  },
+  {
+   "name": "E_NB_ksm24",
+   "got": 4052,
+   "expected": 4052,
+   "pass": true
+  },
+  {
+   "name": "E_QC_ksm24",
+   "got": 75642,
+   "expected": 75642,
+   "pass": true
+  },
+  {
+   "name": "E_ON_ksm24",
+   "got": 71781,
+   "expected": 71781,
+   "pass": true
+  },
+  {
+   "name": "E_MB_ksm24",
+   "got": 14035,
+   "expected": 14035,
+   "pass": true
+  },
+  {
+   "name": "E_SK_ksm24",
+   "got": 8156,
+   "expected": 8156,
+   "pass": true
+  },
+  {
+   "name": "E_AB_ksm24",
+   "got": 28286,
+   "expected": 28286,
+   "pass": true
+  },
+  {
+   "name": "E_BC_ksm24",
+   "got": 54993,
+   "expected": 54993,
+   "pass": true
+  },
+  {
+   "name": "E_NT/NU_ksm24",
+   "got": 701,
+   "expected": 701,
+   "pass": true
+  },
+  {
+   "name": "F_QC_2022_prev",
+   "got": 78813,
+   "expected": 78813,
+   "pass": true
+  },
+  {
+   "name": "F_QC_2022_cur",
+   "got": 124123,
+   "expected": 124123,
+   "pass": true
+  },
+  {
+   "name": "F_QC_2022_next",
+   "got": 81291,
+   "expected": 81291,
+   "pass": true
+  },
+  {
+   "name": "F_QC_2022_pct_prev",
+   "got": 57.49,
+   "expected": 57.49,
+   "pass": true
+  },
+  {
+   "name": "F_QC_2022_pct_next",
+   "got": 52.69,
+   "expected": 52.69,
+   "pass": true
+  },
+  {
+   "name": "F_ON_2024_prev",
+   "got": 72027,
+   "expected": 72027,
+   "pass": true
+  },
+  {
+   "name": "F_ON_2024_cur",
+   "got": 143562,
+   "expected": 143562,
+   "pass": true
+  },
+  {
+   "name": "F_ON_2024_next",
+   "got": 76912,
+   "expected": 76912,
+   "pass": true
+  },
+  {
+   "name": "F_ON_2024_pct_prev",
+   "got": 99.32,
+   "expected": 99.32,
+   "pass": true
+  },
+  {
+   "name": "F_ON_2024_pct_next",
+   "got": 86.66,
+   "expected": 86.66,
+   "pass": true
+  },
+  {
+   "name": "F_NL_2024_prev",
+   "got": 3176,
+   "expected": 3176,
+   "pass": true
+  },
+  {
+   "name": "F_NL_2024_cur",
+   "got": 5920,
+   "expected": 5920,
+   "pass": true
+  },
+  {
+   "name": "F_NL_2024_next",
+   "got": 2910,
+   "expected": 2910,
+   "pass": true
+  },
+  {
+   "name": "F_NL_2024_pct_prev",
+   "got": 86.4,
+   "expected": 86.4,
+   "pass": true
+  },
+  {
+   "name": "F_NL_2024_pct_next",
+   "got": 103.44,
+   "expected": 103.44,
+   "pass": true
+  },
+  {
+   "name": "F_YT_2024_prev",
+   "got": 367,
+   "expected": 367,
+   "pass": true
+  },
+  {
+   "name": "F_YT_2024_cur",
+   "got": 774,
+   "expected": 774,
+   "pass": true
+  },
+  {
+   "name": "F_YT_2024_next",
+   "got": 373,
+   "expected": 373,
+   "pass": true
+  },
+  {
+   "name": "F_YT_2024_pct_prev",
+   "got": 110.9,
+   "expected": 110.9,
+   "pass": true
+  },
+  {
+   "name": "F_YT_2024_pct_next",
+   "got": 107.51,
+   "expected": 107.51,
+   "pass": true
+  },
+  {
+   "name": "F_nat_jump_2022",
+   "got": 25.8,
+   "expected": 25.8,
+   "pass": true
+  },
+  {
+   "name": "F_nat_jump_2024",
+   "got": 25.07,
+   "expected": 25.07,
+   "pass": true
+  },
+  {
+   "name": "F_nat_jump_2023",
+   "got": -21.43,
+   "expected": -21.43,
+   "pass": true
+  },
+  {
+   "name": "F_nat_jump_2025",
+   "got": -20.32,
+   "expected": -20.32,
+   "pass": true
+  },
+  {
+   "name": "F_jur_jump_count_ge20",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "G01_sigma_early",
+   "got": 1.626,
+   "expected": 1.626,
+   "pass": true
+  },
+  {
+   "name": "G02_sigma_late",
+   "got": 1.811,
+   "expected": 1.811,
+   "pass": true
+  },
+  {
+   "name": "G03_sigma_early_value",
+   "got": 1.626,
+   "expected": 1.626,
+   "pass": true
+  },
+  {
+   "name": "G04_sigma_late_value",
+   "got": 1.811,
+   "expected": 1.811,
+   "pass": true
+  },
+  {
+   "name": "G05_sigma_2024",
+   "got": 1.783,
+   "expected": 1.783,
+   "pass": true
+  },
+  {
+   "name": "G06_sigma_ex_early",
+   "got": 1.626,
+   "expected": 1.626,
+   "pass": true
+  },
+  {
+   "name": "G07_sigma_ex_late",
+   "got": 1.66,
+   "expected": 1.66,
+   "pass": true
+  },
+  {
+   "name": "G08_sigma_2024_ex_ksm",
+   "got": 1.633,
+   "expected": 1.633,
+   "pass": true
+  },
+  {
+   "name": "G09_sigma_late_ex_ksm",
+   "got": 1.64,
+   "expected": 1.64,
+   "pass": true
+  },
+  {
+   "name": "G10_beta_ltc_slope",
+   "got": 0.0025,
+   "expected": 0.0025,
+   "pass": true
+  },
+  {
+   "name": "G11_beta_ltc_r2",
+   "got": 0.0002,
+   "expected": 0.0002,
+   "pass": true
+  },
+  {
+   "name": "G12_beta_ltc_n11",
+   "got": 11,
+   "expected": 11,
+   "pass": true
+  },
+  {
+   "name": "G13_beta_ltc_2023_slope",
+   "got": 0.0104,
+   "expected": 0.0104,
+   "pass": true
+  },
+  {
+   "name": "G14_beta_ltc_2023_r2",
+   "got": 0.0045,
+   "expected": 0.0045,
+   "pass": true
+  },
+  {
+   "name": "G15_beta_fat_slope",
+   "got": 0.1206,
+   "expected": 0.1206,
+   "pass": true
+  },
+  {
+   "name": "G16_beta_fat_r2",
+   "got": 0.1394,
+   "expected": 0.1394,
+   "pass": true
+  },
+  {
+   "name": "G17_beta_fat_n10",
+   "got": 10,
+   "expected": 10,
+   "pass": true
+  },
+  {
+   "name": "G18_top3_1982",
+   "got": 76.8,
+   "expected": 76.8,
+   "pass": true
+  },
+  {
+   "name": "G19_top3_2025",
+   "got": 76.1,
+   "expected": 76.1,
+   "pass": true
+  },
+  {
+   "name": "G20_top3_1982_value",
+   "got": 76.8,
+   "expected": 76.8,
+   "pass": true
+  },
+  {
+   "name": "G21_top3_2025_value",
+   "got": 76.1,
+   "expected": 76.1,
+   "pass": true
+  },
+  {
+   "name": "G22_hhi_1982",
+   "got": 0.23,
+   "expected": 0.23,
+   "pass": true
+  },
+  {
+   "name": "G23_hhi_2025",
+   "got": 0.2119,
+   "expected": 0.2119,
+   "pass": true
+  },
+  {
+   "name": "G24_sigma_fat_early",
+   "got": 1.231,
+   "expected": 1.231,
+   "pass": true
+  },
+  {
+   "name": "G25_sigma_fat_late",
+   "got": 1.422,
+   "expected": 1.422,
+   "pass": true
+  },
+  {
+   "name": "H_age_ltc_total",
+   "got": 273076,
+   "expected": 273076,
+   "pass": true
+  },
+  {
+   "name": "H_age_fat_total",
+   "got": 970,
+   "expected": 970,
+   "pass": true
+  },
+  {
+   "name": "H_age_n_cats",
+   "got": 12,
+   "expected": 12,
+   "pass": true
+  },
+  {
+   "name": "H_age_ltc_sum_le_total",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "H_age_fat_sum_le_total",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "H_age_suppressed_fat",
+   "got": 1,
+   "expected": 1,
+   "pass": true
+  },
+  {
+   "name": "H_age_fatal_top_label",
+   "got": "65 years and over",
+   "expected": "65 years and over",
+   "pass": true
+  },
+  {
+   "name": "H_age_fatal_top_n",
+   "got": 560,
+   "expected": 560,
+   "pass": true
+  },
+  {
+   "name": "H_age_fatal_top_share",
+   "got": 57.73,
+   "expected": 57.73,
+   "pass": true
+  },
+  {
+   "name": "H_age_ltc_top_label",
+   "got": "25-29 years",
+   "expected": "25-29 years",
+   "pass": true
+  },
+  {
+   "name": "H_age_ltc_top_n",
+   "got": 32536,
+   "expected": 32536,
+   "pass": true
+  },
+  {
+   "name": "H_age_ltc_top_share",
+   "got": 11.91,
+   "expected": 11.91,
+   "pass": true
+  },
+  {
+   "name": "H_event_ltc_total",
+   "got": 273076,
+   "expected": 273076,
+   "pass": true
+  },
+  {
+   "name": "H_event_fat_total",
+   "got": 970,
+   "expected": 970,
+   "pass": true
+  },
+  {
+   "name": "H_event_n_cats",
+   "got": 9,
+   "expected": 9,
+   "pass": true
+  },
+  {
+   "name": "H_event_ltc_sum_le_total",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "H_event_fat_sum_le_total",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "H_event_suppressed_fat",
+   "got": 0,
+   "expected": 0,
+   "pass": true
+  },
+  {
+   "name": "H_event_fatal_top_label",
+   "got": "3 - Exposure to harmful substances or environments",
+   "expected": "3 - Exposure to harmful substances or environments",
+   "pass": true
+  },
+  {
+   "name": "H_event_fatal_top_n",
+   "got": 620,
+   "expected": 620,
+   "pass": true
+  },
+  {
+   "name": "H_event_fatal_top_share",
+   "got": 63.92,
+   "expected": 63.92,
+   "pass": true
+  },
+  {
+   "name": "H_event_ltc_top_label",
+   "got": "2 - Bodily reaction and exertion",
+   "expected": "2 - Bodily reaction and exertion",
+   "pass": true
+  },
+  {
+   "name": "H_event_ltc_top_n",
+   "got": 101179,
+   "expected": 101179,
+   "pass": true
+  },
+  {
+   "name": "H_event_ltc_top_share",
+   "got": 37.05,
+   "expected": 37.05,
+   "pass": true
+  },
+  {
+   "name": "H_industry_ltc_total",
+   "got": 273076,
+   "expected": 273076,
+   "pass": true
+  },
+  {
+   "name": "H_industry_fat_total",
+   "got": 970,
+   "expected": 970,
+   "pass": true
+  },
+  {
+   "name": "H_industry_n_cats",
+   "got": 21,
+   "expected": 21,
+   "pass": true
+  },
+  {
+   "name": "H_industry_ltc_sum_le_total",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "H_industry_fat_sum_le_total",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "H_industry_suppressed_fat",
+   "got": 2,
+   "expected": 2,
+   "pass": true
+  },
+  {
+   "name": "H_industry_fatal_top_label",
+   "got": "NC - Not coded",
+   "expected": "NC - Not coded",
+   "pass": true
+  },
+  {
+   "name": "H_industry_fatal_top_n",
+   "got": 198,
+   "expected": 198,
+   "pass": true
+  },
+  {
+   "name": "H_industry_fatal_top_share",
+   "got": 20.41,
+   "expected": 20.41,
+   "pass": true
+  },
+  {
+   "name": "H_industry_ltc_top_label",
+   "got": "62 - Health Care and Social Assistance",
+   "expected": "62 - Health Care and Social Assistance",
+   "pass": true
+  },
+  {
+   "name": "H_industry_ltc_top_n",
+   "got": 64281,
+   "expected": 64281,
+   "pass": true
+  },
+  {
+   "name": "H_industry_ltc_top_share",
+   "got": 23.54,
+   "expected": 23.54,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_ltc_total",
+   "got": 273076,
+   "expected": 273076,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_fat_total",
+   "got": 970,
+   "expected": 970,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_n_cats",
+   "got": 12,
+   "expected": 12,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_ltc_sum_le_total",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_fat_sum_le_total",
+   "got": true,
+   "expected": true,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_suppressed_fat",
+   "got": 1,
+   "expected": 1,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_fatal_top_label",
+   "got": "7 - Trades, transport and equipment operators and related occupations",
+   "expected": "7 - Trades, transport and equipment operators and related occupations",
+   "pass": true
+  },
+  {
+   "name": "H_occupation_fatal_top_n",
+   "got": 469,
+   "expected": 469,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_fatal_top_share",
+   "got": 48.35,
+   "expected": 48.35,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_ltc_top_label",
+   "got": "7 - Trades, transport and equipment operators and related occupations",
+   "expected": "7 - Trades, transport and equipment operators and related occupations",
+   "pass": true
+  },
+  {
+   "name": "H_occupation_ltc_top_n",
+   "got": 85488,
+   "expected": 85488,
+   "pass": true
+  },
+  {
+   "name": "H_occupation_ltc_top_share",
+   "got": 31.31,
+   "expected": 31.31,
+   "pass": true
+  },
+  {
+   "name": "H01_age_65plus_fat",
+   "got": 560,
+   "expected": 560,
+   "pass": true
+  },
+  {
+   "name": "H02_age_65plus_fat_share",
+   "got": 57.73,
+   "expected": 57.73,
+   "pass": true
+  },
+  {
+   "name": "H03_age_65plus_ltc",
+   "got": 11863,
+   "expected": 11863,
+   "pass": true
+  },
+  {
+   "name": "H04_age_65plus_fshare",
+   "got": 4.508,
+   "expected": 4.508,
+   "pass": true
+  },
+  {
+   "name": "H05_age_65plus_per10k",
+   "got": 472.06,
+   "expected": 472.06,
+   "pass": true
+  },
+  {
+   "name": "H06_event_exposure_fat",
+   "got": 620,
+   "expected": 620,
+   "pass": true
+  },
+  {
+   "name": "H07_event_exposure_fat_share",
+   "got": 63.92,
+   "expected": 63.92,
+   "pass": true
+  },
+  {
+   "name": "H08_event_exposure_ltc",
+   "got": 23654,
+   "expected": 23654,
+   "pass": true
+  },
+  {
+   "name": "H09_event_exposure_fshare",
+   "got": 2.554,
+   "expected": 2.554,
+   "pass": true
+  },
+  {
+   "name": "H10_industry_nc_fat",
+   "got": 198,
+   "expected": 198,
+   "pass": true
+  },
+  {
+   "name": "H11_industry_nc_share",
+   "got": 20.41,
+   "expected": 20.41,
+   "pass": true
+  },
+  {
+   "name": "H12_industry_agri_fat",
+   "got": 183,
+   "expected": 183,
+   "pass": true
+  },
+  {
+   "name": "H13_industry_agri_fshare",
+   "got": 2.865,
+   "expected": 2.865,
+   "pass": true
+  },
+  {
+   "name": "H14_occ_trades_fat",
+   "got": 469,
+   "expected": 469,
+   "pass": true
+  },
+  {
+   "name": "H15_occ_trades_share",
+   "got": 48.35,
+   "expected": 48.35,
+   "pass": true
+  },
+  {
+   "name": "H16_occ_natres_fshare",
+   "got": 1.349,
+   "expected": 1.349,
+   "pass": true
+  },
+  {
+   "name": "H17_industry_nc_share_fat",
+   "got": 20.41,
+   "expected": 20.41,
+   "pass": true
+  },
+  {
+   "name": "H18_occ_unclassified_share_fat",
+   "got": 4.43,
+   "expected": 4.43,
+   "pass": true
+  },
+  {
+   "name": "H19_age_top_fatal_ltc_rank",
+   "got": 10,
+   "expected": 10,
+   "pass": true
+  },
+  {
+   "name": "H20_event_spearman",
+   "got": 0.583,
+   "expected": 0.583,
+   "pass": true
+  },
+  {
+   "name": "H21_stage1_age_fat",
+   "got": 560,
+   "expected": 560,
+   "pass": true
+  },
+  {
+   "name": "H22_stage1_event_fat",
+   "got": 620,
+   "expected": 620,
+   "pass": true
+  },
+  {
+   "name": "H23_stage1_industry_nc",
+   "got": 198,
+   "expected": 198,
+   "pass": true
+  },
+  {
+   "name": "H24_stage1_occ_trades",
+   "got": 469,
+   "expected": 469,
+   "pass": true
+  },
+  {
+   "name": "I01_panel_rows_528",
+   "got": 528,
+   "expected": 528,
+   "pass": true
+  },
+  {
+   "name": "I02_panel_sum_2025",
+   "got": 273076,
+   "expected": 273076,
+   "pass": true
+  },
+  {
+   "name": "I03_fpanel_rows_396",
+   "got": 396,
+   "expected": 396,
+   "pass": true
+  },
+  {
+   "name": "I04_fpanel_x_55",
+   "got": 55,
+   "expected": 55,
+   "pass": true
+  },
+  {
+   "name": "I05_structure_rows_54",
+   "got": 54,
+   "expected": 54,
+   "pass": true
+  },
+  {
+   "name": "I06_ksm_rows_12",
+   "got": 12,
+   "expected": 12,
+   "pass": true
+  },
+  {
+   "name": "I07_ksm_total_ltc",
+   "got": 267199,
+   "expected": 267199,
+   "pass": true
+  }
+ ],
+ "verdict": "PASS"
+}
