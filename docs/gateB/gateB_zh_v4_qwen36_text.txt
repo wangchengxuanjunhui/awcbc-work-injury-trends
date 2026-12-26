@@ -1,0 +1,28 @@
+
+
+## Answers to four gate questions
+1. Contribution in one sentence: The manuscript provides a rigorous, transparent ecological audit of 44-year Canadian workers’ compensation administrative counts, aligning dual sequences, reconciling dual-source discrepancies, and quantifying structural mismatch without overclaiming incidence or causality, which is fully supported by the presented tables, bootstrap/Newey-West intervals, and explicit boundary statements.
+2. It substantially exceeds a raw table by delivering log-linear trends with robust CIs, 14 sensitivity scenarios, dual-source reconciliation (NWISP vs KSM), convergence diagnostics, and cross-dimensional structural analysis. The appropriate comparisons are embedded throughout, including the 2024 dual-source closure, 2025 vs 2023 endpoint check, and balanced vs unbalanced sigma samples.
+3. Conclusions do not exceed the evidence. The text consistently uses cautious phrasing (“受理数非发生率”, “块 bootstrap 区间跨 0”, “未发现收敛证据”), explicitly rejects causal or risk inference, and frames findings strictly as monitoring and methodological observations rather than policy prescriptions.
+4. The journal would likely send it for review given its methodological rigor, clear alignment with safety monitoring and statistical methods, and explicit relevance to administrative data practices. Reviewers would likely demand a stronger explicit bridge to Chinese workers’ compensation monitoring frameworks, confirmation that the 7–8 page limit is met after typesetting, and a note on the expected official release date for the 2025 provisional data.
+
+## Prior v3 P0/P1 verification
+No P0 remains. 
+D-P1-1: FIXED. Text states “当年受理死亡数除以当年受理失时索赔数再乘以 10 000，全文简称死亡—失时索赔计数比…分子分母非同一批索赔…不是致死概率、病死率或每十万工作者死亡率”.
+D-P1-2: FIXED. Chinese abstract explicitly adds “95% CI跨0”.
+D-P1-3: FIXED. Text and Table 5 note state “含 YT 的 σ 序列为非平衡样本（1982—1990 年 YT 为 0 不取对数、n=11，1991—2025 年 n=12）…剔除 YT 的 11 辖区平衡样本为主参照”.
+D-P1-4: FIXED. Text reports “QC…+123 例、AB…+67 例，两者合计 +190 例，占全国净增的 89.62%”; arithmetic 190/212 = 89.6226% → 89.62% is correct.
+v2 P0-1 to P0-4: All confirmed fixed (2025 labelled “暂定口径”, STROBE/Table S1 cited, public repository link active, no v1 header residue). Abstract lengths meet guidance (Chinese 405 chars, English 299 words).
+
+## Problems (P0 / P1 / P2)
+P0: None.
+P1: Page limit verification is pending typesetting; if the double-column layout exceeds 8 A4 pages, Table 2 or Table 5 must be moved to supplementary material per journal rules. The English abstract uses “fatality-to-claim count ratio” while the Chinese uses “死亡—失时索赔计数比”; exact terminology alignment should be verified in the final typeset.
+P2: Add a single sentence in the conclusion explicitly mapping the dual-source verification and sensitivity framework to Chinese social insurance data auditing to strengthen journal relevance. Consider stating the expected official release date for the 2025 provisional data.
+
+## Verdict
+Accept (pending typesetting page check)
+
+## Top 3 fixes
+1. Confirm the 7–8 page limit after double-column typesetting; relocate Table 2 or Table 5 to supplementary if exceeded.
+2. Standardize the English ratio term to exactly match the Chinese “死亡—失时索赔计数比” (e.g., “accepted fatality-to-lost-time-claim count ratio”) throughout the manuscript and abstracts.
+3. Insert one sentence in the conclusion explicitly linking the dual-source audit and sensitivity methodology to Chinese workers’ compensation data reconciliation practices.

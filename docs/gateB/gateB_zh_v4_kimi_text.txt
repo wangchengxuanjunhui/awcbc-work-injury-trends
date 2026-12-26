@@ -1,0 +1,49 @@
+## Answers to four gate questions
+
+1. The evidence supports the stated contribution: a 44-year ecological descriptive analysis of Canadian workers’ compensation aggregates showing diverging trends (accepted lost-time claims −43.06%, accepted fatalities +27.97% point estimates), jurisdictional heterogeneity (5 rising, 5 falling), closed dual-source discrepancies (ON/NL exactly 2.000× plus YT 774 = 75,515), and 2025 structural mismatch across age, event, industry and occupation. All claims are bounded to administrative counts and explicitly disclaimed as incidence rates, case fatality rates, or causal estimates.
+
+2. The analysis is substantially stronger than a plain table or simple subtraction. It adds moving-block bootstrap and Newey-West 95% CIs, 14 sensitivity scenarios (including KSM correction and anomaly replacement), sigma/beta convergence with balanced/unbalanced sample distinction, Spearman rank correlations, and top-5 overlap counts. The manuscript contains the appropriate internal comparison: start-to-end % changes and peak/trough values are reported alongside model-based trends in Table 1, and sensitivity scenarios in Table 2 bracket the main estimates.
+
+3. Conclusions do not exceed the evidence. Causal language is absent; the text repeatedly states “受理数非发生率”, “不估计个体风险，不作因果推断”, and notes the fatality trend bootstrap interval crosses zero. Policy implications are limited to monitoring transparency and explicit reporting boundaries, not prevention priorities or risk attribution.
+
+4. The journal would likely send it for review because the scope covers occupational hazard identification and risk assessment methods, and the manuscript frames its cross-jurisdictional reconciliation protocol as a methodological reference for Chinese work-injury surveillance. However, reviewers will demand: (a) a concrete justification of why purely Canadian administrative aggregates merit space beyond generic method reference; (b) confirmation that the 7–8 page A4 limit can be met with 6 tables, 3 figures and 17 references; (c) reassurance that the author-order issue has been fully resolved.
+
+## Prior v3 P0/P1 verification
+
+No P0 remains.
+
+v2 P0 items remain fixed (one line each):
+- P0-1 FIXED: 2025 provisional labelling appears in 2.2 (“2025 年发布值作为暂定口径”) and 3.1.
+- P0-2 FIXED: STROBE checklist cited [17]; Supplementary Table S1 cited in 1.1; bootstrap/Newey-West CIs reported throughout.
+- P0-3 FIXED: Public repository https://github.com/wangchengxuanjunhui/awcbc-work-injury-trends declared in Data & Code Availability.
+- P0-4 FIXED: No v1 header residue detected.
+
+v3 P1 items:
+- D-P1-1 FIXED: Old name “受理口径致死比” and old interpretive phrase removed; new name “死亡—失时索赔计数比” defined in 1.2 (“当年受理死亡数除以当年受理失时索赔数再乘以 10 000，全文简称死亡—失时索赔计数比”) and the caveat “分子与分母不是同一批索赔” appears in 1.2, Table 1 note, 2.6, both abstracts, and 1.3.
+- D-P1-2 FIXED: Chinese abstract now states “受理死亡1993年758例升至2025年970例（+27.97%，+0.81%/年，95% CI跨0）”.
+- D-P1-3 FIXED: 1.2 defines sigma using positive-claim jurisdictions, explicitly notes YT 1982–1990 = 0 produces an unbalanced sample (n=11 then n=12), and designates the 11-jurisdiction balanced sample as the main reference. Table 5 labels rows “非平衡样本” with sample “11 辖区（YT=0 不取对数）” and “44 年（11/12）”, and the note repeats the caveat.
+- D-P1-4 FIXED: 2.3 states national fatalities rose 212 (758→970); 10 comparable jurisdictions net +204, with QC +123 and AB +67 together +190 = 89.62% of the national increase; remaining 8 comparable jurisdictions +14; residual +8 (PE 2025 = 9). Arithmetic: 190/212 = 89.62%; 204 = 190+14; 212 = 204+8.
+
+Abstract lengths: Chinese 405 characters / 216 hanzi (journal guidance ~400; acceptable after compression from 422). English 299 words (guidance ~300; meets). Keywords 6 (journal 5–8; meets).
+
+## Problems (P0 / P1 / P2)
+
+P0: None.
+
+P1:
+- P1-1 Scope justification density: The manuscript states the Canadian analysis “可为中国工伤保险统计的跨地区比较、口径边界说明与职业病受理监测提供方法参照”, but the link remains abstract. One concrete sentence identifying which specific Chinese statistical practice (e.g., provincial work-injury insurance reporting variations or under-reporting reconciliation) mirrors the Canadian dual-source/断点 problem would strengthen reviewer acceptance.
+- P1-2 Page-limit feasibility: With 297 source lines, 6 tables, 3 figures and 17 references, double-column typesetting may exceed the 7–8 A4-page hard limit. The authors should verify during Gate A or execute the stated plan to move Table 2 or Table 5 to supplementary material before submission.
+
+P2:
+- P2-1 Table 3 column header “2025 每万例死亡” is shorthand; expanding to “2025 死亡—失时索赔计数比” would aid readers scanning tables in isolation.
+- P2-2 Chinese abstract (405 characters) is 5 characters above the ~400 guidance; trimming 5 characters would eliminate a potential editorial query.
+
+## Verdict
+
+Minor revision.
+
+## Top 3 fixes
+
+1. Add one concrete sentence in the Introduction or Discussion specifying which Chinese work-injury statistical challenge (e.g., inter-provincial口径差异 or revision of published statistical tables) directly mirrors the Canadian NWISP–KSM discrepancy, making the methodological export explicit rather than generic.
+2. Finalize typesetting to verify the 7–8 page A4 limit; if exceeded, move Table 2 (14-scenario sensitivity) or Table 5 (convergence) to supplementary material before submission as already planned.
+3. Trim the Chinese abstract by 5 characters to strictly meet the ~400-character guidance, or obtain editorial confirmation that 405 is acceptable.

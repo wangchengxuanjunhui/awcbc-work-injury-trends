@@ -1,4 +1,4 @@
-> 中文投稿稿 v4（《中国安全科学学报》格式源稿）
+> 中文投稿稿 v5（《中国安全科学学报》格式源稿）
 
 # 加拿大12个工伤补偿辖区受理失时索赔与受理死亡的长期趋势、辖区分化与结构错位
 
@@ -20,13 +20,13 @@
 
 ## 摘要
 
-【目的】分析加拿大12个工伤补偿辖区受理失时索赔与受理死亡的长期趋势、辖区分化及2025年结构错位。【方法】基于加拿大工伤补偿协会报告与四维工作簿，用对数线性趋势、bootstrap区间、敏感性分析、双来源核对、σ与β收敛分析。【结果】失时索赔1982年479 558例降至2025年273 076例（−43.06%，−2.05%/年），受理死亡1993年758例升至2025年970例（+27.97%，+0.81%/年，95% CI跨0），死亡/失时索赔计数比（分子分母非同一批）由17.842升至35.521，可比辖区死亡5升5降，QC与AB占死亡净增89.62%，未发现σ与β收敛证据。2024年NWISP失时索赔较KSM高75 515例。2025年死亡65岁及以上占57.73%，有害物质接触占63.92%。【结论】受理口径下失时索赔降而死亡点估计升，辖区分化叠加结构错位，受理数非发生率，须明确口径。
+【目的】分析加拿大12个工伤补偿辖区受理失时索赔与受理死亡的长期趋势、辖区分化及2025年结构错位。【方法】基于加拿大工伤补偿协会报告与四维工作簿，用对数线性趋势、bootstrap区间、敏感性分析、双来源核对、σ与β收敛分析。【结果】失时索赔1982年479 558例降至2025年273 076例（−43.06%，−2.05%/年），受理死亡1993年758例升至2025年970例（+27.97%，+0.81%/年，95% CI跨0），死亡/失时索赔计数比（分子分母非同一批）由17.842升至35.521，可比辖区死亡5升5降，QC与AB占死亡净增89.62%，未发现σ与β收敛证据。2024年NWISP失时索赔较KSM高75 515例。2025年死亡65岁及以上占57.73%，有害物质接触占63.92%。【结论】受理口径下失时索赔降而死亡点估计升，辖区分化叠加结构错位，受理数非发生率。
 
 **关键词：** 安全工程，工伤补偿，失时索赔，受理死亡，长期趋势，辖区分化
 
 ## Abstract
 
-**Purpose:** To quantify long-term trends, jurisdictional divergence and structural mismatch in 2025 for accepted lost-time claims and accepted fatalities across the 12 Canadian workers' compensation jurisdictions. **Methods:** AWCBC National Work Injury, Disease and Fatality Statistics 2023–2025 (Tables 1 and 22) and the 2025 age, event, industry and occupation workbooks were analysed with log-linear trends and moving-block bootstrap 95% confidence intervals, ten sensitivity scenarios for lost-time claims and four for fatalities, a same-year count ratio of accepted fatalities to accepted lost-time claims (per 10,000; numerator and denominator not the same claims), a 2024 NWISP–Key Statistical Measures (KSM) comparison, sigma and beta convergence, and Spearman correlation. **Results:** Accepted lost-time claims fell from 479,558 in 1982 to 273,076 in 2025 (−43.06%, −2.05% per year, 95% CI −3.21 to −1.47); accepted fatalities rose from 758 in 1993 to 970 in 2025 (+27.97%, +0.81% per year, 95% CI −0.12 to +1.34, crossing zero). The fatality-to-claim count ratio rose from 17.842 (95% CI 16.615 to 19.159) to 35.521 (95% CI 33.351 to 37.833), peaking at 40.569 in 2010. Among the 10 jurisdictions with numeric endpoints, fatalities rose in 5 and fell in 5, Quebec and Alberta accounted for 89.62% of the national increase, and no evidence of sigma or beta convergence was found. In 2024, NWISP claims (342,714) exceeded KSM (267,199) by 75,515, decomposed into Ontario and Newfoundland and Labrador at 2.000 times plus Yukon. In 2025, workers aged 65 years and over accounted for 57.73% of fatalities, exposure to harmful substances for 63.92%, and claims concentrated at 25–29 years (11.91%) and bodily reaction and exertion (37.05%). **Conclusion:** Accepted lost-time claims declined while accepted fatalities rose in point estimates over four decades, with persistent jurisdictional heterogeneity and structural mismatch in 2025. Accepted counts are not incidence rates, and monitoring should state its reporting boundaries explicitly.
+**Purpose:** To quantify long-term trends, jurisdictional divergence and structural mismatch in 2025 for accepted lost-time claims and accepted fatalities across the 12 Canadian workers' compensation jurisdictions. **Methods:** AWCBC National Work Injury, Disease and Fatality Statistics 2023–2025 (Tables 1 and 22) and the 2025 age, event, industry and occupation workbooks were analysed with log-linear trends and moving-block bootstrap 95% confidence intervals, ten sensitivity scenarios for lost-time claims and four for fatalities, the accepted fatality-to-lost-time-claim count ratio (per 10,000; numerator and denominator not the same claims), a 2024 NWISP–Key Statistical Measures (KSM) comparison, sigma and beta convergence, and Spearman correlation. **Results:** Accepted lost-time claims fell from 479,558 in 1982 to 273,076 in 2025 (−43.06%, −2.05% per year, 95% CI −3.21 to −1.47); accepted fatalities rose from 758 in 1993 to 970 in 2025 (+27.97%, +0.81% per year, 95% CI −0.12 to +1.34, crossing zero). The accepted fatality-to-lost-time-claim count ratio rose from 17.842 (95% CI 16.615 to 19.159) to 35.521 (95% CI 33.351 to 37.833), peaking at 40.569 in 2010. Among the 10 jurisdictions with numeric endpoints, fatalities rose in 5 and fell in 5, Quebec and Alberta accounted for 89.62% of the national increase, and no evidence of sigma or beta convergence was found. In 2024, NWISP claims (342,714) exceeded KSM (267,199) by 75,515, decomposed into Ontario and Newfoundland and Labrador at 2.000 times plus Yukon. In 2025, workers aged 65 years and over accounted for 57.73% of fatalities, exposure to harmful substances for 63.92%, and claims concentrated at 25–29 years (11.91%) and bodily reaction and exertion (37.05%). **Conclusion:** Accepted lost-time claims declined while accepted fatalities rose in point estimates over four decades, with persistent jurisdictional heterogeneity and structural mismatch in 2025. Accepted counts are not incidence rates, and monitoring should state its reporting boundaries explicitly.
 
 **Keywords:** Safety engineering; Workers' compensation; Lost-time claims; Accepted fatalities; Long-term trend; Jurisdictional divergence
 
@@ -58,9 +58,9 @@
 
 辖区分化按辖区报告 1982 与 2025 年失时索赔数、变化百分比与对数线性年变化，1993 与 2025 年受理死亡数、变化百分比与对数线性年变化，以及 2025 年死亡—失时索赔计数比。失时索赔变化有定义的辖区为 11 个（YT 无定义），死亡两端均有数值的辖区为 10 个（PE 与 YT 的 1993 年死亡为 X）。异常年份通过全国与辖区同比变化筛查，并对 2022 年 QC 与 2024 年 ON、NL、YT 的跳升检索 AWCBC 报告附录、Tucker 与 Keefe 报告及公开网页，未找到官方说明的按未解释口径断点处理并进入敏感性。
 
-收敛检验分 σ 收敛与 β 收敛。σ 收敛用每年失时索赔为正值辖区的对数（ln）值样本标准差度量。1982—1990 年 YT 失时索赔为 0 不取对数，该年度纳入 11 个辖区，1991—2025 年纳入 12 个辖区，故含 YT 的序列为非平衡样本，只作敏感性对照。主参照为全期 11 个辖区的剔除 YT 平衡样本，并报告 2024 年 KSM 校正版本，死亡序列按正值辖区报告 1993—1995 年与 2023—2025 年均值及年度趋势。报告 1982—1984 年三年均值与 2023—2025 年三年均值、逐年线性趋势斜率与 R²。σ 年度趋势斜率用块长 4 年的移动块 bootstrap（10 000 次，随机种子 20261226）区间。β 收敛以 1982 至 2025 年（或 1982 至 2023 年）对数增长对 1982 年对数水平回归，失时索赔样本为 11 个辖区（YT 因 1982 年为 0 不纳入），死亡样本为 10 个辖区，报告斜率、R²、辖区数与辖区有放回重抽样 bootstrap（10 000 次）区间。集中度报告前三大辖区份额与赫芬达尔—赫希曼指数（HHI）。
+收敛检验分 σ 收敛与 β 收敛。σ 收敛用每年失时索赔为正值辖区的对数（ln）值样本标准差度量。1982—1990 年 YT 失时索赔为 0 不取对数，该年度纳入 11 个辖区，1991—2025 年纳入 12 个辖区，故含 YT 的序列为非平衡样本，只作敏感性对照。主参照为全期 11 个辖区的剔除 YT 平衡样本，并报告 2024 年 KSM 校正版本，死亡序列同样只对当年正值辖区取对数，各年 n 为 9 至 12（1993—1995 年为 10、11、10，2023—2025 年为 9、12、11），报告 1993—1995 年与 2023—2025 年均值及年度趋势。报告 1982—1984 年三年均值与 2023—2025 年三年均值、逐年线性趋势斜率与 R²。σ 年度趋势斜率用块长 4 年的移动块 bootstrap（10 000 次，随机种子 20261226）区间。β 收敛以 1982 至 2025 年（或 1982 至 2023 年）对数增长对 1982 年对数水平回归，失时索赔样本为 11 个辖区（YT 因 1982 年为 0 不纳入），死亡样本为 10 个辖区，报告斜率、R²、辖区数与辖区有放回重抽样 bootstrap（10 000 次）区间。集中度报告前三大辖区份额与赫芬达尔—赫希曼指数（HHI）。
 
-2025 年结构按年龄、事件、行业、职业四个维度分别报告死亡计数与占比、失时索赔计数与占比、类目内结构死亡占比（类目死亡数除以类目失时索赔数）、类目死亡—失时索赔计数比（类目受理死亡数除以类目受理失时索赔数乘 10 000，分子分母非同一批索赔）、死亡与失时索赔类目计数的 Spearman 秩相关（全部类目与剔除未分类类目两版）、死亡前五与失时索赔前五的重合个数，以及死亡首位类目在失时索赔中的排名和失时索赔首位类目在死亡中的排名。全部计算在 Python 3.14 中用标准库完成，分析计划在分析前锁定，分析按计划执行。2025 年是唯一提供四维工作簿的年份，结构分析为单年横断面，未取得历史年份同类工作簿作对照。
+2025 年结构按年龄、事件、行业、职业四个维度分别报告死亡计数与占比、失时索赔计数与占比、类目内结构死亡占比（类目死亡数除以类目死亡数与类目失时索赔数之和）、类目死亡—失时索赔计数比（类目受理死亡数除以类目受理失时索赔数乘 10 000，分子分母非同一批索赔）、死亡与失时索赔类目计数的 Spearman 秩相关（全部类目与剔除未分类类目两版）、死亡前五与失时索赔前五的重合个数，以及死亡首位类目在失时索赔中的排名和失时索赔首位类目在死亡中的排名。全部计算在 Python 3.14 中用标准库完成，分析计划在分析前锁定，分析按计划执行。2025 年是唯一提供四维工作簿的年份，结构分析为单年横断面，未取得历史年份同类工作簿作对照。
 
 ### 1.3 报告规范与定位
 
@@ -113,13 +113,13 @@
 
 ### 2.3 辖区差异
 
-表 3 与图 2 给出 12 个辖区的变化。11 个有正值起点的辖区失时索赔全部下降，降幅从 BC 的 −16.75% 到 NL 的 −62.53%，年变化从 BC 的 −0.87% 到 ON 的 −2.66%。受理死亡两端均有数值的 10 个辖区中 5 个上升、5 个下降：NL +54.55%、QC +91.79%、ON +8.56%、AB +87.01%、BC +11.29% 上升，NS −32.50%、NB −7.14%、MB −40.00%、SK −18.18%、NT/NU −20.00% 下降。PE 与 YT 的 1993 年死亡为 X，不纳入变化比较。2025 年死亡—失时索赔计数比在辖区间从 MB 的 10.72 到 PE 的 76.27，相差约 7 倍。全国受理死亡由 1993 年 758 例升至 2025 年 970 例，净增 212 例。10 个可比辖区合计净增 204 例，其中 QC 由 134 例增至 257 例（+123 例）、AB 由 77 例增至 144 例（+67 例），两者合计 +190 例，占全国净增的 89.62%。其余 8 个可比辖区合计 +14 例（ON +25、BC +14、NL +6，NS −13、MB −10、SK −6、NB −1、NT/NU −1），PE 与 YT 因 1993 年死亡为 X 不参与比较，对应残差 +8 例（PE 2025 年为 9 例）。ON 的失时索赔年变化在全期为 −2.66%，截至 2023 年为 −3.10%，2024 年异常值使全期斜率被拉低约 0.44 个百分点。
+表 3 与图 2 给出 12 个辖区的变化。11 个有正值起点的辖区失时索赔全部下降，降幅从 BC 的 −16.75% 到 NL 的 −62.53%，年变化从 BC 的 −0.87% 到 ON 的 −2.66%。受理死亡两端均有数值的 10 个辖区中 5 个上升、5 个下降：NL +54.55%、QC +91.79%、ON +8.56%、AB +87.01%、BC +11.29% 上升，NS −32.50%、NB −7.14%、MB −40.00%、SK −18.18%、NT/NU −20.00% 下降。PE 与 YT 的 1993 年死亡为 X，不纳入变化比较。2025 年死亡—失时索赔计数比在辖区间从 MB 的 10.72 到 PE 的 76.27，相差约 7 倍。全国受理死亡由 1993 年 758 例升至 2025 年 970 例，净增 212 例。10 个可比辖区合计净增 204 例，其中 QC 由 134 例增至 257 例（+123 例）、AB 由 77 例增至 144 例（+67 例），两者合计 +190 例，占全国净增的 89.62%。其余 8 个可比辖区合计 +14 例（ON +25、BC +14、NL +6，NS −13、MB −10、SK −6、NB −1、NT/NU −1），PE 与 YT 因 1993 年死亡为 X 不参与比较，残差 +8 例来自 PE 与 YT 的不可比部分（PE 2025 年为 9 例，1993 年 PE 与 YT 及 2025 年 YT 为 X），不能单独归因于 PE。ON 的失时索赔年变化在全期为 −2.66%，截至 2023 年为 −3.10%，2024 年异常值使全期斜率被拉低约 0.44 个百分点。
 
 表 3 12 个辖区受理失时索赔与受理死亡变化
 
 **Table 3** Changes in accepted lost-time claims and accepted fatalities across 12 jurisdictions
 
-| 辖区 | 失时索赔 1982 | 失时索赔 2025 | 变化/% | 年变化/% | 死亡 1993 | 死亡 2025 | 变化/% | 年变化/% | 2025 每万例死亡 |
+| 辖区 | 失时索赔 1982 | 失时索赔 2025 | 变化/% | 年变化/% | 死亡 1993 | 死亡 2025 | 变化/% | 年变化/% | 2025 死亡—失时索赔计数比 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | NL | 7 766 | 2 910 | −62.53 | −2.64 | 11 | 17 | +54.55 | +0.34 | 58.42 |
 | PE | 1 499 | 1 180 | −21.28 | −2.23 | X | 9 | 不可比 | 不可估计 | 76.27 |
@@ -134,7 +134,7 @@
 | NT/NU | 1 271 | 691 | −45.63 | −0.88 | 5 | 4 | −20.00 | −0.33 | 57.89 |
 | YT | 0 | 373 | 无定义 | 不可估计 | X | X | 不可比 | 不可估计 | 不可计算 |
 
-注：变化为 1982 至 2025 年（失时索赔）或 1993 至 2025 年（死亡）百分比变化。年变化为对数线性趋势换算的百分比。YT 因 1982 至 1990 年失时索赔为 0 不计算变化。X 为 NWISP 对小于等于 3 的单元格的抑制标记。
+注：变化为 1982 至 2025 年（失时索赔）或 1993 至 2025 年（死亡）百分比变化。年变化为对数线性趋势换算的百分比。YT 因 1982 至 1990 年失时索赔为 0 不计算变化。X 为 NWISP 对小于等于 3 的单元格的抑制标记。最后一列为 2025 年死亡—失时索赔计数比，分子与分母不是同一批索赔。
 
 ### 2.4 2024年双来源核对
 
@@ -156,7 +156,7 @@
 
 ### 2.5 收敛与集中度
 
-表 5 给出收敛与集中度指标。含 YT 的 σ 序列为非平衡样本（1982—1990 年 YT 为 0 不取对数、n=11，1991—2025 年 n=12），失时索赔 σ（ln 值）由 1982—1984 年均值 1.626 升至 2023—2025 年均值 1.811（斜率 +0.00205，95% CI −0.00375 至 +0.00465，R² 0.1078），该上升主要反映 YT 自 1991 年进入正值序列的样本构成变化，不能解释为辖区离散度上升。剔除 YT 后 1982—1984 年为 1.626，2023—2025 年为 1.660，趋势斜率 −0.00079（95% CI −0.00341 至 +0.00101，R² 0.0461），接近水平。死亡 σ 由 1993—1995 年均值 1.231 升至 2023—2025 年 1.422，趋势斜率 +0.00313（95% CI −0.00435 至 +0.00605，R² 0.0621）。β 收敛方面，失时索赔斜率 0.0025（95% CI −0.0782 至 0.1633，R² 0.0002，n=11），截至 2023 年斜率 0.0104（95% CI −0.0501 至 0.1555，R² 0.0045，n=11），死亡斜率 0.1206（95% CI −0.0508 至 0.3567，R² 0.1394，n=10），三个斜率的区间均跨 0，未发现绝对收敛证据。前三大辖区失时索赔份额由 76.8% 变为 76.1%，HHI 由 0.2300 变为 0.2119，集中度基本稳定。
+表 5 给出收敛与集中度指标。含 YT 的 σ 序列为非平衡样本（1982—1990 年 YT 为 0 不取对数、n=11，1991—2025 年 n=12），失时索赔 σ（ln 值）由 1982—1984 年均值 1.626 升至 2023—2025 年均值 1.811（斜率 +0.00205，95% CI −0.00375 至 +0.00465，R² 0.1078），该上升主要反映 YT 自 1991 年进入正值序列的样本构成变化，不能解释为辖区离散度上升。剔除 YT 后 1982—1984 年为 1.626，2023—2025 年为 1.660，趋势斜率 −0.00079（95% CI −0.00341 至 +0.00101，R² 0.0461），接近水平。死亡 σ 由 1993—1995 年均值 1.231 升至 2023—2025 年 1.422，趋势斜率 +0.00313（95% CI −0.00435 至 +0.00605，R² 0.0621）。该序列同样只对当年正值辖区取对数，各年 n 为 9 至 12（1993—1995 年为 10、11、10，2023—2025 年为 9、12、11），每年纳入辖区数少，检验功效有限。β 收敛方面，失时索赔斜率 0.0025（95% CI −0.0782 至 0.1633，R² 0.0002，n=11），截至 2023 年斜率 0.0104（95% CI −0.0501 至 0.1555，R² 0.0045，n=11），死亡斜率 0.1206（95% CI −0.0508 至 0.3567，R² 0.1394，n=10），三个斜率的区间均跨 0，未发现绝对收敛证据。前三大辖区失时索赔份额由 76.8% 变为 76.1%，HHI 由 0.2300 变为 0.2119，集中度基本稳定。
 
 表 5 12 个辖区的 σ 与 β 收敛及集中度指标
 
@@ -168,15 +168,15 @@
 | σ（ln 失时索赔，非平衡样本）2023—2025 年均值 | 1.811 | +0.00205 | 0.1078 | −0.00375 至 +0.00465 | 44 年（11/12） |
 | σ（ln 失时索赔）剔除 YT 早期均值 | 1.626 | — | — | — | 11 辖区 |
 | σ（ln 失时索赔）剔除 YT 晚期均值 | 1.660 | −0.00079 | 0.0461 | −0.00341 至 +0.00101 | 44 年 |
-| σ（ln 受理死亡）1993—1995 年均值 | 1.231 | — | — | — | 12 辖区 |
-| σ（ln 受理死亡）2023—2025 年均值 | 1.422 | +0.00313 | 0.0621 | −0.00435 至 +0.00605 | 33 年 |
+| σ（ln 受理死亡，正值辖区）1993—1995 年均值 | 1.231 | — | — | — | 正值辖区（n=9—12，1993—1995 年 10/11/10） |
+| σ（ln 受理死亡，正值辖区）2023—2025 年均值 | 1.422 | +0.00313 | 0.0621 | −0.00435 至 +0.00605 | 33 年（n=9—12，2023—2025 年 9/12/11） |
 | β 收敛 失时索赔 1982—2025 | — | 0.0025 | 0.0002 | −0.0782 至 +0.1633 | 11 辖区 |
 | β 收敛 失时索赔 1982—2023 | — | 0.0104 | 0.0045 | −0.0501 至 +0.1555 | 11 辖区 |
 | β 收敛 受理死亡 1993—2025 | — | 0.1206 | 0.1394 | −0.0508 至 +0.3567 | 10 辖区 |
 | 前三大辖区份额 1982、2025 | 76.8%、76.1% | — | — | — | — |
 | HHI 1982、2025 | 0.2300、0.2119 | — | — | — | — |
 
-注：σ 为每年跨辖区 ln 值的样本标准差，趋势为 σ 对年份的线性回归。含 YT 的 σ 为非平衡样本，1982—1990 年 YT 为 0 不取对数（n=11），1991 年起 YT 为正值（n=12），其趋势斜率受样本构成变化影响，只作敏感性对照，剔除 YT 的 11 辖区平衡样本为主参照。β 收敛为对数增长对期初对数水平的线性回归，报告斜率为年化对数收敛系数，斜率列同时放置 σ 年度趋势斜率与 β 收敛斜率。σ 趋势斜率 95% CI 为移动块 bootstrap（块长 4 年，10 000 次，随机种子 20261226）2.5 与 97.5 百分位，β 斜率的 95% CI 为辖区有放回重抽样 bootstrap（10 000 次）。破折号表示该行不适用。σ 与 β 斜率区间均跨 0，只作为未发现收敛的证据。
+注：σ 为每年跨辖区 ln 值的样本标准差，趋势为 σ 对年份的线性回归。含 YT 的 σ 为非平衡样本，1982—1990 年 YT 为 0 不取对数（n=11），1991 年起 YT 为正值（n=12），其趋势斜率受样本构成变化影响，只作敏感性对照，剔除 YT 的 11 辖区平衡样本为主参照。受理死亡 σ 同样只对当年正值辖区取对数，为各年 n=9—12 的非平衡样本（1993—1995 年 10、11、10，2023—2025 年 9、12、11），每年纳入辖区数少，趋势检验功效有限。β 收敛为对数增长对期初对数水平的线性回归，报告斜率为年化对数收敛系数，斜率列同时放置 σ 年度趋势斜率与 β 收敛斜率。σ 趋势斜率 95% CI 为移动块 bootstrap（块长 4 年，10 000 次，随机种子 20261226）2.5 与 97.5 百分位，β 斜率的 95% CI 为辖区有放回重抽样 bootstrap（10 000 次）。破折号表示该行不适用。σ 与 β 斜率区间均跨 0，只作为未发现收敛的证据。
 
 ### 2.6 2025年四维结构错位
 
@@ -217,7 +217,7 @@
 
 国内研究提供了比较视角。赵一归等用 1978 至 2024 年 10 万从业人员死亡率刻画中国安全生产治理绩效的长期分期[14]。本文则用补偿机构的受理失时索赔与受理死亡构造 44 年双序列与死亡—失时索赔计数比，两者一个是用就业人口归一的死亡率，一个是受理数口径的补偿统计，测量对象不同，不能直接比较。焦宇等从时间、空间、行业与类型四维刻画事故特征与严重程度异质性[15]，李敏等对重特大化工事故的统计分析[16]，都支持按维度分解职业伤害负担的做法。本文把 2025 年结构按年龄、事件、行业与职业四个维度展开，与上述思路一致，但终点是补偿受理数据的结构性错位，不是事故致因分析。
 
-上述文献与方法对国内读者具有方法学参照价值。加拿大 12 个工伤补偿辖区在同一份年度报告下并列各省补偿机构的受理口径，其跨辖区口径对照、双来源核对与口径断点敏感性处理的思路，可为中国工伤保险统计的跨地区比较、口径边界说明与职业病受理监测提供方法参照。本文的数值不外推到中国，也不作中加水平的直接比较。
+上述文献与方法对国内读者具有方法学参照价值。加拿大 12 个工伤补偿辖区在同一份年度报告下并列各省补偿机构的受理口径，其跨辖区口径对照、双来源核对与口径断点敏感性处理的思路，可为中国工伤保险统计的跨地区比较、口径边界说明与职业病受理监测提供方法参照。中国工伤保险以省级统筹为主，统计年鉴的指标口径与历史数据修订会影响跨省、跨年的可比性，跨省口径差异与职业病受理监测同样需要先核对来源与修订记录再作比较。本文的数值不外推到中国，也不作中加水平的直接比较。
 
 ### 3.3 竞争性解释与可检验含义
 
@@ -290,7 +290,7 @@ LI Min, ZHU Baijian, CHEN Tingwei, et al. Statistical analysis of major chemical
 
 ## 图注
 
-**Figure 1** 全国受理失时索赔、受理死亡与每万例受理失时索赔对应受理死亡的年度变化。Panel a shows accepted lost-time claims (1982–2025) and accepted fatalities (1993–2025) on logarithmic axes. Panel b shows accepted fatalities per 10,000 accepted lost-time claims (1993–2025) with the 1993 and 2025 values and the 2010 peak marked.
+**Figure 1** 全国受理失时索赔、受理死亡与死亡—失时索赔计数比的年度变化（计数比分子与分母不是同一批索赔）。Panel a shows accepted lost-time claims (1982–2025) and accepted fatalities (1993–2025) on logarithmic axes. Panel b shows the accepted fatality-to-lost-time-claim count ratio (per 10,000; numerator and denominator not the same claims, 1993–2025) with the 1993 and 2025 values and the 2010 peak marked.
 
 **Figure 2** 12 个辖区受理失时索赔与受理死亡的长期变化。Panel a shows the percentage change in accepted lost-time claims between 1982 and 2025 by jurisdiction. Panel b shows the percentage change in accepted fatalities between 1993 and 2025 by jurisdiction, with X-suppressed endpoints marked.
 

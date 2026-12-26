@@ -1,0 +1,37 @@
+## Answers to four gate questions
+
+1. **Contribution**: The study makes a genuine and non-trivial contribution by aligning the two NWISP series over 44 years, analyzing the death-to-claim count ratio, and conducting sigma/beta convergence analysis, among other methods. This provides a comprehensive view of the trends and patterns in workers' compensation claims and fatalities over a long period, which is a significant addition to the raw AWCBC report.
+
+2. **Strength over Benchmark**: The study is significantly stronger than a simple comparison of raw counts or a basic subtraction of the first and last year's data. It includes a variety of statistical methods, sensitivity analyses, and comparisons with other data sources, providing a more nuanced and robust analysis.
+
+3. **Conclusions vs. Evidence**: The conclusions do not exceed the evidence provided. The study clearly states the limitations and the fact that the data are administrative counts, not incidence rates. The conclusions are based on the evidence presented and do not make unsupported claims.
+
+4. **Journal Scope and Quality**: The study fits well within the scope of 中国安全科学学报, focusing on safety science theory and methods, safety technology and engineering, and public safety and emergency management. The quality of the study is high, with a clear methodology, comprehensive analysis, and transparency in reporting.
+
+## Prior v3 P0/P1 verification
+
+- **D-P1-1**: FIXED. The manuscript now clearly defines the death-to-claim count ratio and states that the numerator and denominator are not the same batch of claims.
+- **D-P1-2**: FIXED. The Chinese abstract now includes the 95% CI crossing zero for the fatality sentence.
+- **D-P1-3**: FIXED. The manuscript now correctly defines the sigma with the positive-jurisdiction unbalanced-sample and provides a note in Table 5.
+- **D-P1-4**: FIXED. The manuscript now correctly decomposes the national fatality increase into QC and AB contributions.
+- **P0-1**: FIXED. The 2025 endpoint robustness and provisional labelling are addressed.
+- **P0-2**: FIXED. The STROBE 13c/16a closure via Table S1 and interval estimates are addressed.
+- **P0-3**: FIXED. The public repository link is provided.
+- **P0-4**: FIXED. No v1 header residue is present.
+- **Abstract Lengths**: FIXED. The Chinese abstract is 405 characters and the English abstract is 299 words, meeting the journal guidance.
+
+## Problems (P0 / P1 / P2)
+
+- **P0**: The study does not provide a clear explanation for the 2022 and 2024 jumps in QC, ON, NL, and YT without official explanations.
+- **P1**: The study could benefit from a more detailed discussion of the implications of the findings for policy and practice.
+- **P2**: The study could include a more comprehensive discussion of the limitations of the data and the methods used.
+
+## Verdict
+
+**Accept** with **Minor Revision**
+
+## Top 3 fixes
+
+1. Provide a more detailed explanation for the 2022 and 2024 jumps in QC, ON, NL, and YT without official explanations.
+2. Include a more detailed discussion of the implications of the findings for policy and practice.
+3. Expand the discussion of the limitations of the data and the methods used, particularly regarding the interpretation of the results in the context of the limitations.
