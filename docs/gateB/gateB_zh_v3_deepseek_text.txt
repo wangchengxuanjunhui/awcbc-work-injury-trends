@@ -1,0 +1,71 @@
+## Answers to four gate questions
+
+1. **Contribution, one sentence:** The manuscript’s supported contribution is a descriptive, reproducibility-oriented summary of accepted lost-time claims and accepted fatalities across 12 Canadian workers’ compensation jurisdictions, including dual-source reconciliation and structural counting shares. The evidence supports descriptive trend statements, but not any risk or causal claim.
+
+2. **Strength over benchmark:** It is considerably stronger than simply tabulating AWCBC Table 1 and Table 22: it aligns the two series on the 1993–2025 window, adds 14 sensitivity scenarios, bootstrap/Newey-West intervals, Poisson intervals, a full 2024 NWISP–KSM decomposition, and convergence diagnostics. However, the central “divergence” inference remains based on counts and a same-year count ratio without exposure denominators, so the gain is mainly transparency and checking rather than epidemiological inference.
+
+3. **Do conclusions exceed evidence:** Mostly no, because the manuscript repeatedly states “受理数不是发生率”, “计数比而不是每十万工作者死亡率”, and avoids causal language. But there is still mild overreading: the Chinese abstract reports the fatal trend as rising without stating that the block-bootstrap CI crosses zero, and the repeated term “致死比”/“结构错位” can imply occupational risk mismatch rather than unstandardized administrative count differences.
+
+4. **Journal fit:** 中国安全科学学报 could send this for review as an international descriptive/methodological reference paper, but reviewers would demand: a clearer distinction between count ratio and risk ratio, better handling of the YT zero problem, decomposition of the fatal rise, and compression to the 7–8-page limit. With no China data except three self-citations, acceptance would depend on framing as methods for cross-region monitoring rather than substantive safety evidence.
+
+## Prior v2 P0/P1 verification
+
+**P0-1** FIXED. 2.2 labels “2025 年发布值作为暂定口径”, compares 2025 with 2023, and reports “2025 年端点并非 2024 年断点的延续”.
+
+**P0-2** FIXED in text. 1.2 gives bootstrap/Newey-West/Poisson intervals; supplementary “表 S1” is cited at 1.1; actual supplement must still be present in submission. I cannot independently verify the file content from the manuscript.
+
+**P0-3** FIXED. The repository URL is given in the data availability statement: https://github.com/wangchengxuanjunhui/awcbc-work-injury-trends.
+
+**P0-4** FIXED. Line 1 now reads “中文投稿稿 v3（《中国安全科学学报》格式源稿）”.
+
+**P1-1** FIXED. Wording is “未发现绝对收敛证据”, and Table 5 gives intervals that cross zero.
+
+**P1-2** FIXED. 1.3 states “不计算每十万工作者发生率，每万例受理失时索赔对应死亡是计数比而不是每十万工作者死亡率”; 3.2 adds FTE-rate context.
+
+**P1-3** FIXED. 2.6 ends: “上述占比均为补偿受理计数的份额，未按就业人数、劳动力年龄或行业构成标准化。”
+
+**P1-4** PARTIAL. Chinese abstract is still about 420 characters, English about 315 words, and six tables plus three figures very likely exceed the 7–8 A4 page limit; this is explicitly deferred to typesetting.
+
+**P1-5** FIXED. 3.2 adds the China transferability paragraph: “本文的数值不外推到中国，也不作中加水平的直接比较。”
+
+**P1-6** FIXED. 3.3 gives competing explanations and a testable implication: “若属版本或重复计数，官方修订或回复后 2024 年值应回到 2023 年水平，且 2025 年不应延续该跳升。”
+
+The six P2 items appear addressed: Newey-West is in Table 1; 2025 single-year boundary is disclosed; Canada–China definition differences are noted; [5] DOI is present; policy language is concrete; 2023 endpoint is retained.
+
+## Problems (P0 / P1 / P2)
+
+**No P0 remains.**
+
+**P1**
+
+1. **The per-10,000 ratio is not a same-risk “lethality” indicator.** The numerator “受理死亡” and denominator “受理失时索赔” are same-year administrative counts, but deaths may be accepted much later and include occupational diseases unrelated to current-year claims. The manuscript calls it “受理口径致死比” and a key finding, but this name can mislead. It should be renamed something like “当年受理死亡数/当年受理失时索赔数” and the non-congruence should be stated in the abstract.
+
+2. **Chinese abstract omits the fatal-trend CI caveat.** The Chinese abstract says “受理死亡由1993年758例升至2025年970例（+27.97%，+0.81%/年）” without noting the block-bootstrap CI crosses zero. The English abstract and text disclose this, but the Chinese abstract is the main window for the journal. Add “bootstrap区间跨0” or “点估计”.
+
+3. **Sigma convergence with YT is not cleanly defined.** 1.2 says σ uses “每年12个辖区失时索赔对数（ln）值”, but YT has 0 claims in 1982–1990 and cannot be log-transformed. Table 5 even gives the same early mean 1.626 for “12 辖区” and “剔除 YT 11 辖区”, implying YT was not actually included early. The “包含YT” series is an unbalanced sample, and its slope largely reflects YT entry into positive counts. This row should be removed or explicitly labeled “非平衡样本”.
+
+4. **National fatal rise is driven by two provinces.** From Table 3, QC rises 134→257 (+123) and AB 77→144 (+67). National 1993→2025 rise is 758→970 (+212), so QC+AB account for about 90% of the increase. The manuscript says five jurisdictions rose and five fell, but does not quantify this concentration. Add this decomposition in 2.1 or 3.1.
+
+5. **Length and abstract limits remain unmet.** Chinese abstract ~420 characters vs ~400 guidance, English abstract ~315 words vs ~300, and the manuscript has six large tables and three figures. Pre-typesetting compression is required.
+
+**P2**
+
+1. **“结构错位” language** could be softened to “结构差异”, because mismatched category shares do not identify a prevention deficit and several category counts are unstandardized.
+
+2. **Spearman correlations in 2025 structure** are calculated across a small number of categories with X-suppressed cells; these coefficients should carry a small-n caveat.
+
+3. **The 2025 return-to-baseline evidence** is suggestive but not official confirmation of 2024 duplication; the paper already avoids overclaiming, but the discussion could state this evidence cannot confirm the mechanism.
+
+4. **Table 4 KSM source** depends on a secondary report; if possible, cite the original AWCBC KSM source or state the exact KSM table title.
+
+5. **Supplementary Table S1** is only cited; ensure the actual supplementary file is part of the submission package and referenced in the figure/table list.
+
+## Verdict
+
+**Minor revision (before submission).**
+
+## Top 3 fixes
+
+1. Rename the per-10,000 measure as an administrative count ratio and explicitly state numerator–denominator non-congruence; add the fatal trend bootstrap CI caveat to the Chinese abstract.
+2. Clarify or remove the unbalanced “包含YT” σ-convergence row, and explain how YT zero counts were handled in log-based σ.
+3. Compress to 7–8 pages/abstract limits, and add the QC/AB contribution to the national fatality rise.

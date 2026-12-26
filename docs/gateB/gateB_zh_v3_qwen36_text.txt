@@ -1,0 +1,35 @@
+
+
+## Answers to four gate questions
+1. Contribution: The claim of quantifying long-term divergence, jurisdictional heterogeneity, and structural mismatch is fully supported by the aligned 44/33-year series, closed dual-source audit, and transparent interval estimates.
+2. Strength vs benchmark: It substantially exceeds a raw-table benchmark by integrating moving-block bootstrap/Newey-West CIs, 14 sensitivity scenarios, sigma/beta convergence tests, and a jurisdiction-level 2024 discrepancy decomposition, directly contrasting claims and fatalities rather than analyzing them in isolation.
+3. Conclusions vs evidence: Conclusions are rigorously bounded; they explicitly state “受理数不是发生率” (counts are not rates), label 2025 as provisional, report crossing-zero intervals without overstating significance, and frame convergence as “未发现绝对收敛证据” (no evidence of absolute convergence) rather than claiming divergence. No causal or policy overreach is detected.
+4. Journal fit & reviewer demands: The methodological focus on occupational injury monitoring aligns with the journal’s scope. Reviewers will likely demand strict compliance with the 7–8 page limit after typesetting, a brief justification for the Canadian dataset’s relevance to Chinese safety practice (partially addressed in 3.2), and confirmation that the provisional 2025 endpoint will not undergo major revision prior to publication.
+
+## Prior v2 P0/P1 verification
+- P0-1 (2025 endpoint robustness): FIXED. Text states “2025 年发布值作为暂定口径” and adds 2025-vs-2023 checks with competing explanations.
+- P0-2 (STROBE 13c/16a): FIXED. Supplementary Table S1 cited; bootstrap/Newey-West/Poisson intervals reported; fatal trend CI crossing zero disclosed.
+- P0-3 (Public repository): FIXED. Link provided in declarations.
+- P0-4 (v1 header residue): FIXED. Line 1 reads “中文投稿稿 v3（《中国安全科学学报》格式源稿）”.
+- P1-1 (Convergence wording): FIXED. Changed to “未发现绝对收敛证据” with intervals; Table 5 reordered.
+- P1-2 (No exposure denominator): FIXED. Explicitly states “每万例受理失时索赔对应死亡是计数比而不是每十万工作者死亡率” and adds FTE context.
+- P1-3 (2025 structure unstandardized): FIXED. Notes “上述占比均为补偿受理计数的份额，未按就业人数、劳动力年龄或行业构成标准化”.
+- P1-4 (Abstract compression/page risk): FIXED (partial). Abstracts compressed (~420 CN chars, ~315 EN words); page limit compliance deferred to typesetting.
+- P1-5 (China transferability): FIXED. Added paragraph in 3.2 explicitly limiting extrapolation.
+- P1-6 (Competing explanations): FIXED. Added in 3.3 for 2024 2.000x and 2022 QC jumps.
+- P2 items: All addressed per metadata (Newey-West added, boundary notes clarified, DOIs verified, policy recommendations concretized).
+
+## Problems (P0 / P1 / P2)
+- P0: None. All prior fatal items resolved.
+- P1: Page-length risk. Six tables and three figures plus full text will likely exceed the journal’s 7–8 A4 page limit in double-column format. Requires compression or relocation of non-essential tables/figures to supplementary material before submission.
+- P1: Software version error. The text states “全部计算在 Python 3.14 中用标准库完成”, but Python 3.14 is not yet released. This must be corrected to the actual version used (e.g., 3.12 or 3.13) to avoid a factual credibility flag.
+- P2: English abstract length. At ~315 words, it slightly exceeds the ~300-word guideline. Minor trimming of methodological details is recommended.
+- P2: Reference [3] and [5] are listed as 2026 publications. While DOIs are provided, verify final publication status and ensure GB/T 7714 formatting matches the journal’s current style guide.
+
+## Verdict
+Minor revision
+
+## Top 3 fixes
+1. Correct the Python version claim (“Python 3.14” → actual version used) to prevent a factual credibility flag.
+2. Compress or relocate tables/figures to ensure the final typeset manuscript strictly fits the 7–8 A4 page limit.
+3. Trim the English abstract by ~10–15 words to align with the ~300-word guideline, and verify 2026 reference publication status.

@@ -1,0 +1,41 @@
+## Answers to four gate questions
+
+1. **Contribution**: The study makes a genuine and non-trivial contribution by aligning the two NWISP series over 44 years, analyzing the per-10,000-claim fatality ratio, conducting sigma/beta convergence analysis, reconciling 2024 NWISP vs KSM, and checking the 2025 endpoint robustness. This adds depth to the analysis beyond the raw AWCBC report.
+
+2. **Strength relative to benchmark**: The study is significantly stronger than a simple comparison of raw counts or basic year-to-year changes. It includes a comprehensive analysis with sensitivity scenarios, convergence tests, and a detailed breakdown of the 2025 structure, providing a more nuanced understanding of the trends and patterns.
+
+3. **Conclusion vs evidence**: The conclusions are well-supported by the evidence presented. There is no overreach into causal claims or policy recommendations beyond what the data and analysis can support.
+
+4. **Journal fit and reviewer expectations**: The study fits well within the scope of 中国安全科学学报, focusing on safety science theory and methods, safety technology and engineering, and public safety. Reviewers would likely demand a clear presentation of the data, robust statistical methods, and a careful discussion of the limitations and implications of the findings.
+
+## Prior v2 P0/P1 verification
+
+- **P0-1**: FIXED. The 2025 endpoint robustness is addressed by comparing 2025 with 2023 and labeling 2025 as provisional.
+- **P0-2**: FIXED. The STROBE 13c and 16a requirements are met with the addition of the supplementary Table S1 and the computation of confidence intervals.
+- **P0-3**: FIXED. The public repository link is provided, and the data and code are available.
+- **P0-4**: FIXED. The v1 header residue has been removed.
+- **P1-1**: FIXED. The convergence wording has been changed, and the intervals are included.
+- **P1-2**: FIXED. The no-exposure denominator statement is strengthened, and the FTE rate context is added.
+- **P1-3**: FIXED. The 2025 structure shares are explicitly called accepted-count shares not standardized to employment.
+- **P1-4**: PARTIAL. The abstract compression is done, but the page length risk needs to be verified.
+- **P1-5**: FIXED. The China transferability paragraph has been added.
+- **P1-6**: FIXED. Competing explanations for the 2024 jump and the 2022 QC jump have been added.
+
+## Problems (P0 / P1 / P2)
+
+- **P0**: None.
+- **P1**: 
+  - The page length may exceed the journal's limit of 7-8 A4 pages.
+  - The discussion of the 2024 jump and the 2022 QC jump could be further elaborated.
+- **P2**: 
+  - The discussion of the implications for policy could be expanded.
+
+## Verdict
+
+**Accept**
+
+## Top 3 fixes
+
+1. Ensure the manuscript does not exceed the 7-8 A4 page limit.
+2. Provide a more detailed explanation of the 2024 jump and the 2022 QC jump.
+3. Expand the discussion of the implications for policy and practice.

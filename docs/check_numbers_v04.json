@@ -1,0 +1,602 @@
+{
+ "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_zh_v4_中国安全科学学报.md",
+ "manuscript_sha256": "24912a1ff642f7593b957a84e2eacda9e982e17287e71456baafc7c6e01ef9e8",
+ "results_stage2_sha256": "3de6ee35398240539421c26935c748a828fe8fd618f7484fce14ae60b96ebabc",
+ "generated": "2026-12-26",
+ "total": 97,
+ "pass": 97,
+ "fail": 0,
+ "observations": {
+  "chinese_abstract_chars": 405,
+  "chinese_abstract_cjk": 216,
+  "english_abstract_words": 299,
+  "references": 17,
+  "self_citations": 3,
+  "tables": 6,
+  "figures": 3
+ },
+ "checks": [
+  {
+   "id": "A1",
+   "claim": "12个辖区代码与中文名齐全",
+   "expected": "['NL', 'PE', 'NS', 'NB', 'QC', 'ON', 'MB', 'SK', 'AB', 'BC', 'NT/NU', 'YT']",
+   "status": "PASS"
+  },
+  {
+   "id": "A2",
+   "claim": "序列年份：失时索赔1982—2025共44年，受理死亡1993—2025共33年",
+   "expected": "[[1982, 2025], [1993, 2025], 44, 33]",
+   "status": "PASS"
+  },
+  {
+   "id": "A3",
+   "claim": "失时索赔面板528行=44年×12辖区全部整数且逐年行和等于全国合计，无X格",
+   "expected": "528",
+   "status": "PASS"
+  },
+  {
+   "id": "A4",
+   "claim": "逐年12辖区失时索赔之和等于national_series的ltc_total（44/44）",
+   "expected": "44",
+   "status": "PASS"
+  },
+  {
+   "id": "A5",
+   "claim": "受理死亡面板396行=33年×12辖区，X格合计55个（PE 21、YT 25、NT/NU 9，其余9辖区0个）",
+   "expected": "[396, 55]",
+   "status": "PASS"
+  },
+  {
+   "id": "A6",
+   "claim": "Table 22逐年约束：可见值之和<=Total<=可见值之和+3×X格数（33/33）",
+   "expected": "33",
+   "status": "PASS"
+  },
+  {
+   "id": "A7",
+   "claim": "失时索赔零值9格全部为YT 1982—1990年",
+   "expected": "9",
+   "status": "PASS"
+  },
+  {
+   "id": "A8",
+   "claim": "2025年四本维度工作簿失时索赔合计均为273 076、死亡合计均为970，与PDF两表一致",
+   "expected": "4dims",
+   "status": "PASS"
+  },
+  {
+   "id": "A9",
+   "claim": "阶段2独立核验311项断言PASS 311、FAIL 0、verdict PASS",
+   "expected": "[311, 311, 0, 'PASS']",
+   "status": "PASS"
+  },
+  {
+   "id": "A10",
+   "claim": "源PDF 569页，Table 1在第24—25页，Table 22在第295—296页",
+   "expected": "569",
+   "status": "PASS"
+  },
+  {
+   "id": "A11",
+   "claim": "派生面板行数：失时528、死亡396、结构54",
+   "expected": "[528, 396, 54]",
+   "status": "PASS"
+  },
+  {
+   "id": "B1",
+   "claim": "失时索赔1982年479 558降至2025年273 076，−43.06%，年变化−2.05%，R² 0.7600，峰1989年620 979，谷2015年232 629",
+   "expected": "[479558, 273076, -43.06, -2.05, 0.76, 1989, 620979, 2015, 232629]",
+   "status": "PASS"
+  },
+  {
+   "id": "B2",
+   "claim": "失时索赔1993年424 848降至2025年273 076，−35.72%，−1.50%/年，R² 0.5528，峰1994年430 756",
+   "expected": "[424848, 273076, -35.72, -1.5, 0.5528, 1994, 430756]",
+   "status": "PASS"
+  },
+  {
+   "id": "B3",
+   "claim": "受理死亡1993年758升至2025年970，+27.97%，+0.81%/年，R² 0.4572，峰2005年1 098，谷1996年703",
+   "expected": "[758, 970, 27.97, 0.81, 0.4572, 2005, 1098, 1996, 703]",
+   "status": "PASS"
+  },
+  {
+   "id": "B4",
+   "claim": "每万例受理失时索赔死亡1993年17.842、2025年35.521、峰2010年40.569，2024发布30.521、KSM校正38.997",
+   "expected": "[17.842, 35.521, {'year': 2010, 'value': 40.569}, 30.521, 38.997]",
+   "status": "PASS"
+  },
+  {
+   "id": "B5",
+   "claim": "对数水平相关−0.484，逐年对数变化相关0.094",
+   "expected": "[-0.484, 0.094]",
+   "status": "PASS"
+  },
+  {
+   "id": "B6",
+   "claim": "同窗口方向相反：失时索赔降35.72%、受理死亡升27.97%",
+   "expected": "35.72/27.97",
+   "status": "PASS"
+  },
+  {
+   "id": "B7",
+   "claim": "表1三行逐格与results_stage2一致（起点/终点/变化/年变化/R²/峰/谷）",
+   "expected": "3 rows",
+   "status": "PASS"
+  },
+  {
+   "id": "C1",
+   "claim": "表2十四行（10个失时索赔场景+4个受理死亡场景）逐格与results一致",
+   "expected": "14 rows",
+   "status": "PASS"
+  },
+  {
+   "id": "C2",
+   "claim": "表2场景数：失时索赔10个、受理死亡4个、合计14个",
+   "expected": "14",
+   "status": "PASS"
+  },
+  {
+   "id": "C3",
+   "claim": "失时索赔起点1982的7个场景年变化在−2.24%至−2.05%之间，另3个1993起点场景为−1.50/−1.79/−1.56，2.2节分别写明7个与3个场景",
+   "expected": "[-2.24, -2.05, 7]",
+   "status": "PASS"
+  },
+  {
+   "id": "C4",
+   "claim": "受理死亡4个场景年变化均为正，落在+0.81%至+0.91%",
+   "expected": "[0.81, 0.91]",
+   "status": "PASS"
+  },
+  {
+   "id": "C5",
+   "claim": "2.2节逐项列出的敏感性数值（−2.24/0.8097、−2.12/0.7978、−2.08/0.7815、−2.11/0.7952、−2.15/0.8173、−2.15/0.8199）",
+   "expected": "6 pairs",
+   "status": "PASS"
+  },
+  {
+   "id": "C6",
+   "claim": "受理死亡分场景数值：1993—2019 +0.91%（0.3910）、1993—2023 +0.86%（0.4473）、KSM校正2024 +0.81%（0.4561）",
+   "expected": "3 pairs",
+   "status": "PASS"
+  },
+  {
+   "id": "C7",
+   "claim": "2024年发布值与KSM校正值对失时索赔全期斜率影响约0.07个百分点",
+   "expected": "0.07",
+   "status": "PASS"
+  },
+  {
+   "id": "C8",
+   "claim": "14个敏感性场景方向一致：失时索赔10个场景年变化全为负、受理死亡4个场景全为正",
+   "expected": "[10, 4]",
+   "status": "PASS"
+  },
+  {
+   "id": "D1",
+   "claim": "表3十二个辖区逐行逐格与results一致（含X/无定义/不可比/不可估计/不可计算）",
+   "expected": "12 rows",
+   "status": "PASS"
+  },
+  {
+   "id": "D2",
+   "claim": "失时索赔变化有定义11个辖区全部下降，YT无定义",
+   "expected": "[11, 11]",
+   "status": "PASS"
+  },
+  {
+   "id": "D3",
+   "claim": "失时索赔降幅BC −16.75%至NL −62.53%，年变化BC −0.87%至ON −2.66%（NL −2.64%），2.3与3.3两处一致",
+   "expected": "[('NL', -62.53), ('BC', -16.75), ('ON', -2.66), ('BC', -0.87)]",
+   "status": "PASS"
+  },
+  {
+   "id": "D4",
+   "claim": "死亡变化有定义10个辖区5升5降，PE与YT的1993年死亡为X",
+   "expected": "[10, 5, 5]",
+   "status": "PASS"
+  },
+  {
+   "id": "D5",
+   "claim": "5升5降逐辖区数值：NL/QC/ON/AB/BC上升，NS/NB/MB/SK/NT/NU下降",
+   "expected": "10 values",
+   "status": "PASS"
+  },
+  {
+   "id": "D6",
+   "claim": "2025年每万例死亡最小MB 10.72、最大PE 76.27，相差约7倍",
+   "expected": "[{'jurisdiction': 'MB', 'value': 10.72}, {'jurisdiction': 'PE', 'value': 76.27}]",
+   "status": "PASS"
+  },
+  {
+   "id": "D7",
+   "claim": "ON失时索赔年变化全期−2.66%、截至2023年−3.10%，2024年异常值拉低约0.44个百分点",
+   "expected": "[-2.66, -3.1]",
+   "status": "PASS"
+  },
+  {
+   "id": "E1",
+   "claim": "2024年9个辖区一致，差异仅ON 143 562对71 781（2.000倍）、NL 5 920对2 960（2.000倍）、YT 774无数据",
+   "expected": "[9, [{'jurisdiction': 'NL', 'nwisp_2024': 5920, 'ksm_2024': 2960, 'difference': 2960, 'ratio': 2.0}, {'jurisdiction': 'ON', 'nwisp_2024': 143562, 'ksm_2024': 71781, 'difference': 71781, 'ratio': 2.0}], [{'jurisdiction': 'YT', 'nwisp_2024': 774}]]",
+   "status": "PASS"
+  },
+  {
+   "id": "E2",
+   "claim": "2024年全国NWISP 342 714对KSM 267 199，差75 515，倍数1.283；三处差额之和等于全国差额",
+   "expected": "[342714, 267199, 75515, 75515]",
+   "status": "PASS"
+  },
+  {
+   "id": "E3",
+   "claim": "2024年死亡NWISP 1 046对KSM 1 042（损伤381+职业病661），差4例等于YT 2024年死亡4例",
+   "expected": "[1046, 1042, 4, 4, 381, 661]",
+   "status": "PASS"
+  },
+  {
+   "id": "E4",
+   "claim": "ksm_2024_crosswalk.csv 12行：9行差额0，ON/NL各2.000倍，YT为X；死亡剔除YT后两来源逐辖区一致",
+   "expected": "12 rows",
+   "status": "PASS"
+  },
+  {
+   "id": "E5",
+   "claim": "KSM校正2024使每万例受理死亡由30.521升至38.997",
+   "expected": "[30.521, 38.997]",
+   "status": "PASS"
+  },
+  {
+   "id": "E6",
+   "claim": "表4五行逐格一致",
+   "expected": "5 rows",
+   "status": "PASS"
+  },
+  {
+   "id": "F1",
+   "claim": "σ(ln失时索赔)含YT：早期1.626→晚期1.811，趋势斜率+0.00205，R² 0.1078",
+   "expected": "[1.626, 1.811, {'slope': 0.00205, 'r2': 0.1078}]",
+   "status": "PASS"
+  },
+  {
+   "id": "F2",
+   "claim": "σ(ln失时索赔)剔除YT：早期1.626→晚期1.660，斜率−0.00079，R² 0.0461",
+   "expected": "[1.626, 1.66, {'slope': -0.00079, 'r2': 0.0461}]",
+   "status": "PASS"
+  },
+  {
+   "id": "F3",
+   "claim": "σ(ln受理死亡)：1993—1995均值1.231→2023—2025均值1.422",
+   "expected": "[1.231, 1.422]",
+   "status": "PASS"
+  },
+  {
+   "id": "F4",
+   "claim": "β收敛：失时1982—2025斜率0.0025（R²0.0002，n=11）、1982—2023 0.0104（0.0045，n=11）、死亡0.1206（0.1394，n=10）",
+   "expected": "[{'slope': 0.0025, 'intercept': -0.6125, 'r2': 0.0002, 'n': 11}, {'slope': 0.0104, 'intercept': -0.6962, 'r2': 0.0045, 'n': 11}, {'slope': 0.1206, 'intercept': -0.3936, 'r2': 0.1394, 'n': 10}]",
+   "status": "PASS"
+  },
+  {
+   "id": "F5",
+   "claim": "前三大辖区份额76.8%→76.1%，HHI 0.2300→0.2119",
+   "expected": "[76.8, 76.1, 0.23, 0.2119]",
+   "status": "PASS"
+  },
+  {
+   "id": "F6",
+   "claim": "表5十一行逐格一致（含折号不适用与样本列）",
+   "expected": "11 rows",
+   "status": "PASS"
+  },
+  {
+   "id": "G1",
+   "claim": "年龄维度：死亡首位65岁及以上560（57.73%）、失时索赔该组11 863（4.34%）、结构死亡占比4.508%、每万例472.06；次位60—64岁103（10.62%）、55—59岁86（8.87%）",
+   "expected": "age top",
+   "status": "PASS"
+  },
+  {
+   "id": "G2",
+   "claim": "年龄维度失时索赔首位25—29岁32 536（11.91%），次位30—34岁32 380（11.86%）、35—39岁30 698（11.24%）",
+   "expected": "age ltc top",
+   "status": "PASS"
+  },
+  {
+   "id": "G3",
+   "claim": "年龄维度排名与秩相关：死亡首位在失时索赔排第10、失时索赔首位在死亡排第9、Spearman −0.218、前五重合1",
+   "expected": "[10, 9, -0.218, 1]",
+   "status": "PASS"
+  },
+  {
+   "id": "G4",
+   "claim": "事件维度：死亡首位有害物质接触620（63.92%，失时索赔23 654，每万例262.11），次位运输142（14.64%）、跌倒67（6.91%）、物体63（6.49%）、身体29（2.99%）",
+   "expected": "event fatal top5",
+   "status": "PASS"
+  },
+  {
+   "id": "G5",
+   "claim": "事件维度失时索赔首位身体反应与用力101 179（37.05%），次位物体60 814（22.27%）、跌倒53 593（19.63%）",
+   "expected": "event ltc top3",
+   "status": "PASS"
+  },
+  {
+   "id": "G6",
+   "claim": "事件维度秩相关0.583（剔未分类0.452）、前五重合4、未分类死亡18（1.86%）",
+   "expected": "[0.583, 0.452, 4, 18]",
+   "status": "PASS"
+  },
+  {
+   "id": "G7",
+   "claim": "行业维度：死亡首位未编码NC 198（20.41%）；已编码首位农林渔业183（18.87%，失时索赔6 205，结构占比2.865%，每万例294.92）；其后建筑业155（15.98%）、制造业103（10.62%）、公共管理90（9.28%）",
+   "expected": "industry fatal top5",
+   "status": "PASS"
+  },
+  {
+   "id": "G8",
+   "claim": "行业每万例居前：农林294.92、采矿216.76（45例，2 076）、公用事业105.68（8例，757）、建筑58.44",
+   "expected": "industry per10000",
+   "status": "PASS"
+  },
+  {
+   "id": "G9",
+   "claim": "行业失时索赔首位医疗与社会救助64 281（23.54%），次位制造业29 993（10.98%）、建筑业26 525（9.71%）、零售业22 973（8.41%）",
+   "expected": "industry ltc top4",
+   "status": "PASS"
+  },
+  {
+   "id": "G10",
+   "claim": "行业秩相关0.528（0.498）、前五重合3、X抑制信息与金融业、企业管理业未列于死亡页签",
+   "expected": "[0.528, 0.498, 3]",
+   "status": "PASS"
+  },
+  {
+   "id": "G11",
+   "claim": "职业维度：死亡与失时索赔首位同为技工与运输设备操作469（48.35%）与85 488（31.31%），结构占比0.546%、每万例54.86；其后教育173（17.84%）、制造与公用87（8.97%）、自然资源85（8.76%）",
+   "expected": "occupation top",
+   "status": "PASS"
+  },
+  {
+   "id": "G12",
+   "claim": "职业自然资源结构死亡占比1.349%（85例对6 217），每万例136.72；失时索赔次位销售50 832（18.61%）、卫生45 822（16.78%）、教育36 109（13.22%）；秩相关0.273（0.317）；前五重合3；未分类43（4.43%）",
+   "expected": "occupation rest",
+   "status": "PASS"
+  },
+  {
+   "id": "G13",
+   "claim": "四维前五重合1/4/3/3，合计失时索赔273 076、死亡970，年龄维度方向相反",
+   "expected": "[1, 4, 3, 3]",
+   "status": "PASS"
+  },
+  {
+   "id": "G14",
+   "claim": "表6四行逐格一致（首位类目计数与占比、排名、Spearman两版、前五重合）",
+   "expected": "4 rows",
+   "status": "PASS"
+  },
+  {
+   "id": "H1",
+   "claim": "3.1四点发现关键数字与结果一致",
+   "expected": "3.1",
+   "status": "PASS"
+  },
+  {
+   "id": "H2",
+   "claim": "3.2引用数值：65岁及以上占死亡57.73%、有害物质接触63.92%、2025每万例约7倍、KSM 381+661、−2.05与−2.12",
+   "expected": "3.2-3.3",
+   "status": "PASS"
+  },
+  {
+   "id": "H3",
+   "claim": "3.4局限：六项局限、40%漏报、55个X抑制格、5升5降、约7倍；Tucker报告第11页确有Shannon与Lowe 2002 40%未申报",
+   "expected": "40%",
+   "status": "PASS"
+  },
+  {
+   "id": "H4",
+   "claim": "Tucker与Keefe 2026报告第11页原文载40%未申报（Shannon and Lowe 2002）",
+   "expected": "page 11",
+   "status": "PASS"
+  },
+  {
+   "id": "H5",
+   "claim": "结论四条关键数字与正文摘要一致",
+   "expected": "conclusion",
+   "status": "PASS"
+  },
+  {
+   "id": "J1",
+   "claim": "中文摘要关键数字与正文一致（−43.06/−2.05、+27.97/+0.81、17.842→35.521、5升5降、75 515、57.73/63.92、11.91/37.05）",
+   "expected": "abstract",
+   "status": "PASS"
+  },
+  {
+   "id": "J2",
+   "claim": "英文摘要关键数字与正文一致（含ten/four敏感性场景）",
+   "expected": "abstract-en",
+   "status": "PASS"
+  },
+  {
+   "id": "I1",
+   "claim": "Figure1_source.csv 44行逐年与national_series_1982_2025.csv逐列一致",
+   "expected": "44",
+   "status": "PASS"
+  },
+  {
+   "id": "I2",
+   "claim": "Figure2_source.csv 12行与results辖区字段逐列一致（含X与空值）",
+   "expected": "12",
+   "status": "PASS"
+  },
+  {
+   "id": "I3",
+   "claim": "Figure3_source.csv 54行（12+9+21+12）与structure_2025四维类目逐行一致",
+   "expected": "54",
+   "status": "PASS"
+  },
+  {
+   "id": "I4",
+   "claim": "figure_sources.json：results与national_series的SHA-256一致，9个图件/源CSV的SHA-256与字节一致",
+   "expected": "9 files",
+   "status": "PASS"
+  },
+  {
+   "id": "I5",
+   "claim": "稿件三条图注L293/L295/L297与figure_captions.md逐字一致",
+   "expected": "['Figure 1', 'Figure 2', 'Figure 3']",
+   "status": "PASS"
+  },
+  {
+   "id": "I6",
+   "claim": "verify_figures.json 3图600dpi断言通过且PNG/TIF各3件存在",
+   "expected": "True",
+   "status": "PASS"
+  },
+  {
+   "id": "I7",
+   "claim": "正文引用图1、图2、图3各至少一处",
+   "expected": "['图1', '图2', '图3']",
+   "status": "PASS"
+  },
+  {
+   "id": "K1",
+   "claim": "引用首现顺序1—17连续且17条文献全被引",
+   "expected": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]",
+   "status": "PASS"
+  },
+  {
+   "id": "K2",
+   "claim": "本刊自引3条（[14][15][16]）",
+   "expected": "3",
+   "status": "PASS"
+  },
+  {
+   "id": "K3",
+   "claim": "声明段含六项",
+   "expected": "['伦理声明', '数据与代码可用性', '利益冲突', '基金', '作者贡献', 'AI使用披露']",
+   "status": "PASS"
+  },
+  {
+   "id": "K4",
+   "claim": "作者署名与通讯：杨卫华一作、王呈瑄二作加通讯，邮箱16263597@cumt.edu.cn",
+   "expected": "杨卫华，王呈瑄",
+   "status": "PASS"
+  },
+  {
+   "id": "K5",
+   "claim": "中文摘要四要素与中英文关键词各6个",
+   "expected": "6/6",
+   "status": "PASS"
+  },
+  {
+   "id": "K6",
+   "claim": "主表6个（表1至表6 markdown表头6处）",
+   "expected": "6",
+   "status": "PASS"
+  },
+  {
+   "id": "K7",
+   "claim": "中图分类号X928 文献标志码A",
+   "expected": "True",
+   "status": "PASS"
+  },
+  {
+   "id": "L1",
+   "claim": "v2原稿未改（SHA 7b6ac9aa…77ae6，295行），v3原稿未改（SHA 8920e624…4d793，297行），v4为297行且首行为v4标识，无v1残行",
+   "expected": "['7b6ac9aa', 297]",
+   "status": "PASS"
+  },
+  {
+   "id": "L2",
+   "claim": "P0-1：2025年回落至2023年基线（−0.35%）、2025暂定口径与截至2023年端点敏感性写入2.2与3.3",
+   "expected": "−0.35",
+   "status": "PASS"
+  },
+  {
+   "id": "L3",
+   "claim": "P0-2：STROBE 13c补充S1筛选表与16a区间估计写入；13a/b数据筛选流程引用Table S1",
+   "expected": "Table S1",
+   "status": "PASS"
+  },
+  {
+   "id": "L4",
+   "claim": "P0-3：数据与代码可用性写入公开仓库链接",
+   "expected": "github",
+   "status": "PASS"
+  },
+  {
+   "id": "L5",
+   "claim": "P1-1：收敛措辞改为未发现证据并补区间与Newey-West",
+   "expected": "未发现",
+   "status": "PASS"
+  },
+  {
+   "id": "L6",
+   "claim": "P1-2：计数比不是率，并补Tucker报告2024年全职等效雇员分母率对照",
+   "expected": "计数比",
+   "status": "PASS"
+  },
+  {
+   "id": "L7",
+   "claim": "P1-3/P1-4/P1-5/P1-6：计数份额限定、摘要压缩、中国可迁移性段、2024断点竞争性解释",
+   "expected": "P1",
+   "status": "PASS"
+  },
+  {
+   "id": "L8",
+   "claim": "P2：七项局限、源报告Table 22表述、参考文献[2][5]稳定获取核对记录",
+   "expected": "七项",
+   "status": "PASS"
+  },
+  {
+   "id": "M1",
+   "claim": "趋势斜率MBB区间与Newey-West区间与bootstrap_v3_results.json一致",
+   "expected": "5 windows",
+   "status": "PASS"
+  },
+  {
+   "id": "M2",
+   "claim": "每万例死亡比Poisson区间与2025对1993升幅一致",
+   "expected": "17.842/35.521",
+   "status": "PASS"
+  },
+  {
+   "id": "M3",
+   "claim": "2025端点核对数字（全国−0.35%、ON/NL/YT、每万例35.521与2023年38.574、−7.91%）与json一致",
+   "expected": "endpoint",
+   "status": "PASS"
+  },
+  {
+   "id": "M4",
+   "claim": "表5收敛区间逐格与json一致（σ三条趋势与β三个bootstrap区间）",
+   "expected": "table5",
+   "status": "PASS"
+  },
+  {
+   "id": "M5",
+   "claim": "数据筛选流程计数与bootstrap_v3_results.json一致（528/55/341/54类目等）",
+   "expected": "flow",
+   "status": "PASS"
+  },
+  {
+   "id": "N1",
+   "claim": "计数比改名并说明分子分母非同一批索赔：全文无致死比，正文/摘要/讨论/表格均改为死亡—失时索赔计数比",
+   "expected": "count-ratio rename",
+   "status": "PASS"
+  },
+  {
+   "id": "N2",
+   "claim": "摘要压缩与要点：中文405字符（216汉字）含95% CI跨0与计数比非同一批，英文299词含crossing zero与non-congruence",
+   "expected": "abstracts",
+   "status": "PASS"
+  },
+  {
+   "id": "N3",
+   "claim": "σ含YT为非平衡样本：1982—1990年YT为0不取对数(n=11)与剔除YT一致，1991年起n=12；1.2/2.5/表5/表注均标注",
+   "expected": "sigma unbalanced",
+   "status": "PASS"
+  },
+  {
+   "id": "N4",
+   "claim": "全国死亡净增212例中QC +123与AB +67合计190例（89.62%），10个可比辖区净增204例、其余8个+14例、残差+8例",
+   "expected": "QC/AB decomposition",
+   "status": "PASS"
+  }
+ ]
+}
