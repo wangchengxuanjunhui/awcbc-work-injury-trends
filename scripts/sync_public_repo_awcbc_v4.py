@@ -12,6 +12,7 @@ import stat
 import subprocess
 import sys
 import time
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -130,6 +131,8 @@ repl = [
     ),
 ]
 for old, new in repl:
+    if new in readme and old not in readme:
+        continue
     assert readme.count(old) == 1, old[:80]
     readme = readme.replace(old, new)
 readme_p.write_text(readme, encoding="utf-8", newline="\n")
@@ -145,20 +148,35 @@ rc, txt = run(["git", "add", "-A"], cwd=str(LOCAL))
 assert rc == 0, txt
 msg = ("Sync manuscript v4: Gate B v3 P1 fixes (count-ratio naming, abstract CI caveat, "
        "unbalanced sigma label, QC/AB decomposition), compressed abstracts, 97-check reconciliation")
-rc, txt = run(["git", "commit", "-m", msg], cwd=str(LOCAL))
-assert rc == 0, f"commit failed: {txt}"
+rc_chg, txt = run(["git", "diff", "--cached", "--quiet"], cwd=str(LOCAL))
+if rc_chg == 0:
+    p = subprocess.run(["git", "log", "-1", "--pretty=%s"], cwd=str(LOCAL), capture_output=True)
+    msg = p.stdout.decode("utf-8", "replace").strip()
+else:
+    rc, txt = run(["git", "commit", "-m", msg], cwd=str(LOCAL))
+    assert rc == 0, f"commit failed: {txt}"
+    rc, txt = run(["git"] + git_auth + ["push", "origin", "main"], cwd=str(LOCAL), env=env_git)
+    assert rc == 0, f"push failed: {txt}"
 rc, head = run(["git", "rev-parse", "HEAD"], cwd=str(LOCAL))
 HEAD_SHA = head.strip().splitlines()[-1].strip()
-rc, txt = run(["git"] + git_auth + ["push", "origin", "main"], cwd=str(LOCAL), env=env_git)
-assert rc == 0, f"push failed: {txt}"
 
 
-def api_get_raw(path):
-    url = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/main/{path}"
-    req = urllib.request.Request(url)
-    req.add_header("User-Agent", "dsh-agent")
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+def api_get_raw(path, tries=3):
+    url = f"{API}/contents/{urllib.parse.quote(path)}?ref=main"
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": "dsh-agent",
+                "Accept": "application/vnd.github.raw",
+                "Authorization": f"Bearer {TOKEN}",
+            })
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(2 + i * 2)
+    raise last
 
 
 time.sleep(3)
