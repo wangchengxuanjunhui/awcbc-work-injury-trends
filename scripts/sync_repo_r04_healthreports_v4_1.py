@@ -262,12 +262,25 @@ blob_count_before = len(remote)
 resume = False
 if head_sha == PREV_HEAD_EXPECTED:
     resume = False
-elif commit.get("parents", [{}])[0].get("sha") == PREV_HEAD_EXPECTED and \
-        commit.get("message", "").startswith("Sync Health Reports English upgrade package v4.1"):
-    resume = True
-    print("resume mode: the v4.1 sync commit already exists; skipping upload")
 else:
-    raise AssertionError("remote head differs from the recorded AJIM v4 head and is not our sync commit")
+    cur = commit
+    chain_len = 1
+    while True:
+        if not cur.get("message", "").startswith("Sync Health Reports English upgrade package v4.1"):
+            break
+        par = cur.get("parents", [])
+        if not par:
+            break
+        if par[0]["sha"] == PREV_HEAD_EXPECTED:
+            resume = True
+            break
+        if chain_len >= 3:
+            break
+        cur = api("GET", f"{API}/git/commits/{par[0]['sha']}")
+        chain_len += 1
+    if not resume:
+        raise AssertionError("remote head differs from the recorded AJIM v4 head and is not our sync commit")
+    print("resume mode: the v4.1 sync commit already exists; skipping unchanged files (%d commit(s) in chain)" % chain_len)
 
 # ---------------- upload blobs for new/changed paths ----------------
 tree_entries = []
@@ -344,31 +357,45 @@ else:
 # anonymous REST quota is shared, so the public codeload archive of main is the
 # byte-exact anonymous readback channel. One anonymous REST call still confirms
 # the public metadata and the head commit.
-time.sleep(3)
+time.sleep(6)
 repo_info = api("GET", API, auth=False)
-anon_commit = api("GET", f"{API}/commits/main", auth=False)
+anon_commit = api("GET", f"{API}/commits/main?t={int(time.time())}", auth=False)
 anon_sha = anon_commit["sha"]
 
 zip_url = f"https://codeload.github.com/{REPO_OWNER}/{REPO_NAME}/zip/refs/heads/main?t={int(time.time())}"
-raw_zip = None
-last = None
-for i in range(5):
-    try:
-        req = urllib.request.Request(zip_url, headers={"User-Agent": "dsh-anon"})
-        with urllib.request.urlopen(req, timeout=180) as r:
-            raw_zip = r.read()
-        break
-    except Exception as e:  # noqa: BLE001
-        last = e
-        time.sleep(3 + 2 * i)
-if raw_zip is None:
-    raise last
 import io
 import zipfile
-zf = zipfile.ZipFile(io.BytesIO(raw_zip))
-entries = [n for n in zf.namelist() if not n.endswith("/")]
-root = entries[0].split("/")[0] + "/"
-zip_files = {n[len(root):]: zf.read(n) for n in entries}
+
+
+def fetch_archive():
+    raw = None
+    last = None
+    for i in range(5):
+        try:
+            req = urllib.request.Request(zip_url, headers={"User-Agent": "dsh-anon", "Cache-Control": "no-cache"})
+            with urllib.request.urlopen(req, timeout=180) as r:
+                raw = r.read()
+            break
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(3 + 2 * i)
+    if raw is None:
+        raise last
+    z = zipfile.ZipFile(io.BytesIO(raw))
+    ents = [n for n in z.namelist() if not n.endswith("/")]
+    rt = ents[0].split("/")[0] + "/"
+    return raw, {n[len(rt):]: z.read(n) for n in ents}
+
+
+raw_zip, zip_files = fetch_archive()
+for attempt in range(3):
+    pre_ok = sum(1 for srcp, rel in COPY
+                 if rel in zip_files and zip_files[rel] == srcp.read_bytes())
+    if pre_ok == len(COPY):
+        break
+    print("archive not fully fresh yet (%d/%d), waiting and retrying" % (pre_ok, len(COPY)))
+    time.sleep(12)
+    raw_zip, zip_files = fetch_archive()
 blob_count = len(zip_files)
 print("codeload zip bytes:", len(raw_zip), "| entries:", len(zip_files))
 
