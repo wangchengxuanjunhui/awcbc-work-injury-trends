@@ -1,0 +1,135 @@
+{
+ "deepseek": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 258.1,
+  "requested_at": "2026-12-30T16:31:37",
+  "usage": {
+   "prompt_tokens": 16140,
+   "completion_tokens": 17406,
+   "total_tokens": 33546,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 15201,
+    "safety_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 16140
+  },
+  "error": null,
+  "text_chars": 8625,
+  "text_file": "gateB_en_v4_HealthReports_deepseek_text.txt",
+  "text_bytes": 8751,
+  "text_sha256": "22e6973339daae219e6c5ac3c26d59fccc1a0fec26e51da28eafbe6cdd06b167",
+  "prompt_file": "gateB_en_v4_HealthReports_prompt_deepseek.txt",
+  "prompt_bytes": 59877,
+  "prompt_sha256": "ac268b6fed8ac8a6c491af9a4591540f07677c4db4071cd06fb59e811bb4ddef",
+  "raw_file": "gateB_en_v4_HealthReports_deepseek_raw.json",
+  "raw_bytes": 9538,
+  "raw_sha256": "8d56c377ab245696b91fd04b2242535a6988d6569d0ee93a162c63f00108e983",
+  "text_lines": 92
+ },
+ "glmsf": {
+  "provider": "siliconflow",
+  "model": "zai-org/GLM-5.3",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 324.5,
+  "requested_at": "2026-12-30T16:31:37",
+  "usage": {
+   "prompt_tokens": 16583,
+   "completion_tokens": 30892,
+   "total_tokens": 47475,
+   "completion_tokens_details": {
+    "reasoning_tokens": 27634
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 16583
+  },
+  "error": null,
+  "text_chars": 11309,
+  "text_file": "gateB_en_v4_HealthReports_glmsf_text.txt",
+  "text_bytes": 11484,
+  "text_sha256": "e42928ea584015210c5b91f42ad67667a1a2dd729a769b1aa3a3124ad64c1cd9",
+  "prompt_file": "gateB_en_v4_HealthReports_prompt_glmsf.txt",
+  "prompt_bytes": 59956,
+  "prompt_sha256": "c2e17127aff2e95d3eba1477c56146f64de35ea41b105d82db8364c75a054cd0",
+  "raw_file": "gateB_en_v4_HealthReports_glmsf_raw.json",
+  "raw_bytes": 12270,
+  "raw_sha256": "0dccea6e56be57e2caa564be7fef75ce522d66211b81886e8f59fbf1c53221d8",
+  "text_lines": 65
+ },
+ "qwen": {
+  "provider": "siliconflow",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 113.2,
+  "requested_at": "2026-12-30T16:31:37",
+  "usage": {
+   "prompt_tokens": 19105,
+   "completion_tokens": 8099,
+   "total_tokens": 27204,
+   "completion_tokens_details": {
+    "reasoning_tokens": 6087
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 19105
+  },
+  "error": null,
+  "text_chars": 6978,
+  "text_file": "gateB_en_v4_HealthReports_qwen_text.txt",
+  "text_bytes": 7100,
+  "text_sha256": "c38c26c5ff7feb54656b6acdd92c8ad551a16b8c470e09e88e2c56e029e2e5e5",
+  "prompt_file": "gateB_en_v4_HealthReports_prompt_qwen.txt",
+  "prompt_bytes": 59825,
+  "prompt_sha256": "475e743c15c5dd27545de19e5404808ab9dd9e6affd6fb0ffee725bc1dd0d395",
+  "raw_file": "gateB_en_v4_HealthReports_qwen_raw.json",
+  "raw_bytes": 7812,
+  "raw_sha256": "940907dc879029107584e518d5961cc04b2ffddcd3ea56a07c7f00672a674bca",
+  "text_lines": 41
+ },
+ "seed": {
+  "provider": "siliconflow",
+  "model": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 196.4,
+  "requested_at": "2026-12-30T16:31:37",
+  "usage": {
+   "prompt_tokens": 19340,
+   "completion_tokens": 5019,
+   "total_tokens": 24359,
+   "completion_tokens_details": {
+    "reasoning_tokens": 2976
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 19340
+  },
+  "error": null,
+  "text_chars": 7451,
+  "text_file": "gateB_en_v4_HealthReports_seed_text.txt",
+  "text_bytes": 7495,
+  "text_sha256": "4fc739173dbb7fc028027ca28061373726c45bb742b073ca7016ecb1066ef114",
+  "prompt_file": "gateB_en_v4_HealthReports_prompt_seed.txt",
+  "prompt_bytes": 60234,
+  "prompt_sha256": "60a945a214964445dd2461a2c3e015ef7bb19ee2e33ae8faaa3f9ec0f9e3db55",
+  "raw_file": "gateB_en_v4_HealthReports_seed_raw.json",
+  "raw_bytes": 8316,
+  "raw_sha256": "22a256441188221615a375d5bc8c53e120e98733cc4442004ceffe31a4067d3d",
+  "text_lines": 88
+ }
+}

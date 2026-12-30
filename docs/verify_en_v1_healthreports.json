@@ -1,0 +1,249 @@
+{
+  "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v1_HealthReports.md",
+  "bytes": 43518,
+  "sha256": "e3c809897d4436a68ecbc5af37b9c7a81ce091a89dfc1ee738654e9cccbdbf6f",
+  "lines": 232,
+  "abstract_words_without_labels": 241,
+  "abstract_words_with_labels": 247,
+  "main_text_words": 3465,
+  "section_words": {
+    "Introduction": 409,
+    "Data and methods": 996,
+    "Results": 1313,
+    "Discussion": 747
+  },
+  "passive_constructions": 64,
+  "discussion_non_year_tokens": [
+    "12",
+    "40%",
+    "55"
+  ],
+  "checks_total": 37,
+  "checks_pass": 37,
+  "checks_fail": 0,
+  "verdict": "PASS",
+  "checks": [
+    {
+      "id": "S1",
+      "claim": "Health Reports section order (Abstract, What this paper adds, Introduction, Data and methods, Results, Discussion, declarations, References, Figure Legends)",
+      "status": "PASS",
+      "detail": "[317, 2284, 3285, 6285, 12998, 31645, 37066, 37460, 37695, 41808]"
+    },
+    {
+      "id": "S2",
+      "claim": "level-1 headings only: no ### or deeper subheadings anywhere",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "S3",
+      "claim": "old AJIM section headings removed (no Materials and Methods / Conclusions headings, no AJIM label)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S4",
+      "claim": "title rewritten as methodological audit for Health Reports",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S5",
+      "claim": "running head present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S6",
+      "claim": "What this paper adds has two boxes (What is already known on this subject / What does this study add), 2-4 bullets each",
+      "status": "PASS",
+      "detail": "known=3 add=3"
+    },
+    {
+      "id": "A1",
+      "claim": "structured abstract uses Background, Data and methods, Results, Interpretation in order",
+      "status": "PASS",
+      "detail": "[2, 259, 811, 1577]"
+    },
+    {
+      "id": "A2",
+      "claim": "abstract <=250 words without and with labels",
+      "status": "PASS",
+      "detail": "nolab=241, labels=247"
+    },
+    {
+      "id": "A3",
+      "claim": "keywords 3-10",
+      "status": "PASS",
+      "detail": "7: [\"workers' compensation\", 'occupational injuries', 'occupational fatalities', 'surveillance', 'administrative data', 'data quality', 'Canada']"
+    },
+    {
+      "id": "A4",
+      "claim": "abstract names the study design as descriptive ecological analysis (STROBE 1a)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "A5",
+      "claim": "every numeric value in the abstract also appears in the main text",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "W1",
+      "claim": "main text <=3,500 words (Health Reports Research Article / Methodological Insights limit)",
+      "status": "PASS",
+      "detail": "main_words=3465"
+    },
+    {
+      "id": "W2",
+      "claim": "section word counts recorded (v4 AJIM main text was 7,382 words; compression >=50%)",
+      "status": "PASS",
+      "detail": "{'Introduction': 409, 'Data and methods': 996, 'Results': 1313, 'Discussion': 747}"
+    },
+    {
+      "id": "W3",
+      "claim": "compression stated: Health Reports target <=3,500; reported main text words",
+      "status": "PASS",
+      "detail": "3465"
+    },
+    {
+      "id": "V1",
+      "claim": "no first-person pronouns in main text or abstract (passive voice)",
+      "status": "PASS",
+      "detail": "body=[] abs=[]"
+    },
+    {
+      "id": "V2",
+      "claim": "methods and results written in passive voice (passive constructions counted)",
+      "status": "PASS",
+      "detail": "passive_constructions=64"
+    },
+    {
+      "id": "D1",
+      "claim": "Discussion reports few numbers (non-year, non-citation numeric tokens <=8)",
+      "status": "PASS",
+      "detail": "['12', '40%', '55']"
+    },
+    {
+      "id": "D2",
+      "claim": "no headline result statistics restated in Discussion",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "D3",
+      "claim": "Discussion gives no policy recommendations (no should/recommend/must/policy advice)",
+      "status": "PASS",
+      "detail": "polic=['policies']"
+    },
+    {
+      "id": "D4",
+      "claim": "Discussion includes competing explanations and testable implications, limitations, methodological implications",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "N1",
+      "claim": "every numeric token in the Health Reports draft traces to v4 AJIM manuscript or stage-2 results",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "N2",
+      "claim": "key result numbers remain present in the Health Reports draft (text or tables)",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "T1",
+      "claim": "Tables 1-6 carried over verbatim from v4 AJIM (no change in U1; rebuilt in U2)",
+      "status": "PASS",
+      "detail": "{'T1': True, 'T2': True, 'T3': True, 'T4': True, 'T5': True, 'T6': True}"
+    },
+    {
+      "id": "T2",
+      "claim": "Figure legends 1-3 carried over verbatim from v4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T3",
+      "claim": "Tables 1-6 and Figures 1-3 all cited in the text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R1",
+      "claim": "reference list 1-19 carried over verbatim from v4 (AJIM format; U2 converts to Vancouver superscript and adds Health Reports self-citations)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R2",
+      "claim": "19 numbered reference entries",
+      "status": "PASS",
+      "detail": "19"
+    },
+    {
+      "id": "R3",
+      "claim": "all 19 references cited in main text and first-citation order is 1-19",
+      "status": "PASS",
+      "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]"
+    },
+    {
+      "id": "R4",
+      "claim": "no Health Reports self-citations yet (U2 adds Liu 2026, Antonipillai 2024, Christopher 2024)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B1",
+      "claim": "no author name/affiliation/email/ORCID/repository URL in main text",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "B2",
+      "claim": "no Chinese characters in main text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B3",
+      "claim": "Data availability statement has no repository URL and points to the separate title page",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C1",
+      "claim": "count-ratio caveat and not-incidence boundary kept in main text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C2",
+      "claim": "descriptive ecological boundary and STROBE citation kept",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C3",
+      "claim": "no full-width Chinese punctuation leftovers (writing_check style)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C4",
+      "claim": "no TODO/TBD placeholders",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F1",
+      "claim": "v1-v4 AJIM manuscripts unchanged (SHA-256 frozen)",
+      "status": "PASS",
+      "detail": "{'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v1_AJIM.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v2_AJIM.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v3_AJIM.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v4_AJIM.md': True}"
+    }
+  ]
+}

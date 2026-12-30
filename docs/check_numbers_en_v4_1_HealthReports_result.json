@@ -1,0 +1,1029 @@
+{
+  "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v4.1_HealthReports.md",
+  "sha256": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa",
+  "lines": 194,
+  "main_text_words": 3232,
+  "abstract_words_without_labels": 238,
+  "abstract_words_with_labels": 244,
+  "section_words": {
+    "Introduction": 290,
+    "Data and methods": 914,
+    "Results": 1335,
+    "Discussion": 693
+  },
+  "references": 17,
+  "checks_total": 168,
+  "checks_pass": 168,
+  "checks_fail": 0,
+  "verdict": "PASS",
+  "checks": [
+    {
+      "id": "I1",
+      "claim": "Manuscript_en_v4.1_HealthReports.md SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa"
+    },
+    {
+      "id": "I2",
+      "claim": "Supplementary_Table_S2_HealthReports.md SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "072b8d086a4f0d93116c68d9aea93d67f2c8d7eede18c5f1b53d865ecc9975b4"
+    },
+    {
+      "id": "I3",
+      "claim": "Supplementary_Table_S3_HealthReports.md SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "f71082af69af78047f8db541a75b26575ac53357526be71f576da4a5bf287815"
+    },
+    {
+      "id": "I4",
+      "claim": "Supplementary_Table_S4_HealthReports.md SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "bfc446387714e9f43c6b0f4888e9acc29803240ded86acffe792aafeed0f3310"
+    },
+    {
+      "id": "I5",
+      "claim": "results_stage2.json SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "3de6ee35398240539421c26935c748a828fe8fd618f7484fce14ae60b96ebabc"
+    },
+    {
+      "id": "I6",
+      "claim": "bootstrap_v3_results.json SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "b05888d7160469cda84a11e11f4790796b1b744c2a34b130345198751ba858ee"
+    },
+    {
+      "id": "I7",
+      "claim": "upgrade_U3_external_validation.json SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "8d8e88f6de671372a0b43dfd08a61f9e8a2ad1ef0b672b475982782dc13f29bd"
+    },
+    {
+      "id": "I8",
+      "claim": "14100463.csv SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "05779a10415af72cc2a1d4726d8ac5cb1c5c13c35705b8fa9aad84b78858b31b"
+    },
+    {
+      "id": "I9",
+      "claim": "14100327.csv SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "df055b7953dace1f8a40224ec42e9ebe0496b363b3eb77e68c46720d9fac620c"
+    },
+    {
+      "id": "I10",
+      "claim": "14100463-eng.zip SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "1960c0cdd8fe6aad29ca7cc72a46e2f06130abee21a98395c3ed39462b84e5d4"
+    },
+    {
+      "id": "I11",
+      "claim": "14100327-eng.zip SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "6c13ce1dd34c507ad84c37dbea52dabb38c72f2db893260e0966e4b789b4445f"
+    },
+    {
+      "id": "I12",
+      "claim": "v4.1 manuscript is 194 lines and 37,048 bytes",
+      "status": "PASS",
+      "detail": "(194, 37048)"
+    },
+    {
+      "id": "I13",
+      "claim": "U3 external validation JSON has 39/39 assertions PASS and 0 failed",
+      "status": "PASS",
+      "detail": "{'total': 39, 'passed': 39, 'failed': 0}"
+    },
+    {
+      "id": "I14",
+      "claim": "U3 meta input hashes equal the actual LFS CSV/zip hashes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "I15",
+      "claim": "S5 SHA-256 matches frozen expected hash",
+      "status": "PASS",
+      "detail": "b9827d4e1fb77c611923d143fc0e6544a5683dc2e7cff9617bea4cbfef57c3c6"
+    },
+    {
+      "id": "I16",
+      "claim": "Manuscript_en_v4_AJIM.md provenance trace file SHA-256 unchanged",
+      "status": "PASS",
+      "detail": "a742030ca619412689ab6caf1cdbaea65a1df09889f9e17cfc444c8b0d3bfa23"
+    },
+    {
+      "id": "I17",
+      "claim": "No v4 manuscript or v4-AJIM hash is used as the v4.1 target; v4.1 title line names v4.1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "A1",
+      "claim": "LTC panel has 528 rows = 12 jurisdictions x 44 years, all integer, 9 zero cells all YT 1982-1990",
+      "status": "PASS",
+      "detail": "528"
+    },
+    {
+      "id": "A2",
+      "claim": "LTC yearly row sums equal national ltc_total for 44/44 years",
+      "status": "PASS",
+      "detail": "44"
+    },
+    {
+      "id": "A3",
+      "claim": "Fatality panel has 396 rows = 12 x 33; 55 X cells (PE 21, YT 25, NT/NU 9), 341 numeric",
+      "status": "PASS",
+      "detail": "{'NL': 0, 'PE': 21, 'NS': 0, 'NB': 0, 'QC': 0, 'ON': 0, 'MB': 0, 'SK': 0, 'AB': 0, 'BC': 0, 'NT/NU': 9, 'YT': 25}"
+    },
+    {
+      "id": "A4",
+      "claim": "Fatality visible-cell sums satisfy Total constraints in 33/33 years",
+      "status": "PASS",
+      "detail": "33"
+    },
+    {
+      "id": "A5",
+      "claim": "National series has 44 years 1982-2025; 2025 LTC 273,076 and fatalities 970",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "A6",
+      "claim": "Structure long table has 54 rows: age 12, event 9, industry 21, occupation 12; each dimension sums to 273,076 LTC; numeric fatality sums 969/970/968/969 with X cells omitted",
+      "status": "PASS",
+      "detail": "{'age': 969, 'event': 970, 'industry': 968, 'occupation': 969}"
+    },
+    {
+      "id": "A7",
+      "claim": "KSM crosswalk: 12 rows, 9 identical; ON 143,562 vs 71,781 (2.0), NL 5,920 vs 2,960 (2.0), YT 774 vs blank",
+      "status": "PASS",
+      "detail": "{'ON': ('143562', '71781'), 'NL': ('5920', '2960'), 'YT': ('774', '')}"
+    },
+    {
+      "id": "B1",
+      "claim": "Table 1 has 3 data rows with the three expected series",
+      "status": "PASS",
+      "detail": "['Lost-time claims, 1982–2025', 'Lost-time claims, 1993–2025', 'Accepted fatalities, 1993–2025']"
+    },
+    {
+      "id": "B2a",
+      "claim": "Lost-time claims, 1982–2025: recomputed from national CSV equals results_stage2 JSON",
+      "status": "PASS",
+      "detail": "(479558, 273076, -43.06, -2.05, 0.76, 1989, 2015)"
+    },
+    {
+      "id": "B2b",
+      "claim": "Lost-time claims, 1982–2025: Table 1 row cells equal recomputed values and JSON",
+      "status": "PASS",
+      "detail": "['Lost-time claims, 1982–2025', '1982', '479,558', '2025', '273,076', '−43.06', '−2.05', '−3.21 to −1.47', '0.7600', '1989: 620,979', '2015: 232,629']"
+    },
+    {
+      "id": "B3a",
+      "claim": "Lost-time claims, 1993–2025: recomputed from national CSV equals results_stage2 JSON",
+      "status": "PASS",
+      "detail": "(424848, 273076, -35.72, -1.5, 0.5528, 1994, 2015)"
+    },
+    {
+      "id": "B3b",
+      "claim": "Lost-time claims, 1993–2025: Table 1 row cells equal recomputed values and JSON",
+      "status": "PASS",
+      "detail": "['Lost-time claims, 1993–2025', '1993', '424,848', '2025', '273,076', '−35.72', '−1.50', '−2.98 to −0.57', '0.5528', '1994: 430,756', '2015: 232,629']"
+    },
+    {
+      "id": "B4a",
+      "claim": "Accepted fatalities, 1993–2025: recomputed from national CSV equals results_stage2 JSON",
+      "status": "PASS",
+      "detail": "(758, 970, 27.97, 0.81, 0.4572, 2005, 1996)"
+    },
+    {
+      "id": "B4b",
+      "claim": "Accepted fatalities, 1993–2025: Table 1 row cells equal recomputed values and JSON",
+      "status": "PASS",
+      "detail": "['Accepted fatalities, 1993–2025', '1993', '758', '2025', '970', '+27.97', '+0.81', '−0.12 to +1.34', '0.4572', '2005: 1,098', '1996: 703']"
+    },
+    {
+      "id": "B5",
+      "claim": "LTC 1982-2025: Table 1 bootstrap 95% CI equals bootstrap_v3_results mbb95_annual_pct",
+      "status": "PASS",
+      "detail": "−3.21 to −1.47 vs [-3.21, -1.47]"
+    },
+    {
+      "id": "B6",
+      "claim": "LTC 1993-2025: Table 1 bootstrap 95% CI equals bootstrap_v3_results mbb95_annual_pct",
+      "status": "PASS",
+      "detail": "−2.98 to −0.57 vs [-2.98, -0.57]"
+    },
+    {
+      "id": "B7",
+      "claim": "Fatalities 1993-2025: Table 1 bootstrap 95% CI equals bootstrap_v3_results mbb95_annual_pct",
+      "status": "PASS",
+      "detail": "−0.12 to +1.34 vs [-0.12, 1.34]"
+    },
+    {
+      "id": "B8",
+      "claim": "Table 1 note Newey-West 95% CIs equal bootstrap_v3_results (-2.73 to -1.36; -2.28 to -0.72; +0.39 to +1.23)",
+      "status": "PASS",
+      "detail": " The 95% CIs for the annual change are the 2.5th and 97.5th percentiles of the paired moving-block bootstrap (block length 4 years, 10,000 resamples, random seed 20261226); the Newey-West (3-year lag)"
+    },
+    {
+      "id": "B9",
+      "claim": "Count ratio recomputed from counts: 1993 17.842 and 2025 35.521; 2024 published 30.521 and KSM 38.997",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B10",
+      "claim": "Ratio peak 2010 = 40.569 in JSON, and ratio rise 99.09% (81.02 to 118.96) equals Poisson ratio JSON",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B11",
+      "claim": "Pearson log-level correlation -0.484 and year-to-year log-change correlation 0.094 recomputed",
+      "status": "PASS",
+      "detail": "(-0.484, 0.094)"
+    },
+    {
+      "id": "B12",
+      "claim": "Results paragraph 1 or Table 1 note contains: Accepted lost-time claims fell from 479,558 in 1982 to 273,0...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B13",
+      "claim": "Results paragraph 1 or Table 1 note contains: Over the shared window starting in 1993, lost-time claims fe...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B14",
+      "claim": "Results paragraph 1 or Table 1 note contains: accepted fatalities rose in point estimates from 758 in 1993...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B15",
+      "claim": "Results paragraph 1 or Table 1 note contains: The pre-specified bootstrap interval for fatalities includes...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B16",
+      "claim": "Results paragraph 1 or Table 1 note contains: The ratio rose from 17.842 (95% CI, 16.615 to 19.159) in 199...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B17",
+      "claim": "Results paragraph 1 or Table 1 note contains: The Pearson correlation of log levels of the two series for ...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C1",
+      "claim": "S2 has 14 scenario rows (10 LTC, 4 fatalities)",
+      "status": "PASS",
+      "detail": "14"
+    },
+    {
+      "id": "C2",
+      "claim": "S2 14 rows match results_stage2 sensitivity_ltc/fat annual_pct and r2 cell by cell",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "C3",
+      "claim": "Scenario ranges recomputed: LTC all negative (-2.24 to -2.05 for 1982 start), fatalities all positive (+0.81 to +0.91)",
+      "status": "PASS",
+      "detail": "(-2.24, -1.5, 0.81, 0.91)"
+    },
+    {
+      "id": "C4",
+      "claim": "S2 note bootstrap CIs: through-2023 LTC -3.32 to -1.81; 1993-2023 fatality -0.28 to +1.62",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C5",
+      "claim": "Results sensitivity paragraph contains: Scenarios starting in 1982 gave annual changes between ...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C6",
+      "claim": "Results sensitivity paragraph contains: The subseries ending in 2023 gave −2.24% (95% CI, −3.32...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C7",
+      "claim": "Results sensitivity paragraph contains: KSM correction for 2024 gave −2.12% (R² = 0.7978), repl...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C8",
+      "claim": "Results sensitivity paragraph contains: All four fatality scenarios had positive point estimate...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C9",
+      "claim": "Results sensitivity paragraph contains: In 2025, national lost-time claims were 273,076 (−0.35%...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C10",
+      "claim": "Results sensitivity paragraph contains: ON reported 76,912 (72,027 in 2023), NL 2,910 (3,176) a...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C11",
+      "claim": "Results sensitivity paragraph contains: The 2025 count ratio was 35.521, compared with 38.574 i...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C12",
+      "claim": "Results sensitivity paragraph contains: The 2025 values were provisional, with the through-2023...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C13",
+      "claim": "2025 endpoint numbers equal bootstrap_v3_results endpoint_2025 (national -0.35%, ON/NL/YT, ratio -7.91%)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C14",
+      "claim": "National 2024 published/KSM values in 2025-endpoint checks match panels (342,714 published, 267,199 KSM)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D1",
+      "claim": "Table 2 has 12 jurisdiction rows in expected order",
+      "status": "PASS",
+      "detail": "['NL', 'PE', 'NS', 'NB', 'QC', 'ON', 'MB', 'SK', 'AB', 'BC', 'NT/NU', 'YT']"
+    },
+    {
+      "id": "D2",
+      "claim": "Table 2 all 12 rows x cells match results_stage2 jurisdiction JSON",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "D3",
+      "claim": "Table 2 endpoint cells equal the raw jurisdiction-year panels directly",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "D4",
+      "claim": "LTC declined in all 11 defined jurisdictions; range BC -16.75% to NL -62.53%; annual -0.87% to -2.66%",
+      "status": "PASS",
+      "detail": "(-62.53, -16.75)"
+    },
+    {
+      "id": "D5",
+      "claim": "Fatalities rose in 5 (NL QC ON AB BC) and fell in 5 (NS NB MB SK NT/NU); PE and YT 1993 = X",
+      "status": "PASS",
+      "detail": "(['NL', 'QC', 'ON', 'AB', 'BC'], ['NS', 'NB', 'MB', 'SK', 'NT/NU'])"
+    },
+    {
+      "id": "D6",
+      "claim": "Fatality change values match: NL +54.55, QC +91.79, ON +8.56, AB +87.01, BC +11.29; NS -32.50, NB -7.14, MB -40.00, SK -18.18, NT/NU -20.00",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D7",
+      "claim": "2025 count ratio range MB 10.72 to PE 76.27 (~7-fold) matches JSON",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D8",
+      "claim": "National fatality net +212: QC +123 and AB +67 = 190 (89.62%), other 8 +14, PE/YT non-comparable +8",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D9",
+      "claim": "ON LTC annual change full-period -2.66% vs through-2023 -3.10% (0.44 pp lower)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D10",
+      "claim": "Results jurisdiction paragraph contains: Lost-time claims declined in all 11 jurisdictions with ...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D11",
+      "claim": "Results jurisdiction paragraph contains: Among the 10 jurisdictions with numeric fatality endpoi...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D12",
+      "claim": "Results jurisdiction paragraph contains: PE and YT had X-suppressed 1993 fatalities and were exc...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D13",
+      "claim": "Results jurisdiction paragraph contains: The 2025 count ratio ranged from 10.72 in MB to 76.27 i...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D14",
+      "claim": "Results jurisdiction paragraph contains: National accepted fatalities rose by a net 212: QC (+12...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D15",
+      "claim": "Results jurisdiction paragraph contains: The full-period annual change in ON claims was −2.66% c...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "E1",
+      "claim": "Table 3 has 5 rows: ON, NL, YT, Other 9, National",
+      "status": "PASS",
+      "detail": "['ON', 'NL', 'YT', 'Other 9 jurisdictions', 'National']"
+    },
+    {
+      "id": "E2",
+      "claim": "Table 3 cells: ON 143,562/71,781/71,781/2.000; NL 5,920/2,960/2,960/2.000; YT 774/No data/774; Other 9 identical; National 342,714/267,199/75,515/1.283",
+      "status": "PASS",
+      "detail": "[['ON', '143,562', '71,781', '71,781', '2.000'], ['NL', '5,920', '2,960', '2,960', '2.000'], ['YT', '774', 'No data', '774', 'Not applicable'], ['Other 9 jurisdictions', 'Identical', 'Identical', '0', '1.000'], ['National', '342,714', '267,199', '75,515', '1.283']]"
+    },
+    {
+      "id": "E3",
+      "claim": "Exact closure: 71,781 + 2,960 + 774 = 75,515 and 342,714 - 267,199 = 75,515; ratio 342,714/267,199 = 1.283",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "E4",
+      "claim": "2024 fatalities NWISP 1,046 vs KSM 1,042 = 381 injury + 661 disease; difference 4 = YT 2024 fatality count",
+      "status": "PASS",
+      "detail": "('1046', '1042', 4)"
+    },
+    {
+      "id": "E5",
+      "claim": "KSM correction raises 2024 ratio 30.521 -> 38.997 (recomputed from counts and JSON agrees)",
+      "status": "PASS",
+      "detail": "(30.521, 38.997)"
+    },
+    {
+      "id": "E6",
+      "claim": "KSM crosswalk exact: 9 zero-difference jurisdictions, two 2.000-fold jurisdictions, YT 774 with no KSM value",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "E7",
+      "claim": "Results KSM paragraph contains: NWISP lost-time claims totalled 342,714 and KSM reporte...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "E8",
+      "claim": "Results KSM paragraph contains: The differences were concentrated in ON (143,562 vs 71,...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "E9",
+      "claim": "Results KSM paragraph contains: For fatalities, NWISP reported 1,046 and KSM 1,042 (381...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "E10",
+      "claim": "Results KSM paragraph contains: Because KSM correction raises the 2024 ratio from 30.52...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F1",
+      "claim": "S3 has 11 indicator rows",
+      "status": "PASS",
+      "detail": "11"
+    },
+    {
+      "id": "F2",
+      "claim": "Sigma LTC incl YT: early 1.626, late 1.811, slope +0.00205 (CI -0.00375 to +0.00465), R2 0.1078",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F3",
+      "claim": "Sigma LTC excl YT: 1.626 to 1.660, slope -0.00079 (CI -0.00341 to +0.00101), R2 0.0461",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F4",
+      "claim": "Sigma fatality: early 1.231 late 1.422 slope +0.00313 (CI -0.00435 to +0.00605) R2 0.0621",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F5",
+      "claim": "Beta slopes and bootstrap CIs: LTC 0.0025 (-0.0782 to +0.1633); 1982-2023 0.0104 (-0.0501 to +0.1555); fat 0.1206 (-0.0508 to +0.3567)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F6",
+      "claim": "Top-three share 76.8 -> 76.1% and HHI 0.2300 -> 0.2119",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F7",
+      "claim": "S3 table contains value 1.626",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F8",
+      "claim": "S3 table contains value 1.811",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F9",
+      "claim": "S3 table contains value +0.00205",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F10",
+      "claim": "S3 table contains value 0.1078",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F11",
+      "claim": "S3 table contains value 1.660",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F12",
+      "claim": "S3 table contains value −0.00079",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F13",
+      "claim": "S3 table contains value 1.231",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F14",
+      "claim": "S3 table contains value 1.422",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F15",
+      "claim": "S3 table contains value +0.00313",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F16",
+      "claim": "S3 table contains value 0.0025",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F17",
+      "claim": "S3 table contains value 0.0104",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F18",
+      "claim": "S3 table contains value 0.1206",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F19",
+      "claim": "S3 table contains value 76.8%, 76.1%",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F20",
+      "claim": "S3 table contains value 0.2300, 0.2119",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F21",
+      "claim": "Results convergence paragraph contains: its rise from 1.626 in 1982–1984 to 1.811 in 2023–2025 ...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F22",
+      "claim": "Results convergence paragraph contains: Excluding YT, sigma was close to flat (1.626 to 1.660; ...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F23",
+      "claim": "Results convergence paragraph contains: Fatality sigma rose from 1.231 in 1993–1995 to 1.422 in...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F24",
+      "claim": "Results convergence paragraph contains: Beta slopes were 0.0025 (95% CI, −0.0782 to 0.1633) for...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F25",
+      "claim": "Results convergence paragraph contains: Between 1982 and 2025, the top-three share changed from...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "G1",
+      "claim": "Table 4 has 4 dimension rows Age, Event, Industry, Occupation",
+      "status": "PASS",
+      "detail": "['Age', 'Event', 'Industry', 'Occupation']"
+    },
+    {
+      "id": "G2",
+      "claim": "Age top fatality 65+ (560, 57.73%) and LTC 25-29 (32,536, 11.91%); ranks 10 and 9; Spearman -0.218; overlap 1",
+      "status": "PASS",
+      "detail": "{'label': '65 years and over', 'ltc': 11863, 'fat': 560, 'ltc_suppressed': False, 'fat_suppressed': False, 'fat_present_in_sheet': True, 'share_ltc_pct': 4.344, 'share_fat_pct': 57.732, 'fatality_share_pct': 4.508, 'fat_to_ltc_per_10000': 472.06, 'unclassified': False}"
+    },
+    {
+      "id": "G3",
+      "claim": "Event top fatality 620 (63.92%) with 23,654 LTC and 262.11 per 10,000; LTC top 101,179 (37.05%); Spearman 0.583/0.452; overlap 4; 18 (1.86%) unclassified",
+      "status": "PASS",
+      "detail": "{'label': '3 - Exposure to harmful substances or environments', 'ltc': 23654, 'fat': 620, 'ltc_suppressed': False, 'fat_suppressed': False, 'fat_present_in_sheet': True, 'share_ltc_pct': 8.662, 'share_fat_pct': 63.918, 'fatality_share_pct': 2.554, 'fat_to_ltc_per_10000': 262.11, 'unclassified': False}"
+    },
+    {
+      "id": "G4",
+      "claim": "Industry top fatality unclassified 198 (20.41%); agriculture 183 (18.87%), 6,205 LTC, 2.865%, 294.92; mining 216.76 (45, 2,076); utilities 105.68 (8, 757); construction 58.44; LTC top health care 64,281 (23.54%); Spearman 0.528/0.498; overlap 3",
+      "status": "PASS",
+      "detail": "{'label': 'NC - Not coded', 'ltc': 22115, 'fat': 198, 'ltc_suppressed': False, 'fat_suppressed': False, 'fat_present_in_sheet': True, 'share_ltc_pct': 8.098, 'share_fat_pct': 20.412, 'fatality_share_pct': 0.887, 'fat_to_ltc_per_10000': 89.53, 'unclassified': True}"
+    },
+    {
+      "id": "G5",
+      "claim": "Industry mining/utilities/construction ratios and counts match JSON",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "G6",
+      "claim": "Occupation top both trades 469 (48.35%) and 85,488 (31.31%), 0.546%, 54.86; natural resources 1.349% and 136.72 (85, 6,217); Spearman 0.273/0.317; overlap 3; 43 (4.43%) unclassified",
+      "status": "PASS",
+      "detail": "{'label': '7 - Trades, transport and equipment operators and related occupations', 'ltc': 85488, 'fat': 469, 'ltc_suppressed': False, 'fat_suppressed': False, 'fat_present_in_sheet': True, 'share_ltc_pct': 31.306, 'share_fat_pct': 48.351, 'fatality_share_pct': 0.546, 'fat_to_ltc_per_10000': 54.86, 'unclassified': False}"
+    },
+    {
+      "id": "G7",
+      "claim": "Occupation natural resources 1.349% (85/6,217) and 136.72 per 10,000 match JSON",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "G8",
+      "claim": "Four-dimension overlap counts 1, 4, 3, 3; totals 273,076 LTC and 970 fatalities; unclassified industry ranks",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "G9",
+      "claim": "Results structure paragraph contains: 65 years and older, with 560 fatalities (57.73% of fata...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "G10",
+      "claim": "Results structure paragraph contains: exposure to harmful substances or environments (620, 63...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "G11",
+      "claim": "Results structure paragraph contains: unclassified (198, 20.41%). Among coded industries, the...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "G12",
+      "claim": "Results structure paragraph contains: trades, transport and equipment operators and related o...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "G13",
+      "claim": "Industry paragraph adds information and finance X suppression and management not listed on fatality tab",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "G14",
+      "claim": "Occupation paragraph closes with four-dimension overlaps 1, 4, 3, 3, inverse age dimension and no employment standardization",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U1",
+      "claim": "LFS raw CSV coverage: education employment 44 years 1982-2025, 10 provinces 2024; absence 2011-2025 for 10 provinces",
+      "status": "PASS",
+      "detail": "44"
+    },
+    {
+      "id": "U2",
+      "claim": "S4 Panel A has 11 rows: 10 provinces + Canada",
+      "status": "PASS",
+      "detail": "['NL', 'PE', 'NS', 'NB', 'QC', 'ON', 'MB', 'SK', 'AB', 'BC', 'Canada']"
+    },
+    {
+      "id": "U3",
+      "claim": "S4 Panel A 10 provinces x 9 cells match recomputation from raw CSVs and NWISP panel",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "U4",
+      "claim": "EV1 primary summary: NWISP fell 5/10 median -1.11%, LFS days rose 9/10 median +13.40%, Spearman -0.176, Pearson -0.316",
+      "status": "PASS",
+      "detail": "{'nw_fall': 5, 'nw_med': -1.1144560323044972, 'nw_min': -32.39389920424403, 'nw_max': 26.660431959345004, 'days_rise': 9, 'days_med': 13.399189463019251, 'days_min': -2.40963855421688, 'days_max': 30.76923076923077, 'inact_rise': 9, 'inact_med': 13.986354775828458, 'spearman': -0.17575757575757575, 'pearson': -0.3164665701218833}"
+    },
+    {
+      "id": "U5",
+      "claim": "EV1 primary ranges and inactivity: NWISP -32.39% to +26.66%; LFS days -2.41% to +30.77%; inactivity rose 9/10 median +13.99%",
+      "status": "PASS",
+      "detail": "{'nw_fall': 5, 'nw_med': -1.1144560323044972, 'nw_min': -32.39389920424403, 'nw_max': 26.660431959345004, 'days_rise': 9, 'days_med': 13.399189463019251, 'days_min': -2.40963855421688, 'days_max': 30.76923076923077, 'inact_rise': 9, 'inact_med': 13.986354775828458, 'spearman': -0.17575757575757575, 'pearson': -0.3164665701218833}"
+    },
+    {
+      "id": "U6",
+      "claim": "S4 Panel A Canada row: 249,511 / 267,199 / +7.09%, LFS days 7.8 / 9.0 / +15.38%, inactivity 3.1 / 3.6 / +16.13%",
+      "status": "PASS",
+      "detail": "['Canada', '249511', '267199', '+7.09', '7.8', '9.0', '+15.38', '3.1', '3.6', '+16.13']"
+    },
+    {
+      "id": "U7",
+      "claim": "S4 Panel B has 4 window rows",
+      "status": "PASS",
+      "detail": "4"
+    },
+    {
+      "id": "U8",
+      "claim": "S4 Panel B four windows match recomputed counts, medians, ranges, correlations",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "U9",
+      "claim": "EV1 window sensitivities: 2011-2023 days 10/10 + Spearman -0.200; published 2024 median +5.04% Spearman +0.152; 2011-2025 days 10/10 + Spearman +0.115",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U10",
+      "claim": "S4 Panel C has 12 rows matching ALL_JUR",
+      "status": "PASS",
+      "detail": "['NL', 'PE', 'NS', 'NB', 'QC', 'ON', 'MB', 'SK', 'AB', 'BC', 'NT/NU', 'YT']"
+    },
+    {
+      "id": "U11",
+      "claim": "NWISP 2024 vs 2023 published changes: ON +99.32%, NL +86.40%, YT +110.90%; all 11 KSM rates fell (-24% to -1%)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U12",
+      "claim": "S4 Panel C 12 rows match recomputed KSM rates, NWISP changes, implied FTE and LFS employment",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "U13",
+      "claim": "EV2 ON implied FTE 11.96 (11.48-12.48) vs LFS 8.15; KSM 5.98 (5.74-6.24) vs 0.73",
+      "status": "PASS",
+      "detail": "{'pub': 11.9635, 'pub_lo': 11.48496, 'pub_hi': 12.483652173913045, 'ksm': 5.98175, 'ksm_lo': 5.74248, 'ksm_hi': 6.2418260869565225, 'emp': 8.1461}"
+    },
+    {
+      "id": "U14",
+      "claim": "EV2 NL implied FTE 0.46 (0.44-0.47) vs LFS 0.25; KSM 0.23 (0.22-0.24) vs 0.93",
+      "status": "PASS",
+      "detail": "{'pub': 0.45538461538461533, 'pub_lo': 0.43851851851851853, 'pub_hi': 0.4736, 'ksm': 0.22769230769230767, 'ksm_lo': 0.21925925925925926, 'ksm_hi': 0.2368, 'emp': 0.245}"
+    },
+    {
+      "id": "U15",
+      "claim": "Other 8 provinces implied FTE / LFS employment <= 1.00 (max PE 0.99)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U16",
+      "claim": "U3 JSON values match recomputation for EV1 primary, EV2 implied FTE and EV3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U17",
+      "claim": "S4 Panel D has 6 rows",
+      "status": "PASS",
+      "detail": "6"
+    },
+    {
+      "id": "U18",
+      "claim": "EV3 recomputed: 4,382.0 (1982) and 1,298.6 (2025) per 100,000 employed; -70.37% cumulative; -3.43% annual; employment 10.94 -> 21.03 million",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U19",
+      "claim": "S4 Panel D rows equal recomputation (4,382.0; 3,321.0; 1,347.6; 1,653.2; 1,288.9; 1,298.6)",
+      "status": "PASS",
+      "detail": "[['1982', '479558', '10.94', '4,382.0'], ['1993', '424848', '12.79', '3,321.0'], ['2023', '274022', '20.33', '1,347.6'], ['2024, published', '342714', '20.73', '1,653.2'], ['2024, KSM-corrected', '267199', '20.73', '1,288.9'], ['2025', '273076', '21.03', '1,298.6']]"
+    },
+    {
+      "id": "U20",
+      "claim": "S4 Panel A note and Panel D note state NWISP/LFS sources and person vs FTE boundary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U21",
+      "claim": "Results external-comparison paragraph contains: From 2011 to 2024, LFS days lost per worker for illness...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U22",
+      "claim": "Results external-comparison paragraph contains: With LFS employment as the denominator, accepted lost-t...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U23",
+      "claim": "Results external-comparison paragraph contains: In 2024 the KSM lost-time injury rate fell from its 202...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U23b",
+      "claim": "Results external-comparison paragraph contains: Based on one-decimal KSM rates, the implied FTE interva...",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "U24",
+      "claim": "Methods names Statistics Canada LFS tables 15 and 16, 2011-2025 work absence, 1982-2025 employment and 2021-2023 KSM average",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S1",
+      "claim": "S5 has 13 data rows: 12 jurisdictions in ALL_JUR order plus National",
+      "status": "PASS",
+      "detail": "['NL', 'PE', 'NS', 'NB', 'QC', 'ON', 'MB', 'SK', 'AB', 'BC', 'NT/NU', 'YT', 'National']"
+    },
+    {
+      "id": "S2",
+      "claim": "S5 12 jurisdiction x 10 cells match ksm_2024_crosswalk.csv (YT no KSM data, difference 4 for fatalities)",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "S3",
+      "claim": "S5 National row: 342,714 / 267,199 / 75,515 / 1.283; fatalities 1,046 / 381 / 661 / 1,042 / 4 / 1.004",
+      "status": "PASS",
+      "detail": "['National', '342,714', '267,199', '75,515', '1.283', '1,046', '381', '661', '1,042', '4', '1.004']"
+    },
+    {
+      "id": "S4",
+      "claim": "S5 National totals recomputed from the 12 jurisdiction rows exactly",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S5",
+      "claim": "S5 table note states 9 identical, two exactly twice, Yukon only in NWISP, closure sum and fatality difference 4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S6",
+      "claim": "S5 companion pointer names v4.1 manuscript with matching SHA-256 and S5 is cited in the main text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T1",
+      "claim": "Every non-year numeric token in v4.1 main text traces to v4-AJIM manuscript, results_stage2, S3, S4, S5, U3 JSON, bootstrap JSON or recomputed 1.47/1.86 ratios",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "T2",
+      "claim": "Every numeric value in the abstract also appears in the main text",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "T3",
+      "claim": "Main text 3,232 words plus 167-word box = 3,399 <= 3,400 and <= 3,500; abstract 238 words without labels / 244 with labels <= 245",
+      "status": "PASS",
+      "detail": "(3232, 238, 244)"
+    },
+    {
+      "id": "T4",
+      "claim": "Section word counts match v4.1 recomputation (Intro 290, Methods 914, Results 1,335, Discussion 693)",
+      "status": "PASS",
+      "detail": "{'Introduction': 290, 'Data and methods': 914, 'Results': 1335, 'Discussion': 693}"
+    },
+    {
+      "id": "T5",
+      "claim": "17 references numbered 1-17; 4 main tables and 3 figure legends; S2, S3, S4 and S5 all cited",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "H1",
+      "claim": "v4 manuscript frozen unchanged at SHA-256 a60fe674... (v4.1 built from it)",
+      "status": "PASS",
+      "detail": "a60fe674c7bf60feab070f6ac8df97db5b6b896603ddebcecbedadb5619927db"
+    },
+    {
+      "id": "H2",
+      "claim": "v4.1 companion pointers in S2-S5 name v4.1 manuscript with matching SHA-256",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "H3",
+      "claim": "v4.1 compression: net 93 words removed from 3,325 to 3,232 (box 167, total 3,399, headroom 101 to 3,500)",
+      "status": "PASS",
+      "detail": "(3232, 167)"
+    },
+    {
+      "id": "H4",
+      "claim": "Fatality sigma CI -0.00435 to +0.00605 equals bootstrap_v3_results and S3 row",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "H5",
+      "claim": "Implied residual +8 reconciles: national net +212 minus comparable +204 leaves +8 for PE and YT",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "H6",
+      "claim": "EV2 multiples 1.47 and 1.86 reproduced from unrounded implied FTE / LFS employment",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "H7",
+      "claim": "Concentration endpoints 1982 and 2025, top-three 76.8 to 76.1 and HHI 0.2300 to 0.2119 match JSON",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "H8",
+      "claim": "EV1 primary uses KSM-corrected 2024 (5 of 10 claims fell, 9 of 10 LFS days rose) and names both correlations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "H9",
+      "claim": "v4.1 removes 11 superseded v4 phrases and hanging variables (0 matches in manuscript)",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "H10",
+      "claim": "v4.1 P1-2 and P2-1 to P2-8 revision phrases are present (8 phrases)",
+      "status": "PASS",
+      "detail": "[]"
+    }
+  ]
+}

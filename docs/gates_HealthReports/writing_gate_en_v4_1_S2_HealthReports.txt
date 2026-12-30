@@ -1,0 +1,35 @@
+﻿# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-AWCBC索赔死亡趋势\Supplementary_Table_S2_HealthReports.md
+- 字数: 1983（段 5）
+- AI 率: 63.1（low）
+- 防御性命中: 0    AI 腔命中: 0
+- 判定: **PASS_WITH_WARN** —— AI 率 63.1 偏高（警告阈值 60）
+
+## 提示项
+- L24  超长句：Note: KSM correction means replacing the…
+
+## 段落 AI 率
+- P1 [GREEN] 49.7（52 字）
+- P2 [GREEN] 50.7（196 字）
+- P3 [GREEN] 24.0（110 字）
+- P4 [GREEN] 23.0（66 字）
+- P5 [GREEN] 23.0（67 字）
+- P6 [GREEN] 23.0（67 字）
+- P7 [GREEN] 23.0（67 字）
+- P8 [GREEN] 23.0（67 字）
+- P9 [GREEN] 23.0（69 字）
+- P10 [GREEN] 23.0（77 字）
+- P11 [GREEN] 23.0（77 字）
+- P12 [GREEN] 23.0（79 字）
+- P13 [GREEN] 23.0（91 字）
+- P14 [GREEN] 23.0（77 字）
+- P15 [GREEN] 23.0（70 字）
+- P16 [GREEN] 23.0（70 字）
+- P17 [GREEN] 23.0（70 字）
+- P18 [GREEN] 23.0（72 字）
+- P19 [GREEN] 8.0（496 字）
+
+
+============================================================
+

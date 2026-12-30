@@ -1,0 +1,989 @@
+{
+  "meta": {
+    "stage": "R-04 U3 external validation",
+    "date": "2026-12-30",
+    "inputs": {
+      "lfs_absence_zip_sha256": "1960c0cdd8fe6aad29ca7cc72a46e2f06130abee21a98395c3ed39462b84e5d4",
+      "lfs_abs_absence_csv_sha256": "05779a10415af72cc2a1d4726d8ac5cb1c5c13c35705b8fa9aad84b78858b31b",
+      "lfs_absence_source_url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100463-eng.zip",
+      "lfs_absence_table": "Statistics Canada Table 14-10-0463-01 (Work absence of full-time employees by geography, annual), DOI 10.25318/1410046301-eng, 2011-2025",
+      "lfs_employ_zip_sha256": "6c13ce1dd34c507ad84c37dbea52dabb38c72f2db893260e0966e4b789b4445f",
+      "lfs_employ_csv_sha256": "df055b7953dace1f8a40224ec42e9ebe0496b363b3eb77e68c46720d9fac620c",
+      "lfs_employ_source_url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100327-eng.zip",
+      "lfs_employ_table": "Statistics Canada Table 14-10-0327-01 (Labour force characteristics by sex and detailed age group, annual), DOI 10.25318/1410032701-eng, 1976-2025",
+      "tucker_pdf_sha256": "df2c876e2659e643a1e50bbdfd0d4426a2b71256a3456fa50166f829338cc3af",
+      "tucker_table10": "2026 Report on Work Fatality and Injury Rates in Canada, Table 10, page 24",
+      "download_date": "2026-12-30",
+      "nwisp_ltc_panel": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-AWCBC索赔死亡趋势\\ltc_jurisdiction_year_panel.csv",
+      "nwisp_national": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-AWCBC索赔死亡趋势\\national_series_1982_2025.csv",
+      "ksm_crosswalk": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-AWCBC索赔死亡趋势\\ksm_2024_crosswalk.csv"
+    }
+  },
+  "EV1_lfs_work_absence": {
+    "windows": {
+      "2011_2023": {
+        "rows": {
+          "NL": {
+            "nwisp_change_pct": -21.90804032456356,
+            "days_change_pct": 27.906976744186053,
+            "inactivity_change_pct": 29.411764705882366
+          },
+          "PE": {
+            "nwisp_change_pct": 15.903890160183066,
+            "days_change_pct": 2.4096385542168584,
+            "inactivity_change_pct": 3.030303030303033
+          },
+          "NS": {
+            "nwisp_change_pct": -17.97752808988764,
+            "days_change_pct": 23.076923076923073,
+            "inactivity_change_pct": 24.999999999999996
+          },
+          "NB": {
+            "nwisp_change_pct": -13.58950328022493,
+            "days_change_pct": 6.315789473684206,
+            "inactivity_change_pct": 7.894736842105258
+          },
+          "QC": {
+            "nwisp_change_pct": 15.258971486906095,
+            "days_change_pct": 13.829787234042543,
+            "inactivity_change_pct": 13.157894736842104
+          },
+          "ON": {
+            "nwisp_change_pct": 27.094508752117445,
+            "days_change_pct": 14.925373134328357,
+            "inactivity_change_pct": 14.814814814814811
+          },
+          "MB": {
+            "nwisp_change_pct": -10.339607739897328,
+            "days_change_pct": 11.904761904761903,
+            "inactivity_change_pct": 15.151515151515152
+          },
+          "SK": {
+            "nwisp_change_pct": -34.30868700265252,
+            "days_change_pct": 10.22727272727271,
+            "inactivity_change_pct": 11.428571428571425
+          },
+          "AB": {
+            "nwisp_change_pct": 6.205693096302759,
+            "days_change_pct": 21.538461538461544,
+            "inactivity_change_pct": 19.23076923076923
+          },
+          "BC": {
+            "nwisp_change_pct": 10.561976883220407,
+            "days_change_pct": 11.76470588235294,
+            "inactivity_change_pct": 11.764705882352938
+          }
+        },
+        "summary": {
+          "nwisp_falling_provinces": 5,
+          "nwisp_median_change_pct": -2.0669573217972848,
+          "nwisp_min_change_pct": -34.30868700265252,
+          "nwisp_max_change_pct": 27.094508752117445,
+          "lfs_days_rising_provinces": 10,
+          "lfs_days_median_change_pct": 12.867274569402223,
+          "lfs_days_min_change_pct": 2.4096385542168584,
+          "lfs_days_max_change_pct": 27.906976744186053,
+          "lfs_inactivity_rising_provinces": 10,
+          "lfs_inactivity_median_change_pct": 13.986354775828458,
+          "spearman_nwisp_vs_days": -0.2,
+          "pearson_nwisp_vs_days": -0.24366869285486223
+        }
+      },
+      "2011_2024_published": {
+        "rows": {
+          "NL": {
+            "nwisp_change_pct": 45.56183919350873,
+            "days_change_pct": 23.25581395348837,
+            "inactivity_change_pct": 23.52941176470589
+          },
+          "PE": {
+            "nwisp_change_pct": 26.08695652173913,
+            "days_change_pct": -2.40963855421688,
+            "inactivity_change_pct": -3.0303030303030196
+          },
+          "NS": {
+            "nwisp_change_pct": -17.737827715355806,
+            "days_change_pct": 17.582417582417577,
+            "inactivity_change_pct": 19.444444444444436
+          },
+          "NB": {
+            "nwisp_change_pct": -5.060918462980318,
+            "days_change_pct": 8.421052631578956,
+            "inactivity_change_pct": 7.894736842105258
+          },
+          "QC": {
+            "nwisp_change_pct": 7.24950020558919,
+            "days_change_pct": 14.893617021276597,
+            "inactivity_change_pct": 13.157894736842104
+          },
+          "ON": {
+            "nwisp_change_pct": 153.32086391869,
+            "days_change_pct": 16.417910447761187,
+            "inactivity_change_pct": 14.814814814814811
+          },
+          "MB": {
+            "nwisp_change_pct": -7.628011056996183,
+            "days_change_pct": 11.904761904761903,
+            "inactivity_change_pct": 15.151515151515152
+          },
+          "SK": {
+            "nwisp_change_pct": -32.39389920424403,
+            "days_change_pct": 11.363636363636363,
+            "inactivity_change_pct": 11.428571428571425
+          },
+          "AB": {
+            "nwisp_change_pct": 2.8320063983713237,
+            "days_change_pct": 30.76923076923077,
+            "inactivity_change_pct": 30.76923076923076
+          },
+          "BC": {
+            "nwisp_change_pct": 9.591470705460342,
+            "days_change_pct": 11.76470588235294,
+            "inactivity_change_pct": 11.764705882352938
+          }
+        },
+        "summary": {
+          "nwisp_falling_provinces": 4,
+          "nwisp_median_change_pct": 5.040753301980257,
+          "nwisp_min_change_pct": -32.39389920424403,
+          "nwisp_max_change_pct": 153.32086391869,
+          "lfs_days_rising_provinces": 9,
+          "lfs_days_median_change_pct": 13.399189463019251,
+          "lfs_days_min_change_pct": -2.40963855421688,
+          "lfs_days_max_change_pct": 30.76923076923077,
+          "lfs_inactivity_rising_provinces": 9,
+          "lfs_inactivity_median_change_pct": 13.986354775828458,
+          "spearman_nwisp_vs_days": 0.15151515151515152,
+          "pearson_nwisp_vs_days": 0.09417487558715089
+        }
+      },
+      "2011_2024_ksm_corrected": {
+        "rows": {
+          "NL": {
+            "nwisp_change_pct": -27.219080403245638,
+            "days_change_pct": 23.25581395348837,
+            "inactivity_change_pct": 23.52941176470589
+          },
+          "PE": {
+            "nwisp_change_pct": 26.08695652173913,
+            "days_change_pct": -2.40963855421688,
+            "inactivity_change_pct": -3.0303030303030196
+          },
+          "NS": {
+            "nwisp_change_pct": -17.737827715355806,
+            "days_change_pct": 17.582417582417577,
+            "inactivity_change_pct": 19.444444444444436
+          },
+          "NB": {
+            "nwisp_change_pct": -5.060918462980318,
+            "days_change_pct": 8.421052631578956,
+            "inactivity_change_pct": 7.894736842105258
+          },
+          "QC": {
+            "nwisp_change_pct": 7.24950020558919,
+            "days_change_pct": 14.893617021276597,
+            "inactivity_change_pct": 13.157894736842104
+          },
+          "ON": {
+            "nwisp_change_pct": 26.660431959345004,
+            "days_change_pct": 16.417910447761187,
+            "inactivity_change_pct": 14.814814814814811
+          },
+          "MB": {
+            "nwisp_change_pct": -7.628011056996183,
+            "days_change_pct": 11.904761904761903,
+            "inactivity_change_pct": 15.151515151515152
+          },
+          "SK": {
+            "nwisp_change_pct": -32.39389920424403,
+            "days_change_pct": 11.363636363636363,
+            "inactivity_change_pct": 11.428571428571425
+          },
+          "AB": {
+            "nwisp_change_pct": 2.8320063983713237,
+            "days_change_pct": 30.76923076923077,
+            "inactivity_change_pct": 30.76923076923076
+          },
+          "BC": {
+            "nwisp_change_pct": 9.591470705460342,
+            "days_change_pct": 11.76470588235294,
+            "inactivity_change_pct": 11.764705882352938
+          }
+        },
+        "summary": {
+          "nwisp_falling_provinces": 5,
+          "nwisp_median_change_pct": -1.1144560323044972,
+          "nwisp_min_change_pct": -32.39389920424403,
+          "nwisp_max_change_pct": 26.660431959345004,
+          "lfs_days_rising_provinces": 9,
+          "lfs_days_median_change_pct": 13.399189463019251,
+          "lfs_days_min_change_pct": -2.40963855421688,
+          "lfs_days_max_change_pct": 30.76923076923077,
+          "lfs_inactivity_rising_provinces": 9,
+          "lfs_inactivity_median_change_pct": 13.986354775828458,
+          "spearman_nwisp_vs_days": -0.17575757575757575,
+          "pearson_nwisp_vs_days": -0.3164665701218833
+        }
+      },
+      "2011_2025": {
+        "rows": {
+          "NL": {
+            "nwisp_change_pct": -28.448487828866487,
+            "days_change_pct": 20.930232558139544,
+            "inactivity_change_pct": 23.52941176470589
+          },
+          "PE": {
+            "nwisp_change_pct": 35.01144164759725,
+            "days_change_pct": 6.024096385542168,
+            "inactivity_change_pct": 6.060606060606066
+          },
+          "NS": {
+            "nwisp_change_pct": -24.119850187265918,
+            "days_change_pct": 3.2967032967033045,
+            "inactivity_change_pct": 2.77777777777778
+          },
+          "NB": {
+            "nwisp_change_pct": -3.2333645735707592,
+            "days_change_pct": 4.210526315789478,
+            "inactivity_change_pct": 5.263157894736848
+          },
+          "QC": {
+            "nwisp_change_pct": 6.527811254944775,
+            "days_change_pct": 20.212765957446813,
+            "inactivity_change_pct": 18.421052631578952
+          },
+          "ON": {
+            "nwisp_change_pct": 35.714285714285715,
+            "days_change_pct": 17.910447761194032,
+            "inactivity_change_pct": 18.51851851851852
+          },
+          "MB": {
+            "nwisp_change_pct": -7.937343688298013,
+            "days_change_pct": 2.3809523809523725,
+            "inactivity_change_pct": 6.060606060606066
+          },
+          "SK": {
+            "nwisp_change_pct": -31.15053050397878,
+            "days_change_pct": 14.77272727272726,
+            "inactivity_change_pct": 14.285714285714285
+          },
+          "AB": {
+            "nwisp_change_pct": 4.362525902497546,
+            "days_change_pct": 16.92307692307692,
+            "inactivity_change_pct": 15.38461538461538
+          },
+          "BC": {
+            "nwisp_change_pct": 10.962534874451974,
+            "days_change_pct": 14.11764705882352,
+            "inactivity_change_pct": 14.705882352941178
+          }
+        },
+        "summary": {
+          "nwisp_falling_provinces": 5,
+          "nwisp_median_change_pct": 0.5645806644633933,
+          "nwisp_min_change_pct": -31.15053050397878,
+          "nwisp_max_change_pct": 35.714285714285715,
+          "lfs_days_rising_provinces": 10,
+          "lfs_days_median_change_pct": 14.44518716577539,
+          "lfs_days_min_change_pct": 2.3809523809523725,
+          "lfs_days_max_change_pct": 20.930232558139544,
+          "lfs_inactivity_rising_provinces": 10,
+          "lfs_inactivity_median_change_pct": 14.495798319327731,
+          "spearman_nwisp_vs_days": 0.11515151515151516,
+          "pearson_nwisp_vs_days": 0.04539547049405532
+        }
+      }
+    },
+    "canada_2011_2024": {
+      "nwisp_2011": 249511,
+      "nwisp_2024_ksm_corrected": 267199,
+      "nwisp_change_pct": 7.089066213513632,
+      "lfs_days_2011": 7.8,
+      "lfs_days_2024": 9.0,
+      "lfs_days_change_pct": 15.384615384615389,
+      "lfs_inactivity_2011": 3.1,
+      "lfs_inactivity_2024": 3.6,
+      "lfs_inactivity_change_pct": 16.129032258064516
+    }
+  },
+  "EV2_ksm_rates_implied_fte": {
+    "ksm_table10": {
+      "NL": {
+        "rate_2021_2023": 1.5,
+        "rate_2024": 1.3,
+        "rate_change_pct": -14
+      },
+      "PE": {
+        "rate_2021_2023": 1.3,
+        "rate_2024": 1.2,
+        "rate_change_pct": -6
+      },
+      "NS": {
+        "rate_2021_2023": 1.6,
+        "rate_2024": 1.4,
+        "rate_change_pct": -8
+      },
+      "NB": {
+        "rate_2021_2023": 1.1,
+        "rate_2024": 1.1,
+        "rate_change_pct": -1
+      },
+      "QC": {
+        "rate_2021_2023": 2.3,
+        "rate_2024": 1.8,
+        "rate_change_pct": -24
+      },
+      "ON": {
+        "rate_2021_2023": 1.3,
+        "rate_2024": 1.2,
+        "rate_change_pct": -12
+      },
+      "MB": {
+        "rate_2021_2023": 2.6,
+        "rate_2024": 2.6,
+        "rate_change_pct": -1
+      },
+      "SK": {
+        "rate_2021_2023": 2.0,
+        "rate_2024": 1.8,
+        "rate_change_pct": -11
+      },
+      "AB": {
+        "rate_2021_2023": 1.7,
+        "rate_2024": 1.4,
+        "rate_change_pct": -22
+      },
+      "BC": {
+        "rate_2021_2023": 2.2,
+        "rate_2024": 2.0,
+        "rate_change_pct": -10
+      },
+      "NT/NU": {
+        "rate_2021_2023": 1.8,
+        "rate_2024": 1.5,
+        "rate_change_pct": -20
+      }
+    },
+    "nwisp_2023_2024_pct_change": {
+      "NL": 86.39798488664987,
+      "PE": 8.7857847976308,
+      "NS": 0.2922374429223744,
+      "NB": 9.869848156182211,
+      "QC": -6.9491087574270205,
+      "ON": 99.31692282060894,
+      "MB": 3.0242971445349776,
+      "SK": 2.914826498422713,
+      "AB": -3.1765591839528993,
+      "BC": -0.8777937995674118,
+      "NT/NU": -5.652759084791386,
+      "YT": 110.89918256130791
+    },
+    "implied_fte_ON_NL": {
+      "ON": {
+        "rate_2024": 1.2,
+        "rate_rounding_bounds": [
+          1.15,
+          1.25
+        ],
+        "nwisp_published_2024": 143562,
+        "ksm_corrected_2024": 71781,
+        "implied_fte_published_millions": 11.9635,
+        "implied_fte_published_bounds_millions": [
+          11.48496,
+          12.483652173913045
+        ],
+        "implied_fte_ksm_millions": 5.98175,
+        "implied_fte_ksm_bounds_millions": [
+          5.74248,
+          6.2418260869565225
+        ],
+        "lfs_employment_2024_millions": 8.1461,
+        "ratio_published_to_employment": 1.4686168841531528,
+        "ratio_ksm_to_employment": 0.7343084420765764
+      },
+      "NL": {
+        "rate_2024": 1.3,
+        "rate_rounding_bounds": [
+          1.25,
+          1.35
+        ],
+        "nwisp_published_2024": 5920,
+        "ksm_corrected_2024": 2960,
+        "implied_fte_published_millions": 0.45538461538461533,
+        "implied_fte_published_bounds_millions": [
+          0.43851851851851853,
+          0.4736
+        ],
+        "implied_fte_ksm_millions": 0.22769230769230767,
+        "implied_fte_ksm_bounds_millions": [
+          0.21925925925925926,
+          0.2368
+        ],
+        "lfs_employment_2024_millions": 0.245,
+        "ratio_published_to_employment": 1.8587127158555727,
+        "ratio_ksm_to_employment": 0.9293563579277864
+      }
+    },
+    "implied_fte_ratio_other_provinces": {
+      "PE": 0.9927927927927929,
+      "NS": 0.7523772985119619,
+      "NB": 0.9209090909090908,
+      "QC": 0.9203533362534678,
+      "MB": 0.7451790341078027,
+      "SK": 0.7524262887929444,
+      "AB": 0.8021074959024064,
+      "BC": 0.9435998627316403
+    }
+  },
+  "EV3_lfs_employment_denominator": {
+    "points": {
+      "1982": {
+        "ltc_published": 479558,
+        "employment_millions": 10.943700000000002,
+        "claims_per_100k": 4382.046291473634
+      },
+      "1993": {
+        "ltc_published": 424848,
+        "employment_millions": 12.7927,
+        "claims_per_100k": 3321.0190186590785
+      },
+      "2023": {
+        "ltc_published": 274022,
+        "employment_millions": 20.334799999999998,
+        "claims_per_100k": 1347.5519798571906
+      },
+      "2024": {
+        "ltc_published": 342714,
+        "ltc_ksm_corrected": 267199,
+        "employment_millions": 20.7305,
+        "claims_per_100k_published": 1653.1873326740792,
+        "claims_per_100k_ksm": 1288.9172957719304
+      },
+      "2025": {
+        "ltc_published": 273076,
+        "employment_millions": 21.0287,
+        "claims_per_100k": 1298.58716896432
+      }
+    },
+    "rate_1982": 4382.046291473634,
+    "rate_2025": 1298.58716896432,
+    "cumulative_change_pct_1982_2025": -70.3657359464448,
+    "log_linear_annual_change_pct_1982_2025": -3.432381823968922,
+    "employment_1982_millions": 10.943700000000002,
+    "employment_2025_millions": 21.0287
+  },
+  "assertions": {
+    "total": 39,
+    "passed": 39,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "H1",
+      "claim": "Tucker & Keefe 2026 PDF matches stage-2 recorded SHA-256",
+      "status": "PASS",
+      "detail": "df2c876e2659e643a1e50bbdfd0d4426a2b71256a3456fa50166f829338cc3af"
+    },
+    {
+      "id": "H2",
+      "claim": "StatCan table 14-10-0463-01 zip matches recorded SHA-256",
+      "status": "PASS",
+      "detail": "1960c0cdd8fe6aad29ca7cc72a46e2f06130abee21a98395c3ed39462b84e5d4"
+    },
+    {
+      "id": "H3",
+      "claim": "StatCan table 14-10-0327-01 zip matches recorded SHA-256",
+      "status": "PASS",
+      "detail": "6c13ce1dd34c507ad84c37dbea52dabb38c72f2db893260e0966e4b789b4445f"
+    },
+    {
+      "id": "H4",
+      "claim": "LFS absence CSV SHA-256 recorded",
+      "status": "PASS",
+      "detail": "05779a10415af72cc2a1d4726d8ac5cb1c5c13c35705b8fa9aad84b78858b31b"
+    },
+    {
+      "id": "H5",
+      "claim": "LFS employment CSV SHA-256 recorded",
+      "status": "PASS",
+      "detail": "df055b7953dace1f8a40224ec42e9ebe0496b363b3eb77e68c46720d9fac620c"
+    },
+    {
+      "id": "PDF10-NL",
+      "claim": "Table 10 row present on page 24: NL",
+      "status": "PASS",
+      "detail": "Newfoundland and Labrador 1.5 1.3 -14%"
+    },
+    {
+      "id": "PDF10-PE",
+      "claim": "Table 10 row present on page 24: PE",
+      "status": "PASS",
+      "detail": "Prince Edward Island* 1.3 1.2 -6%"
+    },
+    {
+      "id": "PDF10-NS",
+      "claim": "Table 10 row present on page 24: NS",
+      "status": "PASS",
+      "detail": "Nova Scotia 1.6 1.4 -8%"
+    },
+    {
+      "id": "PDF10-NB",
+      "claim": "Table 10 row present on page 24: NB",
+      "status": "PASS",
+      "detail": "New Brunswick 1.1 1.1 -1%"
+    },
+    {
+      "id": "PDF10-QC",
+      "claim": "Table 10 row present on page 24: QC",
+      "status": "PASS",
+      "detail": "Quebec 2.3 1.8 -24%"
+    },
+    {
+      "id": "PDF10-ON",
+      "claim": "Table 10 row present on page 24: ON",
+      "status": "PASS",
+      "detail": "Ontario 1.3 1.2 -12%"
+    },
+    {
+      "id": "PDF10-MB",
+      "claim": "Table 10 row present on page 24: MB",
+      "status": "PASS",
+      "detail": "Manitoba 2.6 2.6 -1%"
+    },
+    {
+      "id": "PDF10-SK",
+      "claim": "Table 10 row present on page 24: SK",
+      "status": "PASS",
+      "detail": "Saskatchewan 2.0 1.8 -11%"
+    },
+    {
+      "id": "PDF10-AB",
+      "claim": "Table 10 row present on page 24: AB",
+      "status": "PASS",
+      "detail": "Alberta 1.7 1.4 -22%"
+    },
+    {
+      "id": "PDF10-BC",
+      "claim": "Table 10 row present on page 24: BC",
+      "status": "PASS",
+      "detail": "British Columbia 2.2 2.0 -10%"
+    },
+    {
+      "id": "PDF10-NT/NU",
+      "claim": "Table 10 row present on page 24: NT/NU",
+      "status": "PASS",
+      "detail": "NWT/Nunavut* 1.8 1.5 -20%"
+    },
+    {
+      "id": "H6",
+      "claim": "LFS employment series covers 44 years 1982-2025 with no gaps",
+      "status": "PASS",
+      "detail": 44
+    },
+    {
+      "id": "H7",
+      "claim": "LFS employment 2024 available for all 10 provinces",
+      "status": "PASS",
+      "detail": [
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "ON",
+        "PE",
+        "QC",
+        "SK"
+      ]
+    },
+    {
+      "id": "H8",
+      "claim": "KSM 2024 crosswalk gives ON 71,781 and NL 2,960 (exact 2.000-fold of NWISP)",
+      "status": "PASS",
+      "detail": [
+        "71781",
+        "2960"
+      ]
+    },
+    {
+      "id": "H9",
+      "claim": "NWISP 2024 national = 342,714; KSM-corrected 2024 = 267,199",
+      "status": "PASS",
+      "detail": [
+        "342714",
+        "267199"
+      ]
+    },
+    {
+      "id": "EV1-1",
+      "claim": "2011-2024 KSM-corrected: NWISP claims fell in 5 of 10 provinces (median -1.11%)",
+      "status": "PASS",
+      "detail": {
+        "nwisp_falling_provinces": 5,
+        "nwisp_median_change_pct": -1.1144560323044972,
+        "nwisp_min_change_pct": -32.39389920424403,
+        "nwisp_max_change_pct": 26.660431959345004,
+        "lfs_days_rising_provinces": 9,
+        "lfs_days_median_change_pct": 13.399189463019251,
+        "lfs_days_min_change_pct": -2.40963855421688,
+        "lfs_days_max_change_pct": 30.76923076923077,
+        "lfs_inactivity_rising_provinces": 9,
+        "lfs_inactivity_median_change_pct": 13.986354775828458,
+        "spearman_nwisp_vs_days": -0.17575757575757575,
+        "pearson_nwisp_vs_days": -0.3164665701218833
+      }
+    },
+    {
+      "id": "EV1-2",
+      "claim": "2011-2024 LFS days lost for illness/disability rose in 9 of 10 provinces (median +13.40%)",
+      "status": "PASS",
+      "detail": {
+        "nwisp_falling_provinces": 5,
+        "nwisp_median_change_pct": -1.1144560323044972,
+        "nwisp_min_change_pct": -32.39389920424403,
+        "nwisp_max_change_pct": 26.660431959345004,
+        "lfs_days_rising_provinces": 9,
+        "lfs_days_median_change_pct": 13.399189463019251,
+        "lfs_days_min_change_pct": -2.40963855421688,
+        "lfs_days_max_change_pct": 30.76923076923077,
+        "lfs_inactivity_rising_provinces": 9,
+        "lfs_inactivity_median_change_pct": 13.986354775828458,
+        "spearman_nwisp_vs_days": -0.17575757575757575,
+        "pearson_nwisp_vs_days": -0.3164665701218833
+      }
+    },
+    {
+      "id": "EV1-3",
+      "claim": "2011-2024 provincial changes not positively correlated (Spearman -0.176; Pearson -0.316)",
+      "status": "PASS",
+      "detail": {
+        "nwisp_falling_provinces": 5,
+        "nwisp_median_change_pct": -1.1144560323044972,
+        "nwisp_min_change_pct": -32.39389920424403,
+        "nwisp_max_change_pct": 26.660431959345004,
+        "lfs_days_rising_provinces": 9,
+        "lfs_days_median_change_pct": 13.399189463019251,
+        "lfs_days_min_change_pct": -2.40963855421688,
+        "lfs_days_max_change_pct": 30.76923076923077,
+        "lfs_inactivity_rising_provinces": 9,
+        "lfs_inactivity_median_change_pct": 13.986354775828458,
+        "spearman_nwisp_vs_days": -0.17575757575757575,
+        "pearson_nwisp_vs_days": -0.3164665701218833
+      }
+    },
+    {
+      "id": "EV1-4",
+      "claim": "2011-2023 sensitivity: LFS days rose in 10 of 10 provinces; Spearman -0.200",
+      "status": "PASS",
+      "detail": {
+        "nwisp_falling_provinces": 5,
+        "nwisp_median_change_pct": -2.0669573217972848,
+        "nwisp_min_change_pct": -34.30868700265252,
+        "nwisp_max_change_pct": 27.094508752117445,
+        "lfs_days_rising_provinces": 10,
+        "lfs_days_median_change_pct": 12.867274569402223,
+        "lfs_days_min_change_pct": 2.4096385542168584,
+        "lfs_days_max_change_pct": 27.906976744186053,
+        "lfs_inactivity_rising_provinces": 10,
+        "lfs_inactivity_median_change_pct": 13.986354775828458,
+        "spearman_nwisp_vs_days": -0.2,
+        "pearson_nwisp_vs_days": -0.24366869285486223
+      }
+    },
+    {
+      "id": "EV1-5",
+      "claim": "2011-2024 published sensitivity: NWISP median +5.04%; Spearman +0.152",
+      "status": "PASS",
+      "detail": {
+        "nwisp_falling_provinces": 4,
+        "nwisp_median_change_pct": 5.040753301980257,
+        "nwisp_min_change_pct": -32.39389920424403,
+        "nwisp_max_change_pct": 153.32086391869,
+        "lfs_days_rising_provinces": 9,
+        "lfs_days_median_change_pct": 13.399189463019251,
+        "lfs_days_min_change_pct": -2.40963855421688,
+        "lfs_days_max_change_pct": 30.76923076923077,
+        "lfs_inactivity_rising_provinces": 9,
+        "lfs_inactivity_median_change_pct": 13.986354775828458,
+        "spearman_nwisp_vs_days": 0.15151515151515152,
+        "pearson_nwisp_vs_days": 0.09417487558715089
+      }
+    },
+    {
+      "id": "EV1-6",
+      "claim": "2011-2025 sensitivity: LFS days rose in 10 of 10 provinces; Spearman +0.115",
+      "status": "PASS",
+      "detail": {
+        "nwisp_falling_provinces": 5,
+        "nwisp_median_change_pct": 0.5645806644633933,
+        "nwisp_min_change_pct": -31.15053050397878,
+        "nwisp_max_change_pct": 35.714285714285715,
+        "lfs_days_rising_provinces": 10,
+        "lfs_days_median_change_pct": 14.44518716577539,
+        "lfs_days_min_change_pct": 2.3809523809523725,
+        "lfs_days_max_change_pct": 20.930232558139544,
+        "lfs_inactivity_rising_provinces": 10,
+        "lfs_inactivity_median_change_pct": 14.495798319327731,
+        "spearman_nwisp_vs_days": 0.11515151515151516,
+        "pearson_nwisp_vs_days": 0.04539547049405532
+      }
+    },
+    {
+      "id": "EV1-7",
+      "claim": "primary range of provincial changes: NWISP -32.39% to +26.66%; LFS days -2.41% to +30.77%",
+      "status": "PASS",
+      "detail": {
+        "nwisp_falling_provinces": 5,
+        "nwisp_median_change_pct": -1.1144560323044972,
+        "nwisp_min_change_pct": -32.39389920424403,
+        "nwisp_max_change_pct": 26.660431959345004,
+        "lfs_days_rising_provinces": 9,
+        "lfs_days_median_change_pct": 13.399189463019251,
+        "lfs_days_min_change_pct": -2.40963855421688,
+        "lfs_days_max_change_pct": 30.76923076923077,
+        "lfs_inactivity_rising_provinces": 9,
+        "lfs_inactivity_median_change_pct": 13.986354775828458,
+        "spearman_nwisp_vs_days": -0.17575757575757575,
+        "pearson_nwisp_vs_days": -0.3164665701218833
+      }
+    },
+    {
+      "id": "EV1-8",
+      "claim": "LFS inactivity rate for illness/disability rose in 9 of 10 provinces 2011-2024 (median +13.99%)",
+      "status": "PASS",
+      "detail": {
+        "nwisp_falling_provinces": 5,
+        "nwisp_median_change_pct": -1.1144560323044972,
+        "nwisp_min_change_pct": -32.39389920424403,
+        "nwisp_max_change_pct": 26.660431959345004,
+        "lfs_days_rising_provinces": 9,
+        "lfs_days_median_change_pct": 13.399189463019251,
+        "lfs_days_min_change_pct": -2.40963855421688,
+        "lfs_days_max_change_pct": 30.76923076923077,
+        "lfs_inactivity_rising_provinces": 9,
+        "lfs_inactivity_median_change_pct": 13.986354775828458,
+        "spearman_nwisp_vs_days": -0.17575757575757575,
+        "pearson_nwisp_vs_days": -0.3164665701218833
+      }
+    },
+    {
+      "id": "EV1-9",
+      "claim": "Canada: NWISP claims +7.09% 2011-2024 (KSM-corrected) while LFS days lost rose +15.38%",
+      "status": "PASS",
+      "detail": {
+        "nwisp_2011": 249511,
+        "nwisp_2024_ksm_corrected": 267199,
+        "nwisp_change_pct": 7.089066213513632,
+        "lfs_days_2011": 7.8,
+        "lfs_days_2024": 9.0,
+        "lfs_days_change_pct": 15.384615384615389,
+        "lfs_inactivity_2011": 3.1,
+        "lfs_inactivity_2024": 3.6,
+        "lfs_inactivity_change_pct": 16.129032258064516
+      }
+    },
+    {
+      "id": "EV2-1",
+      "claim": "KSM lost-time injury rate 2024 vs 2021-2023 average fell in 11 of 11 jurisdictions with data",
+      "status": "PASS",
+      "detail": {
+        "NL": -14,
+        "PE": -6,
+        "NS": -8,
+        "NB": -1,
+        "QC": -24,
+        "ON": -12,
+        "MB": -1,
+        "SK": -11,
+        "AB": -22,
+        "BC": -10,
+        "NT/NU": -20
+      }
+    },
+    {
+      "id": "EV2-2",
+      "claim": "KSM rate change ON -12% and NL -14% (2024 vs 2021-2023 average)",
+      "status": "PASS",
+      "detail": {
+        "NL": -14,
+        "PE": -6,
+        "NS": -8,
+        "NB": -1,
+        "QC": -24,
+        "ON": -12,
+        "MB": -1,
+        "SK": -11,
+        "AB": -22,
+        "BC": -10,
+        "NT/NU": -20
+      }
+    },
+    {
+      "id": "EV2-3",
+      "claim": "Published NWISP 2024 count changes vs 2023: ON +99.32%, NL +86.40%, YT +110.90%",
+      "status": "PASS",
+      "detail": {
+        "NL": 86.39798488664987,
+        "PE": 8.7857847976308,
+        "NS": 0.2922374429223744,
+        "NB": 9.869848156182211,
+        "QC": -6.9491087574270205,
+        "ON": 99.31692282060894,
+        "MB": 3.0242971445349776,
+        "SK": 2.914826498422713,
+        "AB": -3.1765591839528993,
+        "BC": -0.8777937995674118,
+        "NT/NU": -5.652759084791386,
+        "YT": 110.89918256130791
+      }
+    },
+    {
+      "id": "EV2-4",
+      "claim": "ON published 2024 value implies 11.96 million FTE (11.48-12.48) > LFS employment 8.15 million (47% above)",
+      "status": "PASS",
+      "detail": {
+        "rate_2024": 1.2,
+        "rate_rounding_bounds": [
+          1.15,
+          1.25
+        ],
+        "nwisp_published_2024": 143562,
+        "ksm_corrected_2024": 71781,
+        "implied_fte_published_millions": 11.9635,
+        "implied_fte_published_bounds_millions": [
+          11.48496,
+          12.483652173913045
+        ],
+        "implied_fte_ksm_millions": 5.98175,
+        "implied_fte_ksm_bounds_millions": [
+          5.74248,
+          6.2418260869565225
+        ],
+        "lfs_employment_2024_millions": 8.1461,
+        "ratio_published_to_employment": 1.4686168841531528,
+        "ratio_ksm_to_employment": 0.7343084420765764
+      }
+    },
+    {
+      "id": "EV2-5",
+      "claim": "NL published 2024 value implies 0.46 million FTE (0.44-0.47) > LFS employment 0.25 million (86% above)",
+      "status": "PASS",
+      "detail": {
+        "rate_2024": 1.3,
+        "rate_rounding_bounds": [
+          1.25,
+          1.35
+        ],
+        "nwisp_published_2024": 5920,
+        "ksm_corrected_2024": 2960,
+        "implied_fte_published_millions": 0.45538461538461533,
+        "implied_fte_published_bounds_millions": [
+          0.43851851851851853,
+          0.4736
+        ],
+        "implied_fte_ksm_millions": 0.22769230769230767,
+        "implied_fte_ksm_bounds_millions": [
+          0.21925925925925926,
+          0.2368
+        ],
+        "lfs_employment_2024_millions": 0.245,
+        "ratio_published_to_employment": 1.8587127158555727,
+        "ratio_ksm_to_employment": 0.9293563579277864
+      }
+    },
+    {
+      "id": "EV2-6",
+      "claim": "KSM-corrected counts imply 5.98 million (ON, 0.73 of employment) and 0.23 million (NL, 0.93)",
+      "status": "PASS",
+      "detail": {
+        "ON": {
+          "rate_2024": 1.2,
+          "rate_rounding_bounds": [
+            1.15,
+            1.25
+          ],
+          "nwisp_published_2024": 143562,
+          "ksm_corrected_2024": 71781,
+          "implied_fte_published_millions": 11.9635,
+          "implied_fte_published_bounds_millions": [
+            11.48496,
+            12.483652173913045
+          ],
+          "implied_fte_ksm_millions": 5.98175,
+          "implied_fte_ksm_bounds_millions": [
+            5.74248,
+            6.2418260869565225
+          ],
+          "lfs_employment_2024_millions": 8.1461,
+          "ratio_published_to_employment": 1.4686168841531528,
+          "ratio_ksm_to_employment": 0.7343084420765764
+        },
+        "NL": {
+          "rate_2024": 1.3,
+          "rate_rounding_bounds": [
+            1.25,
+            1.35
+          ],
+          "nwisp_published_2024": 5920,
+          "ksm_corrected_2024": 2960,
+          "implied_fte_published_millions": 0.45538461538461533,
+          "implied_fte_published_bounds_millions": [
+            0.43851851851851853,
+            0.4736
+          ],
+          "implied_fte_ksm_millions": 0.22769230769230767,
+          "implied_fte_ksm_bounds_millions": [
+            0.21925925925925926,
+            0.2368
+          ],
+          "lfs_employment_2024_millions": 0.245,
+          "ratio_published_to_employment": 1.8587127158555727,
+          "ratio_ksm_to_employment": 0.9293563579277864
+        }
+      }
+    },
+    {
+      "id": "EV2-7",
+      "claim": "For the other 8 provinces the published 2024 counts imply FTE at or below LFS employment (ratio <= 1.00)",
+      "status": "PASS",
+      "detail": {
+        "PE": 0.9927927927927929,
+        "NS": 0.7523772985119619,
+        "NB": 0.9209090909090908,
+        "QC": 0.9203533362534678,
+        "MB": 0.7451790341078027,
+        "SK": 0.7524262887929444,
+        "AB": 0.8021074959024064,
+        "BC": 0.9435998627316403
+      }
+    },
+    {
+      "id": "EV3-1",
+      "claim": "Claims per 100,000 employed: 4,382.0 in 1982 and 1,298.6 in 2025 (round 1 dp)",
+      "status": "PASS",
+      "detail": [
+        4382.0,
+        1298.6
+      ]
+    },
+    {
+      "id": "EV3-2",
+      "claim": "External-denominator cumulative change -70.37% and annual -3.43% (1982-2025)",
+      "status": "PASS",
+      "detail": [
+        -70.37,
+        -3.43
+      ]
+    },
+    {
+      "id": "EV3-3",
+      "claim": "LFS employment rose from 10.94 million (1982) to 21.03 million (2025), so the count decline is not explained by employment",
+      "status": "PASS",
+      "detail": [
+        10.943700000000002,
+        21.0287
+      ]
+    }
+  ]
+}

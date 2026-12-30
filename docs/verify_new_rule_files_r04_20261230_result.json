@@ -1,0 +1,257 @@
+{
+  "checks_total": 49,
+  "checks_pass": 49,
+  "checks_fail": 0,
+  "verdict": "PASS",
+  "failed": [],
+  "checks": [
+    {
+      "check": "manuscript_sha_unchanged",
+      "pass": true,
+      "detail": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa"
+    },
+    {
+      "check": "logic_exists",
+      "pass": true,
+      "detail": "11867"
+    },
+    {
+      "check": "aiuse_exists",
+      "pass": true,
+      "detail": "5387"
+    },
+    {
+      "check": "logic_no_semicolon",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "check": "logic_no_dash",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "check": "aiuse_no_semicolon",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "check": "aiuse_no_dash",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "check": "logic_heading:## 一句话贡献",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "logic_heading:## 核心结论—证据表",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "logic_heading:## 假设是否预先锁定",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "logic_heading:## 不利与阴性结果",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "logic_heading:## 方法复现清单",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "logic_heading:## 反防御性写作五问",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "logic_heading:## 新版手册接入核对（2026-12-30）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "logic_mentions_v4.1_sha",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "logic_mentions_manual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "logic_evidence_rows_ge_7",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "check": "path_exists:阶段2-AWCBC索赔死亡趋势\\results_stage2.json",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-AWCBC索赔死亡趋势\\results_stage2.json"
+    },
+    {
+      "check": "path_exists:阶段2-AWCBC索赔死亡趋势\\ksm_2024_crosswalk.csv",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-AWCBC索赔死亡趋势\\ksm_2024_crosswalk.csv"
+    },
+    {
+      "check": "path_exists:阶段2-AWCBC索赔死亡趋势\\structure_2025_long.csv",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-AWCBC索赔死亡趋势\\structure_2025_long.csv"
+    },
+    {
+      "check": "path_exists:阶段2-AWCBC索赔死亡趋势\\分析计划.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-AWCBC索赔死亡趋势\\分析计划.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\bootstrap_v3_results.json",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\bootstrap_v3_results.json"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\Supplementary_Table_S2_HealthReports.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Supplementary_Table_S2_HealthReports.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\Supplementary_Table_S3_HealthReports.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Supplementary_Table_S3_HealthReports.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\Supplementary_Table_S4_HealthReports.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Supplementary_Table_S4_HealthReports.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\Supplementary_Table_S5_HealthReports.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Supplementary_Table_S5_HealthReports.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\数字对账_en_v4.1_HealthReports_2026-12-30.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\数字对账_en_v4.1_HealthReports_2026-12-30.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\STROBE_checklist_v4.1_HealthReports.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\STROBE_checklist_v4.1_HealthReports.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\对抗自审_en_v4_HealthReports.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\对抗自审_en_v4_HealthReports.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\修订记录_en_v4_HealthReports_2026-12-30.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\修订记录_en_v4_HealthReports_2026-12-30.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\修订记录_en_v4.1_HealthReports_2026-12-30.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\修订记录_en_v4.1_HealthReports_2026-12-30.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\创新性评估.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\创新性评估.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\目标刊推荐_改投_HealthReports_20261230.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\目标刊推荐_改投_HealthReports_20261230.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\退稿处理记录_R-04_20261230.md",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\退稿处理记录_R-04_20261230.md"
+    },
+    {
+      "check": "path_exists:阶段3-AWCBC索赔死亡趋势\\figures\\Figure1_source.csv",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\figures\\Figure1_source.csv"
+    },
+    {
+      "check": "path_exists:_src\\round015_awcbc\\retreat_r04\\upgrade_U3_external_validation.json",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round015_awcbc\\retreat_r04\\upgrade_U3_external_validation.json"
+    },
+    {
+      "check": "path_exists:_src\\round015_awcbc\\retreat_r04\\external_lfs\\14100463.csv",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round015_awcbc\\retreat_r04\\external_lfs\\14100463.csv"
+    },
+    {
+      "check": "path_exists:_src\\round015_awcbc\\retreat_r04\\external_lfs\\14100327.csv",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round015_awcbc\\retreat_r04\\external_lfs\\14100327.csv"
+    },
+    {
+      "check": "path_exists:_src\\round015_awcbc\\retreat_r04\\check_numbers_en_v4_1_HealthReports_result.json",
+      "pass": true,
+      "detail": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round015_awcbc\\retreat_r04\\check_numbers_en_v4_1_HealthReports_result.json"
+    },
+    {
+      "check": "aiuse_contains:## 披露声明",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aiuse_contains:## 责任",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aiuse_contains:deepseek-v4-pro",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aiuse_contains:GLM-5.3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aiuse_contains:Qwen3.6-35B-A3B",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aiuse_contains:Seed-OSS-36B-Instruct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aiuse_contains:Ling-flash-2.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aiuse_contains:待核",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "aiuse_contains:未由作者逐段手工改写",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "numbers_168_pass",
+      "pass": true,
+      "detail": "168/0/PASS"
+    }
+  ],
+  "logic_sha256": "beffb568945775df721e9607105563323ca4c7a41b1baed9267d12294f874477",
+  "aiuse_sha256": "d2ada116e8d0256777aacc08f7be3c8cf5e8a68f65eb461659c7611ff28d8bbe",
+  "manuscript_sha256": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa"
+}

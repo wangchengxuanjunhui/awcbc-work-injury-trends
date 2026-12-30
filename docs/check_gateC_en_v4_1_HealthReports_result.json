@@ -1,0 +1,388 @@
+{
+  "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v4.1_HealthReports.md",
+  "sha256": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa",
+  "lines": 194,
+  "chars_lf": 36772,
+  "bytes": 37048,
+  "abstract_words_without_labels": 238,
+  "abstract_words_with_labels": 244,
+  "main_text_words": 3232,
+  "what_this_paper_adds_words": 167,
+  "main_plus_box_words": 3399,
+  "sections": {
+    "Introduction": 290,
+    "Data and methods": 914,
+    "Results": 1335,
+    "Discussion": 693,
+    "Data Availability Statement": 53,
+    "Ethics Statement": 28,
+    "References": 446,
+    "Figure Legends": 164
+  },
+  "keywords": 7,
+  "references": 17,
+  "health_reports_self_citations": 3,
+  "tables": 4,
+  "figures": 3,
+  "checks_total": 59,
+  "checks_pass": 59,
+  "checks_fail": 0,
+  "verdict": "PASS",
+  "failed": [],
+  "checks": [
+    {
+      "id": "H:Manuscript_en_v4.1_HealthReports.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "5171907856628aab 37048"
+    },
+    {
+      "id": "H:Supplementary_Table_S2_HealthReports.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "072b8d086a4f0d93 2068"
+    },
+    {
+      "id": "H:Supplementary_Table_S3_HealthReports.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "f71082af69af7804 3300"
+    },
+    {
+      "id": "H:Supplementary_Table_S4_HealthReports.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "bfc446387714e9f4 6924"
+    },
+    {
+      "id": "H:Supplementary_Table_S5_HealthReports.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "b9827d4e1fb77c61 2453"
+    },
+    {
+      "id": "H:STROBE_checklist_v4.1_HealthReports.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "fc35e21b89687f98 18611"
+    },
+    {
+      "id": "H:数字对账_en_v4.1_HealthReports_2026-12-30.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "a979eeb1b951c20f 27449"
+    },
+    {
+      "id": "H:GateA_proof_Manuscript_en_v4.1_HealthReports.docx",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "3fd196e4fc821606 1497925"
+    },
+    {
+      "id": "H:GateA_proof_Manuscript_en_v4.1_HealthReports.pdf",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "689991511000b846 691670"
+    },
+    {
+      "id": "H:创新性评估.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "360d000e19807bab 13061"
+    },
+    {
+      "id": "H:门A_逐页目检记录_en_v4.1_HealthReports_2026-12-30.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "1ba4cb8144fafbec 6780"
+    },
+    {
+      "id": "H:目标刊推荐_改投_HealthReports_20261230.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "cff3f2e4b63131c9 30505"
+    },
+    {
+      "id": "H:对抗自审_en_v4_HealthReports.md",
+      "claim": "SHA-256 and bytes match frozen v4.1 value",
+      "status": "PASS",
+      "detail": "f4749eaddd11d62f 14182"
+    },
+    {
+      "id": "FP:Manuscript_en_v4_HealthReports.md",
+      "claim": "prior/frozen version unchanged",
+      "status": "PASS",
+      "detail": "a60fe674c7bf60fe"
+    },
+    {
+      "id": "FP:Manuscript_en_v3_HealthReports.md",
+      "claim": "prior/frozen version unchanged",
+      "status": "PASS",
+      "detail": "28d0188343b9e09c"
+    },
+    {
+      "id": "FP:Manuscript_en_v2_HealthReports.md",
+      "claim": "prior/frozen version unchanged",
+      "status": "PASS",
+      "detail": "3ce59cd51c102ba0"
+    },
+    {
+      "id": "FP:Manuscript_en_v1_HealthReports.md",
+      "claim": "prior/frozen version unchanged",
+      "status": "PASS",
+      "detail": "e3c809897d4436a6"
+    },
+    {
+      "id": "FP:Manuscript_en_v4_AJIM.md",
+      "claim": "prior/frozen version unchanged",
+      "status": "PASS",
+      "detail": "a742030ca6194126"
+    },
+    {
+      "id": "GT:Manuscript_en_v4.1_HealthReports.md",
+      "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "GT:Supplementary_Table_S2_HealthReports.md",
+      "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "GT:Supplementary_Table_S3_HealthReports.md",
+      "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "GT:Supplementary_Table_S4_HealthReports.md",
+      "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "GT:Supplementary_Table_S5_HealthReports.md",
+      "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "WG:Manuscript_en_v4.1_HealthReports.md",
+      "claim": "writing-gate PASS/PASS_WITH_WARN, AI rate 61.0, defensive hits 1",
+      "status": "PASS",
+      "detail": "def=1"
+    },
+    {
+      "id": "WG:Supplementary_Table_S2_HealthReports.md",
+      "claim": "writing-gate PASS/PASS_WITH_WARN, AI rate 63.1, defensive hits 0",
+      "status": "PASS",
+      "detail": "def=0"
+    },
+    {
+      "id": "WG:Supplementary_Table_S3_HealthReports.md",
+      "claim": "writing-gate PASS/PASS_WITH_WARN, AI rate 66.6, defensive hits 0",
+      "status": "PASS",
+      "detail": "def=0"
+    },
+    {
+      "id": "WG:Supplementary_Table_S4_HealthReports.md",
+      "claim": "writing-gate PASS/PASS_WITH_WARN, AI rate 64.3, defensive hits 0",
+      "status": "PASS",
+      "detail": "def=0"
+    },
+    {
+      "id": "WG:Supplementary_Table_S5_HealthReports.md",
+      "claim": "writing-gate PASS/PASS_WITH_WARN, AI rate 64.5, defensive hits 0",
+      "status": "PASS",
+      "detail": "def=0"
+    },
+    {
+      "id": "WC:Manuscript_en_v4.1_HealthReports.md",
+      "claim": "writing_check 破折号 0 and 分号 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "WC:Supplementary_Table_S2_HealthReports.md",
+      "claim": "writing_check 破折号 0 and 分号 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "WC:Supplementary_Table_S3_HealthReports.md",
+      "claim": "writing_check 破折号 0 and 分号 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "WC:Supplementary_Table_S4_HealthReports.md",
+      "claim": "writing_check 破折号 0 and 分号 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "WC:Supplementary_Table_S5_HealthReports.md",
+      "claim": "writing_check 破折号 0 and 分号 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "PQG:log",
+      "claim": "paper_quality_gate PASS 100/100 (innovation 40, academic 30, quality 30)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "PQG:report",
+      "claim": "Quality_gate_report.md PASS 100/100",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S1",
+      "claim": "194 lines, LF chars 36,772, bytes 37,048",
+      "status": "PASS",
+      "detail": "194/36772/37048"
+    },
+    {
+      "id": "S2",
+      "claim": "abstract 238 without labels / 244 with labels (<=245)",
+      "status": "PASS",
+      "detail": "(238, 244)"
+    },
+    {
+      "id": "S3",
+      "claim": "sections 290/914/1,335/693 sum to main 3,232",
+      "status": "PASS",
+      "detail": "{'Introduction': 290, 'Data and methods': 914, 'Results': 1335, 'Discussion': 693, 'Data Availability Statement': 53, 'Ethics Statement': 28, 'References': 446, 'Figure Legends': 164}"
+    },
+    {
+      "id": "S4",
+      "claim": "What this paper adds 167 + main 3,232 = 3,399 <= 3,500 (margin 101)",
+      "status": "PASS",
+      "detail": "(167, 3399)"
+    },
+    {
+      "id": "S5",
+      "claim": "keywords 7 (3-10 allowed)",
+      "status": "PASS",
+      "detail": "[\"workers' compensation\", 'occupational injuries', 'occupational fatalities', 'surveillance', 'administrative data', 'data quality', 'Canada']"
+    },
+    {
+      "id": "S6",
+      "claim": "17 Vancouver references numbered 1-17 (<=50)",
+      "status": "PASS",
+      "detail": "17"
+    },
+    {
+      "id": "S7",
+      "claim": "all 17 references cited, first-appearance order 1-17",
+      "status": "PASS",
+      "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]"
+    },
+    {
+      "id": "S8",
+      "claim": "3 Health Reports self-citations (refs 12/13/17) containing Christopher 2024, Liu 2026, Antonipillai 2024",
+      "status": "PASS",
+      "detail": "['12. Christopher G, Biswas A, Lang JJ, Pr', '13. Liu L, Contreras G, Thompson W. Suic', '17. Antonipillai V, Ng E, Baumann A, Cre']"
+    },
+    {
+      "id": "S9",
+      "claim": "4 main tables numbered 1-4 + 3 figure legends = 7 display items; no Table 5/6",
+      "status": "PASS",
+      "detail": "(['1', '2', '3', '4'], 3)"
+    },
+    {
+      "id": "B:Manuscript_en_v4.1_HealthReports.md",
+      "claim": "identity token scan 0 hits",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "B:Supplementary_Table_S2_HealthReports.md",
+      "claim": "identity token scan 0 hits",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "B:Supplementary_Table_S3_HealthReports.md",
+      "claim": "identity token scan 0 hits",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "B:Supplementary_Table_S4_HealthReports.md",
+      "claim": "identity token scan 0 hits",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "B:Supplementary_Table_S5_HealthReports.md",
+      "claim": "identity token scan 0 hits",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "B:chinese",
+      "claim": "no Chinese characters in manuscript",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B:todo",
+      "claim": "no TODO/TBD/XXX placeholders",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B:old",
+      "claim": "no v3/v4 old wording residues (11 items)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "L1",
+      "claim": "verify_en_v4_1 PASS 75/0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "L2",
+      "claim": "numbers reconciliation PASS 168/0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "L3",
+      "claim": "Gate A v4.1 proof verify PASS (21 checks, 0 fail)",
+      "status": "PASS",
+      "detail": "{'summary': 'PASS', 'checks_total': 21, 'checks_failed': 0}"
+    },
+    {
+      "id": "L4",
+      "claim": "STROBE v4.1 Reported 28/29 = 96.6% (>=95%)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "L5",
+      "claim": "new-rule files exist in stage 3 dir: 论证链自检.md, AI使用记录.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "L6",
+      "claim": "new-rule files have no ； and no ——",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "L7",
+      "claim": "verify_new_rule_files PASS (49 checks, 0 fail)",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

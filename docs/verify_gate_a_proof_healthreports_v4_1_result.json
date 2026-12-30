@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-12-30 16:59:40",
+  "checks_total": 21,
+  "checks_passed": 21,
+  "checks_failed": 0,
+  "docx_sha256": "3fd196e4fc821606a781fde8c5bc89d505b9f80be9984695ef6ed0c1c8951f93",
+  "docx_bytes": 1497925,
+  "pdf_sha256": "689991511000b8465182073a88b498c02d77553700f74f8c323490d46e1e34ed",
+  "pdf_bytes": 691670,
+  "source_sha256": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa",
+  "summary": "PASS",
+  "checks": [
+    {
+      "name": "source_sha256_51719078",
+      "ok": true,
+      "detail": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa"
+    },
+    {
+      "name": "source_lines_194_bytes_37048",
+      "ok": true,
+      "detail": "(194, 37048)"
+    },
+    {
+      "name": "pdf_pages_20",
+      "ok": true,
+      "detail": "20"
+    },
+    {
+      "name": "page_size_a4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_core_author_empty_blinded",
+      "ok": true,
+      "detail": "''"
+    },
+    {
+      "name": "docx_no_tracked_changes_comments",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "footer_once_per_page",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "line_numbers_continuous_2_to_423",
+      "ok": true,
+      "detail": "{'count': 422, 'first': [2, 3, 4, 5], 'last': [420, 421, 422, 423]}"
+    },
+    {
+      "name": "md_tables_4_docx_tables_4",
+      "ok": true,
+      "detail": "(4, 4)"
+    },
+    {
+      "name": "table_cells_match_markdown",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "table_cells_nonempty_239",
+      "ok": true,
+      "detail": "239"
+    },
+    {
+      "name": "table_dims_11x4_10x13_5x6_7x5",
+      "ok": true,
+      "detail": "[(11, 4), (10, 13), (5, 6), (7, 5)]"
+    },
+    {
+      "name": "figures_one_image_on_pages_18_19_20",
+      "ok": true,
+      "detail": "[(17, 0), (18, 1), (19, 1), (20, 1)]"
+    },
+    {
+      "name": "english_figure_source_Figure1_AJIM.png",
+      "ok": true,
+      "detail": "bc73b2b850659971ffcf13679824046743f80f71abbfb6705fe17cc8d1b18000"
+    },
+    {
+      "name": "english_figure_source_Figure2_AJIM.png",
+      "ok": true,
+      "detail": "db804a0e04f1fa1dee210e0990df856f49821ac3f5b0df56a40196cb5664af98"
+    },
+    {
+      "name": "english_figure_source_Figure3_AJIM.png",
+      "ok": true,
+      "detail": "4dda803c9b8fb6d9b2d5a4616bfea94ebd7695a33b0f29fbf6f5db8e2cc4a5ce"
+    },
+    {
+      "name": "page_content_anchors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_template_and_internal_markers",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_cjk_text_in_pdf",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "v4_1_specific_strings_present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "source_sha256_unchanged_after",
+      "ok": true,
+      "detail": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa"
+    }
+  ]
+}

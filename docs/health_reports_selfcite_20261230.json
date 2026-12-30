@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-12-30",
+  "journal": "Health Reports",
+  "issn": "0840-6529",
+  "eissn": "1209-1367",
+  "publisher": "Statistics Canada",
+  "search_method": "PubMed E-utilities via search_pubmed: (1) \"Health Rep\"[journal] AND (occupational OR \"work-related\" OR industry OR employment) AND (2021:2026[dp]) -> 32 records; (2) \"Health Rep\"[journal] AND (injury OR injuries OR \"workers' compensation\" OR surveillance OR \"administrative data\") AND (2020:2026[dp]) -> 136 records relevance-sorted; (3) \"Health Rep\"[journal] AND (occupational OR \"workers' compensation\" OR \"work-related injury\" OR workplace) -> 793 records",
+  "finding": "近 5 年 Health Reports 无直接针对加拿大工伤补偿（AWCBC/NWISP）受理计数、长期趋势或测量审计的论文（仅 2007 年 Wilkins 与 Mackenzie 的 Work injuries 与 2003 年 Repetitive strain injury，均超出近 5 年窗口）。按全局规则 23（该刊近 5 年确无相关文章时写明检索式与原因，改用最接近主题的 3 条真实文章替代）选 3 条并入正文，另 1 条留档。",
+  "selected": [
+    {
+      "key": "Liu2026",
+      "citation_vancouver": "Liu L, Contreras G, Thompson W. Suicide mortality by occupation and industry in Canada: A population-based study, 2016 to 2023. Health Rep. 2026;37(12):20-39. doi:10.25318/82-003-x202601200002-eng",
+      "pmid": "43197712",
+      "doi": "10.25318/82-003-x202601200002-eng",
+      "volume": "37",
+      "issue": "12",
+      "pages": "20-39",
+      "pubdate": "2026-12-16",
+      "verify_method": "cite_verify(pmid=43197712) -> ok, all metadata-match pass (title similarity 1, authors, year 2026, venue Health Reports, pages 20-39); evidence ev-342de5ccec89; PubMed page 2026-12-30 direct read shows no retraction notice",
+      "retraction_check": "unknown (DataCite DOI, Crossref returned no record; not evidence of cleanliness)",
+      "use": "Introduction and Discussion: occupation/industry variation in work-related mortality in Canada, supporting occupation/industry-stratified surveillance and the 2025 occupation/industry structure analyses"
+    },
+    {
+      "key": "Antonipillai2024",
+      "citation_vancouver": "Antonipillai V, Ng E, Baumann A, Crea-Arsenio M, Kohen D. Work precarity, employment characteristics and health among Canada's long-term care and seniors' home workers during the COVID-19 pandemic. Health Rep. 2024;35(2):3-16. doi:10.25318/82-003-x202400200001-eng",
+      "pmid": "38411496",
+      "doi": "10.25318/82-003-x202400200001-eng",
+      "volume": "35",
+      "issue": "2",
+      "pages": "3-16",
+      "pubdate": "2024-02-21",
+      "verify_method": "cite_verify(pmid=38411496) -> ok, all metadata-match pass; evidence ev-c595a185e14e; PubMed page 2026-12-30 direct read shows no retraction notice",
+      "retraction_check": "unknown (DataCite DOI, Crossref returned no record)",
+      "use": "Discussion: employment precarity and working conditions shape worker health and reporting, supporting the limitations of accepted-count series and the structural mismatch interpretation"
+    },
+    {
+      "key": "Christopher2024",
+      "citation_vancouver": "Christopher G, Biswas A, Lang JJ, Prince SA. Occupational and sex differences in active commuting among Canadian workers from 2006 to 2016. Health Rep. 2024;35(9):3-15. doi:10.25318/82-003-x202400900001-eng",
+      "pmid": "39292856",
+      "doi": "10.25318/82-003-x202400900001-eng",
+      "volume": "35",
+      "issue": "9",
+      "pages": "3-15",
+      "pubdate": "2024-09-18",
+      "verify_method": "cite_verify(pmid=39292856) -> ok, all metadata-match pass; evidence ev-a8406b094d8f; PubMed page 2026-12-30 direct read shows no retraction notice",
+      "retraction_check": "unknown (DataCite DOI, Crossref returned no record)",
+      "use": "Introduction and Discussion: occupational and sex heterogeneity among Canadian workers over time, supporting occupation-stratified structure and jurisdictional differences discussion"
+    },
+    {
+      "key": "Biswas2023",
+      "citation_vancouver": "Biswas A, Chen C, Prince SA, Smith PM, Mustard CA. Daily accelerometer-measured physical activity patterns and associations with cardiometabolic health among Canadian working adults. Health Rep. 2023;34(3):15-29. doi:10.25318/82-003-x202300300002-eng",
+      "pmid": "36921073",
+      "doi": "10.25318/82-003-x202300300002-eng",
+      "volume": "34",
+      "issue": "3",
+      "pages": "15-29",
+      "pubdate": "2023-03-15",
+      "verify_method": "cite_verify(pmid=36921073) -> ok, all metadata-match pass; evidence ev-7d7ffa10ceb9; PubMed page 2026-12-30 direct read shows no retraction notice",
+      "retraction_check": "unknown (DataCite DOI, Crossref returned no record)",
+      "use": "Archived alternate candidate (working-adult health surveillance); not required for the 3-citation minimum"
+    }
+  ],
+  "self_citation_count": 3,
+  "requirement": ">=3 target journal articles",
+  "satisfied": true,
+  "notes": "DataCite DOIs (10.25318/...) are not in Crossref, so cite_batch returned unchecked=4 and retraction_check returned unknown=4. Verification used PubMed (cite_verify) instead; all 4 passed metadata match. Retraction status is unknown for these DataCite DOIs, not clean."
+}

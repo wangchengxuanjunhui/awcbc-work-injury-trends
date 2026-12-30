@@ -1,0 +1,75 @@
+## Answers to four gate questions
+
+**1. Contribution in one sentence:** The manuscript provides a measurement audit of the two headline NWISP accepted-count series across 12 Canadian compensation jurisdictions, using national trends, jurisdiction-level change, exact 2024 NWISP–KSM reconciliation, 2025 structural mismatch, and external LFS/KSM benchmarks. The evidence actually shown supports this contribution: Tables 1–4 and the described supplementary tables contain the comparisons needed for the audit claim. The contribution is not causal or risk-estimating, and the text explicitly says so.
+
+**2. Benchmark comparison:** It is substantially stronger than a plain national endpoint table, one NWISP table alone, or an aggregate count analysis without jurisdiction reconciliation. The main analysis includes the appropriate comparisons: within-series trend sensitivities, 2024 cross-source closure by jurisdiction, 2025 four-dimension structure, convergence/concentration tests, and external employment and work-absence benchmarks. The 2024 exact closure checks are the strongest part and go well beyond a routine descriptive trend report.
+
+**3. Conclusions vs evidence:** The core conclusion — that these are compensation-acceptance counts, not incidence, and that versioning, suppression and definitions limit interpretation — follows from the evidence. The manuscript generally avoids causal or prevention-effect claims. Two weaker inferences should be tightened: the LFS work-absence comparison is not a direct work-injury benchmark, and the implied-FTE arithmetic depends on one-decimal KSM rates that are not discussed in the main text. Competing explanations are handled reasonably: the Discussion lists disease acceptance among older workers, institutional/definitional change, economic structure, and a version/duplication explanation for 2024.
+
+**4. Health Reports scope and format:** This fits the Methodological Insights scope: it is a Canadian national/provincial administrative-data quality audit concerned with definitions, suppression, versioning and structural mismatch. Based on the supplied counts, the format meets the hard limits: main text 3,485 words; abstract 244 words without labels but 250 with labels; 7 keywords; 4 tables plus 3 figures = 7 display items; 17 Vancouver-style references; the four required level-one headings; passive voice; a What this paper adds box; and a Discussion with minimal numbers and no policy recommendations. It would likely be sent for review.
+
+## Upgrade vs the AJIM rejection (is it substantive?)
+
+Yes, the upgrade is substantive rather than cosmetic. U1 is a real repositioning: the manuscript now asks what the two official count series can and cannot measure rather than mainly reporting a trend association. U2 reduces the display burden and reorganizes sensitivity material appropriately. U3 is the main substantive addition: the 2024 NWISP–KSM jurisdiction-level closure, implied-FTE check against LFS employment, LFS work-absence comparison, and KSM rate comparison provide independent tests that the previous version lacked. Because the AJIM rejection was an editor-screen rejection without reviewer comments, it is not possible to know whether this fully addresses the reason, but the Health Reports version is methodologically stronger and better targeted.
+
+## Arithmetic and internal consistency check
+
+The principal arithmetic checks hold:
+
+- 528 = 44 × 12; 396 = 33 × 12; 55 = 21 + 25 + 9.
+- 479,558 to 273,076: (273,076 − 479,558)/479,558 = −43.06%.
+- 758 to 970: (970 − 758)/758 = +27.97%.
+- 17.842 to 35.521: 35.521/17.842 = 1.9909, i.e. +99.09%.
+- 342,714 − 267,199 = 75,515; 71,781 + 2,960 + 774 = 75,515.
+- 143,562 / 71,781 = 2.000; 5,920 / 2,960 = 2.000.
+- 1,046 − 1,042 = 4.
+- 273,076 vs 274,022: (273,076 − 274,022)/274,022 = −0.35%.
+- 35.521 vs 38.574: (35.521 − 38.574)/38.574 = −7.91%.
+- 123 + 67 = 190; 190/212 = 89.62%.
+- 560/970 = 57.73%; 11,863/273,076 = 4.34%.
+- 620/970 = 63.92%; 101,179/273,076 = 37.05%; 64,281/273,076 = 23.54%.
+- 469/970 = 48.35%; 85,488/273,076 = 31.31%.
+- 4,382.0 to 1,298.6 is a 70.37% decline.
+- 11.96/8.15 = 1.47×; 0.46/0.25 = 1.84× reported as 1.86× using unrounded values; 5.98/8.15 = 0.73×; 0.23/0.25 = 0.92× reported as 0.93× using unrounded values.
+- ON 2024 rise from 72,027 to 143,562 = 99.32%; NL 2024 rise from 3,176 to 5,920 = 86.40%.
+- Table 2 jurisdictional sums are consistent: 2025 lost-time claims sum to 273,076; 2025 visible fatality cells sum to 968, leaving 2 suppressed from Yukon to reconcile to 970.
+
+The abstract numbers all appear in the text or tables. The endpoint arithmetic and cross-source closure are internally consistent. Regression coefficients and bootstrap intervals cannot be independently recomputed from the manuscript alone without the raw panel, but the supplied reconciliation and the internal consistency of the reported scenarios do not reveal an arithmetic contradiction.
+
+One transparency limitation is that Table 3 aggregates the “Other 9 jurisdictions” rather than listing them cell by cell, and the 2024 fatality reconciliation appears only in a note, not in a table. The exact jurisdiction-by-jurisdiction closure is asserted and supported by the arithmetic, but the main display does not make every cell visible.
+
+## Health Reports format and scope check
+
+The format appears compliant on the supplied counts. The abstract is borderline: the provided word count is 244 without labels and 250 with labels. Health Reports requires ≤250 words, so this is acceptable but fragile. References are numbered in first-appearance order, use superscript Vancouver style, and total 17, under the limit of 50. No AJIM self-citations remain. The three Health Reports self-citations are present and are at least substantively used as contextual worker-health evidence. The main text has no subheadings inside the four required sections. The Discussion contains only minimal non-year numbers and no policy recommendations; the repeated word “require” concerns methodological conditions, not policy. The What this paper adds box is present. The data availability and ethics statements are consistent with aggregate public data. The main scope concern is minor: the LFS work-absence and implied-FTE comparisons need precise terminology to remain within a descriptive audit rather than appearing as an incidence-style validation.
+
+## Problems (P0 / P1 / P2)
+
+**No P0 remains.**
+
+**P1**
+
+1. **Terminology conflict on rates.** In the Data and methods section, the manuscript states that “NWISP provides no full-time-equivalent employment denominator, so rates per 100,000 workers are not computed.” Later it reports “claims per 100,000 employed persons” using LFS employment. This is not necessarily fatal, but it is a visible internal contradiction: an employment-denominated count is reported even though the earlier statement says such rates are not computed. The text should distinguish “NWISP rates per FTE” from “external LFS employed-person-denominated counts.”
+
+2. **Implied-FTE arithmetic needs its assumptions stated in the main text.** The 11.96 million and 0.46 million implied FTE values for ON and NL depend on KSM lost-time injury rates with one-decimal precision and on the assumption that the KSM rate numerator matches the KSM lost-time claim count. The manuscript does not state the rounding bounds or the numerator-definition match in the main text. If the rate is rounded to one decimal, the bounds still exceed LFS employment for ON and NL, so the conclusion is likely robust, but the main text should disclose the uncertainty.
+
+3. **LFS work-absence comparison is not a direct work-injury benchmark.** The Discussion says independent benchmarks did not indicate that the claims series tracks underlying work absence, but the LFS table covers illness or disability absence, not work-related injury absence, and counts persons rather than FTE. The limitation is acknowledged, but the wording in the Discussion slightly overstates what this comparison can show. This should be rephrased as a general contextual divergence, not evidence about the claims series itself.
+
+**P2**
+
+1. **Abstract is exactly at the word limit with labels.** Trimming a few words would remove an avoidable formatting risk.
+2. **“No evidence of convergence was found”** should be softened to “no statistically detectable convergence” or “no evidence of convergence, with limited power,” because the intervals include zero and the tests are descriptive.
+3. **Table 3 visibility.** The “Other 9 jurisdictions” row does not display the cell-level values needed to verify the exact closure claim from the main table alone. A supplementary cell-by-cell 2024 NWISP–KSM table should be provided, including the fatality comparison and the Yukon cell.
+4. **The 2025 provisional status** is handled in the text, but the abstract does not mention it. Given that the 2025 anomaly-return claim partly relies on provisional values, a brief qualifier in the abstract would help.
+5. **Public-source search for explanations** is mentioned but not described. A sentence in the methods clarifying that the search was not a formal systematic review would strengthen transparency.
+
+## Verdict
+
+**Minor revision**
+
+**No P0 remains.** The manuscript is arithmetically sound, appropriately scoped for Health Reports, and substantively stronger than the AJIM version. The required fixes are wording, transparency, and supplementary-display improvements rather than reanalysis.
+
+## Top 3 fixes
+
+1. Harmonize denominator terminology: clearly distinguish “NWISP FTE-denominated rates” from “LFS employed-person-denominated counts,” and ensure the Data and methods statement does not conflict with the Results.
+2. Add the KSM implied-FTE assumptions and one-decimal rounding bounds to the main text or a visible table note, and revise the LFS work-absence conclusion to acknowledge that the LFS measure is not a direct work-injury benchmark.
+3. Trim the abstract safely below 250 words, add a provisional-2025 qualifier, and provide a cell-by-cell 2024 NWISP–KSM supplementary table, including fatalities and Yukon, to make the exact closure fully auditable.

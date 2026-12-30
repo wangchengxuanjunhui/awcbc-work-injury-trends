@@ -1,0 +1,92 @@
+## v3 -> v4 fix verification
+
+**Must-fix items (9)**
+
+1. *Unit contradiction* — **Fixed**. Data and methods now states: “NWISP provides no full-time-equivalent employment denominator, so FTE-based rates are not computed; counts per 100,000 employed persons using LFS employment are reported only as an external benchmark.”
+2. *Discussion EV1 summary* — **Fixed**. Discussion now reads: “LFS work absence rose in most provinces while accepted claims fell in half of provinces… LFS absence covers all illness or disability, not work injuries, and serves as context only.”
+3. *Implied FTE rounding interval/shared-base* — **Fixed**. Results now includes “11.48 to 12.48 million and 0.44 to 0.47 million, assuming that the KSM rate and the NWISP count share the same FTE base.”
+4. *Word-limit safety* — **Fixed** as reported. Main text + What this paper adds box = 3,492 words; I cannot independently recount from the manuscript text, but the reported count is below 3,500.
+5. *Abstract rewrite* — **Fixed**. It includes “the 2025 values were provisional and the through-2023 subseries the main sensitivity” and “although power was limited.”
+6. *Ratio labelled non-epidemiological* — **Fixed**. Methods states: “non-epidemiological administrative ratio, not a fatality probability, a case-fatality rate or deaths per 100,000 workers.”
+7. *LFS caveat* — **Fixed** in Data and methods and Discussion.
+8. *EV2 multiples* — **Fixed**. Results reports “1.47 and 1.86 times LFS employment.”
+9. *Title page, funding, Excel tables/figures, cover letter, repository sync* — **Not yet implemented**; these remain pre-submission items and are not present in the double-anonymized manuscript. This is **pending, not a text fix**.
+
+**Minor items (8)** — All adopted: ON slope wording now says “shallower by about 0.44 percentage points”; EV1 windows are specified; “return to baseline” wording replaced; “noted without jurisdiction-level reconciliation” added; abstract has power limitation; Supplementary Table S5 is cited at Results; “targeted public-source search, not a systematic review” appears; S2 note states pre-pandemic context.
+
+No new substantive error was introduced by the v4 fixes, though I note two transparency items below.
+
+## Answers to four gate questions
+
+**1. Contribution in one sentence.**  
+The paper provides a transparent, reproducible audit that the two official AWCBC NWISP acceptance-count series measure different, non-interchangeable aspects of compensation acceptance, evidenced by opposing trend directions, exact jurisdiction-level 2024 NWISP–KSM reconciliation, and structural mismatch across age, event, industry, and occupation in 2025. This is supported by the evidence shown.
+
+**2. Strength versus simplest benchmark, and comparisons.**  
+The analysis goes well beyond a simple table read: it adds shared-window trends, moving-block bootstrap and Newey-West intervals, 14 sensitivity scenarios, convergence tests, concentration statistics, external LFS benchmarks, KSM cross-source checks, and implied-FTE arithmetic. The main comparison is appropriate: 1993–2025 shared window, through-2023 subseries as sensitivity, KSM-corrected 2024, and external employment/absence benchmarks are all present.
+
+**3. Do conclusions exceed the evidence?**  
+No. The paper repeatedly states that accepted counts describe compensation acceptance rather than incidence, that the ratio is administrative, that LFS absence covers all illness or disability and is context only, that KSM rates are 2024-only and one-decimal, and that implied FTE depends on a shared-base assumption. There is no causal or prevention-effect overreach. One minor presentational issue is that the PE/YT fatality net contribution of +8 is an arithmetic residual from total constraints, but it is not labelled as such.
+
+**4. Would Health Reports send it for review / accept scope?**  
+Yes. It fits Methodological Insights: a data-quality audit of administrative counts, with clear relevance to Canadian national/provincial administrative data and sharing of methodological information. Hard requirements appear met: abstract ≤250 words with four fixed headings; 7 keywords; 4 tables + 3 figures = 7 display items; 17 references in Vancouver superscript; passive/third-person voice; What this paper adds box; no policy recommendations; STROBE cited. The only scope/format reservations are minor and submission-package related.
+
+## Arithmetic and internal consistency check
+
+Recomputations pass. Key checks:
+
+- 528 = 44 × 12; 396 = 33 × 12; 55 X cells = 21 + 25 + 9.
+- Lost-time claims: (273,076 − 479,558) / 479,558 = −43.06%.
+- Fatalities: (970 − 758) / 758 = +27.97%.
+- Count ratio: (35.521 − 17.842) / 17.842 = +99.09%.
+- 2024 NWISP–KSM lost-time claims: 342,714 − 267,199 = 75,515; 71,781 + 2,960 + 774 = 75,515; 143,562 / 71,781 = 2.000; 5,920 / 2,960 = 2.000.
+- Fatalities: 1,046 − 1,042 = 4, matching Yukon 2024 count.
+- 2025 vs 2023 lost-time claims: (273,076 − 274,022) / 274,022 = −0.35%.
+- 2025 ratio vs 2023: (35.521 − 38.574) / 38.574 = −7.91%.
+- National fatality net: 123 + 67 = 190; 190 / 212 = 89.62%.
+- 2025 structure: 560 / 970 = 57.73%; 11,863 / 273,076 = 4.34%; 620 / 970 = 63.92%; 101,179 / 273,076 = 37.05%; 64,281 / 273,076 = 23.54%; 469 / 970 = 48.35%; 85,488 / 273,076 = 31.31%.
+- External denominator: (1,298.6 − 4,382.0) / 4,382.0 = −70.37%.
+- Implied FTE ratios: 11.96 / 8.15 = 1.47; 0.46 / 0.25 = 1.86; 5.98 / 8.15 = 0.73; 0.23 / 0.25 = 0.93.
+- ON/NL 2024 rises: (143,562 − 72,027) / 72,027 = 99.32%; (5,920 − 3,176) / 3,176 = 86.40%.
+- Abstract numbers match text/Tables 1–4; Table 3 closure and S5 crosswalk are internally consistent with the manuscript.
+
+## Health Reports format and scope check
+
+- Structured abstract: Background, Data and methods, Results, Interpretation present; reported ≤250 words.
+- Keywords: 7.
+- Display items: 4 tables + 3 figures = 7.
+- References: 17, Vancouver superscript, first-appearance order, 3 Health Reports self-citations.
+- Main text + box reported 3,492 ≤ 3,500.
+- Passive/third-person style, no first-person pronouns.
+- Discussion has minimal numbers and no policy recommendations.
+- STROBE cited; checklist evidence passed 96.6% of applicable items, with funding pending.
+- What this paper adds box present.
+- Double-anonymized: repository URL withheld to title page.
+
+Minor format caution: Data Availability Statement and Ethics Statement are additional heading-like blocks beyond the four main level-one headings. This is likely acceptable, but should be confirmed against the journal’s final formatting instructions.
+
+## Problems (P0 / P1 / P2)
+
+**P0**  
+None found. **No P0 remains.**
+
+**P1**  
+1. **Mandatory pre-submission package not yet complete.** Separate title page, funding statement, cover letter, separate Excel tables/figures with source data, and public repository sync are still pending. Funding also closes STROBE item 22, currently marked partial. These do not affect the manuscript’s scientific content but are required before submission.
+
+**P2**  
+1. **PE/YT +8 fatality net contribution should be labelled as “residual/implied”** rather than appearing as a directly counted quantity. The manuscript says “the non-comparable PE and YT +8,” but this is derived from national totals minus comparable jurisdictions.
+2. **Top-three share and HHI endpoints lack explicit years** in Results text. Add the endpoint windows or refer to Supplementary Table S3.
+3. **Fatality sigma slope +0.00313 is reported without a 95% CI**, unlike the other convergence estimates; either add a CI or state it is descriptive only.
+4. **Methods mentions LFS inactivity rate but Results does not use it.** This is not a contradiction, but it should be reported or removed to avoid a dangling variable.
+5. **Word-count treatment unclear.** The reported 3,492 includes main text + What this paper adds box, but it is not explicit whether Data Availability and Ethics statements are included. Clarify before submission.
+
+## Verdict
+
+**Minor revision before submission.**  
+
+**No P0 remains.**
+
+## Top 3 fixes
+
+1. Complete the mandatory U5 pre-submission package: separate title page with funding, cover letter, separate Excel tables/figures with source data, and anonymous repository readback.
+2. Label the PE/YT +8 fatality contribution as a residual derived from total constraints, and add endpoint years for the top-three share and HHI in the Results text.
+3. Clarify word-count inclusion of Data Availability and Ethics statements, and confirm with Health Reports that the What this paper adds box and statement blocks are acceptable under the “only level-one headings” rule.

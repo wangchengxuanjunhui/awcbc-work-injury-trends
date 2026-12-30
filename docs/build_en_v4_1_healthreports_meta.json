@@ -1,0 +1,34 @@
+{
+  "output": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v4.1_HealthReports.md",
+  "output_bytes": 37048,
+  "output_sha256": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa",
+  "source_v4_sha256": "a60fe674c7bf60feab070f6ac8df97db5b6b896603ddebcecbedadb5619927db",
+  "lines": 194,
+  "chars_lf": 36772,
+  "abstract_words_without_labels": 238,
+  "abstract_words_with_labels": 244,
+  "main_text_words": 3232,
+  "what_this_paper_adds_words": 167,
+  "main_plus_box_words": 3399,
+  "main_tables": 4,
+  "figures": 3,
+  "references": 17,
+  "supplementary_pointers": {
+    "Supplementary_Table_S2_HealthReports.md": {
+      "bytes": 2068,
+      "sha256": "072b8d086a4f0d93116c68d9aea93d67f2c8d7eede18c5f1b53d865ecc9975b4"
+    },
+    "Supplementary_Table_S3_HealthReports.md": {
+      "bytes": 3300,
+      "sha256": "f71082af69af78047f8db541a75b26575ac53357526be71f576da4a5bf287815"
+    },
+    "Supplementary_Table_S4_HealthReports.md": {
+      "bytes": 6924,
+      "sha256": "bfc446387714e9f43c6b0f4888e9acc29803240ded86acffe792aafeed0f3310"
+    },
+    "Supplementary_Table_S5_HealthReports.md": {
+      "bytes": 2453,
+      "sha256": "b9827d4e1fb77c611923d143fc0e6544a5683dc2e7cff9617bea4cbfef57c3c6"
+    }
+  }
+}

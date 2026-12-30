@@ -1,0 +1,138 @@
+﻿# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-AWCBC索赔死亡趋势\Manuscript_en_v4.1_HealthReports.md
+- 字数: 36772（段 80）
+- AI 率: 61.0（low）
+- 防御性命中: 1    AI 腔命中: 0
+- 判定: **PASS_WITH_WARN** —— AI 率 61.0 偏高（警告阈值 60）
+
+## 提示项
+- L34  超长句：Work-related injuries and diseases are a…
+- L36  超长句：The 2026 report by Tucker and Keefe comp…
+- L38  超长句：Three gaps remain. First, the two NWISP …
+- L42  超长句：The main data were public aggregate valu…
+- L44  超长句：An accepted lost-time claim is a work-re…
+- L46  超长句：KSM values reproduced in Table 2 (page 1…
+- L48  超长句：National trends used log-linear regressi…
+- L50  超长句：Sensitivity analyses comprised 10 lost-t…
+- …另 24 处提示项（见 --json 完整列表）
+
+## 被密度门控压掉的项（不报，供知情）
+- 对冲词密度：7 次，0.19/千字 — 未达密度门控（单次/低频不处理）
+
+## 段落 AI 率
+- P1 [GREEN] 24.0（143 字）
+- P2 [GREEN] 50.7（166 字）
+- P3 [GREEN] 49.7（70 字）
+- P4 [GREEN] 13.4（11 字）
+- P5 [GREEN] 50.7（190 字）
+- P6 [YELLOW] 56.4（521 字）
+- P7 [GREEN] 36.2（848 字）
+- P8 [GREEN] 47.0（235 字）
+- P9 [GREEN] 49.7（140 字）
+- P10 [GREEN] 28.1（23 字）
+- P11 [GREEN] 41.7（41 字）
+- P12 [GREEN] 24.0（180 字）
+- P13 [GREEN] 24.0（175 字）
+- P14 [GREEN] 24.0（145 字）
+- P15 [GREEN] 34.2（28 字）
+- P16 [GREEN] 24.0（136 字）
+- P17 [GREEN] 20.0（124 字）
+- P18 [GREEN] 24.0（156 字）
+- P19 [GREEN] 19.0（210 字）
+- P20 [GREEN] 18.3（15 字）
+- P21 [GREEN] 9.0（600 字）
+- P22 [GREEN] 10.0（847 字）
+- P23 [GREEN] 9.0（744 字）
+- P24 [GREEN] 23.2（19 字）
+- P25 [GREEN] 9.0（659 字）
+- P26 [GREEN] 9.0（994 字）
+- P27 [GREEN] 19.0（334 字）
+- P28 [GREEN] 16.0（1004 字）
+- P29 [GREEN] 26.0（641 字）
+- P30 [GREEN] 8.0（1114 字）
+- P31 [GREEN] 24.8（886 字）
+- P32 [GREEN] 9.7（702 字）
+- P33 [GREEN] 12.2（10 字）
+- P34 [GREEN] 14.8（1112 字）
+- P35 [GREEN] 23.0（86 字）
+- P36 [GREEN] 24.0（153 字）
+- P37 [GREEN] 23.0（140 字）
+- P38 [GREEN] 23.0（140 字）
+- P39 [GREEN] 23.0（129 字）
+- P40 [GREEN] 9.0（894 字）
+- P41 [GREEN] 17.0（1065 字）
+- P42 [GREEN] 9.8（959 字）
+- P43 [GREEN] 23.0（92 字）
+- P44 [GREEN] 32.5（185 字）
+- P45 [GREEN] 23.0（74 字）
+- P46 [GREEN] 23.0（88 字）
+- P47 [GREEN] 23.0（75 字）
+- P48 [GREEN] 23.0（73 字）
+- P49 [GREEN] 23.0（79 字）
+- P50 [GREEN] 23.0（78 字）
+- P51 [GREEN] 23.0（76 字）
+- P52 [GREEN] 23.0（75 字）
+- P53 [GREEN] 23.0（77 字）
+- P54 [GREEN] 23.0（78 字）
+- P55 [GREEN] 23.0（73 字）
+- P56 [GREEN] 23.8（102 字）
+- P57 [GREEN] 6.2（622 字）
+- P58 [GREEN] 9.0（850 字）
+- P59 [GREEN] 23.0（99 字）
+- P60 [GREEN] 23.0（95 字）
+- P61 [GREEN] 23.0（42 字）
+- P62 [GREEN] 18.0（38 字）
+- P63 [GREEN] 23.0（45 字）
+- P64 [GREEN] 23.0（61 字）
+- P65 [GREEN] 23.0（49 字）
+- P66 [GREEN] 12.0（344 字）
+- P67 [GREEN] 19.5（818 字）
+- P68 [GREEN] 15.6（646 字）
+- P69 [GREEN] 14.4（399 字）
+- P70 [GREEN] 10.1（747 字）
+- P71 [GREEN] 20.5（815 字）
+- P72 [GREEN] 23.0（79 字）
+- P73 [GREEN] 34.2（234 字）
+- P74 [GREEN] 23.0（102 字）
+- P75 [GREEN] 23.0（147 字）
+- P76 [GREEN] 23.0（124 字）
+- P77 [GREEN] 36.5（207 字）
+- P78 [GREEN] 11.0（403 字）
+- P79 [GREEN] 16.2（1126 字）
+- P80 [GREEN] 15.9（13 字）
+- P81 [GREEN] 8.0（1060 字）
+- P82 [GREEN] 11.3（912 字）
+- P83 [GREEN] 8.0（1063 字）
+- P84 [GREEN] 8.0（1246 字）
+- P85 [GREEN] 14.3（730 字）
+- P86 [GREEN] 44.7（30 字）
+- P87 [GREEN] 9.0（360 字）
+- P88 [GREEN] 23.2（19 字）
+- P89 [GREEN] 25.5（212 字）
+- P90 [GREEN] 15.9（13 字）
+- P91 [GREEN] 24.7（183 字）
+- P92 [GREEN] 17.0（106 字）
+- P93 [GREEN] 8.0（319 字）
+- P94 [GREEN] 8.0（236 字）
+- P95 [GREEN] 13.0（184 字）
+- P96 [GREEN] 8.0（253 字）
+- P97 [GREEN] 13.0（179 字）
+- P98 [GREEN] 13.0（198 字）
+- P99 [GREEN] 8.0（216 字）
+- P100 [GREEN] 14.0（134 字）
+- P101 [GREEN] 13.0（199 字）
+- P102 [GREEN] 8.0（210 字）
+- P103 [GREEN] 13.0（200 字）
+- P104 [GREEN] 8.0（290 字）
+- P105 [GREEN] 14.0（154 字）
+- P106 [GREEN] 14.0（164 字）
+- P107 [GREEN] 8.0（268 字）
+- P108 [GREEN] 20.8（17 字）
+- P109 [YELLOW] 55.9（507 字）
+- P110 [YELLOW] 58.9（346 字）
+- P111 [YELLOW] 68.2（293 字）
+
+
+============================================================
+

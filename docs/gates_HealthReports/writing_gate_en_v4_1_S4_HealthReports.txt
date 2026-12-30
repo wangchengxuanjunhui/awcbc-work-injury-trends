@@ -1,0 +1,67 @@
+﻿# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-AWCBC索赔死亡趋势\Supplementary_Table_S4_HealthReports.md
+- 字数: 6771（段 16）
+- AI 率: 64.3（medium）
+- 防御性命中: 0    AI 腔命中: 0
+- 判定: **PASS_WITH_WARN** —— AI 率 64.3 偏高（警告阈值 60）
+
+## 提示项
+- L23  超长句：Note: NWISP lost-time claims are the pub…
+- L34  超长句：Note: Spearman and Pearson correlations …
+- L53  超长句：Note: KSM lost-time injury rates per 100…
+- L66  超长句：Note: Claims per 100,000 employed person…
+
+## 段落 AI 率
+- P1 [GREEN] 49.7（52 字）
+- P2 [GREEN] 50.7（196 字）
+- P3 [GREEN] 24.0（153 字）
+- P4 [GREEN] 41.4（48 字）
+- P5 [GREEN] 26.2（253 字）
+- P6 [GREEN] 23.0（72 字）
+- P7 [GREEN] 23.0（68 字）
+- P8 [GREEN] 23.0（72 字）
+- P9 [GREEN] 23.0（69 字）
+- P10 [GREEN] 23.0（73 字）
+- P11 [GREEN] 23.0（73 字）
+- P12 [GREEN] 23.0（72 字）
+- P13 [GREEN] 23.0（72 字）
+- P14 [GREEN] 23.0（72 字）
+- P15 [GREEN] 23.0（72 字）
+- P16 [GREEN] 23.0（78 字）
+- P17 [GREEN] 21.3（666 字）
+- P18 [GREEN] 47.4（50 字）
+- P19 [GREEN] 28.4（181 字）
+- P20 [GREEN] 36.3（103 字）
+- P21 [GREEN] 28.0（119 字）
+- P22 [GREEN] 23.0（132 字）
+- P23 [GREEN] 36.3（103 字）
+- P24 [GREEN] 23.8（351 字）
+- P25 [GREEN] 40.7（124 字）
+- P26 [GREEN] 27.1（303 字）
+- P27 [GREEN] 23.0（83 字）
+- P28 [GREEN] 23.0（81 字）
+- P29 [GREEN] 23.0（81 字）
+- P30 [GREEN] 23.0（81 字）
+- P31 [GREEN] 23.0（85 字）
+- P32 [GREEN] 23.0（88 字）
+- P33 [GREEN] 23.0（84 字）
+- P34 [GREEN] 23.0（82 字）
+- P35 [GREEN] 23.0（85 字）
+- P36 [GREEN] 23.0（85 字）
+- P37 [GREEN] 23.0（96 字）
+- P38 [GREEN] 43.9（164 字）
+- P39 [GREEN] 23.3（831 字）
+- P40 [GREEN] 39.7（75 字）
+- P41 [GREEN] 23.0（107 字）
+- P42 [GREEN] 48.0（35 字）
+- P43 [GREEN] 48.0（35 字）
+- P44 [GREEN] 48.0（35 字）
+- P45 [GREEN] 23.0（46 字）
+- P46 [GREEN] 23.0（50 字）
+- P47 [GREEN] 48.0（35 字）
+- P48 [GREEN] 10.3（560 字）
+
+
+============================================================
+

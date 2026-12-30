@@ -1,0 +1,688 @@
+{
+  "output": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\STROBE_checklist_v4.1_HealthReports.md",
+  "output_bytes": 18611,
+  "output_lines": 71,
+  "manuscript_sha256": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa",
+  "manuscript_lines": 194,
+  "abstract_words_without_labels": 238,
+  "abstract_words_with_labels": 244,
+  "keyword_count": 7,
+  "reference_count": 17,
+  "health_reports_self_citations": 3,
+  "tables": 4,
+  "figures": 3,
+  "main_text_words": 3232,
+  "what_this_paper_adds_words": 167,
+  "rows": 34,
+  "status_counts": {
+    "Reported": 28,
+    "Partial": 1,
+    "Pending": 0,
+    "Not applicable": 5
+  },
+  "applicable_reported_pct": 96.6,
+  "all_items_reported_pct": 82.4,
+  "assertions": {
+    "total": 164,
+    "failed": 0,
+    "fails": [],
+    "checks": [
+      {
+        "name": "manuscript SHA-256 is the frozen v4.1 value",
+        "pass": true
+      },
+      {
+        "name": "manuscript bytes 37048 == 37048",
+        "pass": true
+      },
+      {
+        "name": "manuscript line count 194 == 194",
+        "pass": true
+      },
+      {
+        "name": "abstract uses the four Health Reports headings: Background, Data and methods, Results, Interpretation",
+        "pass": true
+      },
+      {
+        "name": "abstract words without labels 238 == 238",
+        "pass": true
+      },
+      {
+        "name": "abstract words with labels 244 == 244",
+        "pass": true
+      },
+      {
+        "name": "keyword count 7 == 7",
+        "pass": true
+      },
+      {
+        "name": "reference count 17 == 17",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 1",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 2",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 3",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 4",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 5",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 6",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 7",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 8",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 9",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 10",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 11",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 12",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 13",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 14",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 15",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 16",
+        "pass": true
+      },
+      {
+        "name": "reference numbering 17",
+        "pass": true
+      },
+      {
+        "name": "reference 14 is the STROBE statement",
+        "pass": true
+      },
+      {
+        "name": "Health Reports self-citations 3 == 3",
+        "pass": true
+      },
+      {
+        "name": "table caption lines [62, 76, 97, 119]",
+        "pass": true
+      },
+      {
+        "name": "figure legend lines [190, 192, 194]",
+        "pass": true
+      },
+      {
+        "name": "header names the Health Reports v4.1 version",
+        "pass": true
+      },
+      {
+        "name": "title identifies a methodological audit",
+        "pass": true
+      },
+      {
+        "name": "main text words 3232 == 3232",
+        "pass": true
+      },
+      {
+        "name": "What this paper adds box words 167 == 167",
+        "pass": true
+      },
+      {
+        "name": "main text + box 3399 == 3399 (<=3500)",
+        "pass": true
+      },
+      {
+        "name": "main text + box <= 3500 words",
+        "pass": true
+      },
+      {
+        "name": "anchor L3 contains 'a methodological audit'",
+        "pass": true
+      },
+      {
+        "name": "anchor L9 contains '**Background:**'",
+        "pass": true
+      },
+      {
+        "name": "anchor L11 contains 'This descriptive ecological analysis used aggregate counts'",
+        "pass": true
+      },
+      {
+        "name": "anchor L13 contains '**Results:**'",
+        "pass": true
+      },
+      {
+        "name": "anchor L15 contains '**Interpretation:**'",
+        "pass": true
+      },
+      {
+        "name": "anchor L17 contains '**Keywords:**'",
+        "pass": true
+      },
+      {
+        "name": "anchor L34 contains 'population health surveillance in Canada'",
+        "pass": true
+      },
+      {
+        "name": "anchor L36 contains 'Tucker and Keefe'",
+        "pass": true
+      },
+      {
+        "name": "anchor L38 contains 'Three gaps remain'",
+        "pass": true
+      },
+      {
+        "name": "anchor L42 contains 'Table 1 gives accepted lost-time claims from 1982 to 2025'",
+        "pass": true
+      },
+      {
+        "name": "anchor L44 contains 'An accepted lost-time claim is a work-related injury or disease accepted by a compensation agency'",
+        "pass": true
+      },
+      {
+        "name": "anchor L46 contains 'KSM values reproduced in Table 2'",
+        "pass": true
+      },
+      {
+        "name": "anchor L48 contains 'paired moving-block bootstrap'",
+        "pass": true
+      },
+      {
+        "name": "anchor L50 contains 'Sensitivity analyses comprised 10 lost-time claim scenarios'",
+        "pass": true
+      },
+      {
+        "name": "anchor L52 contains 'sigma convergence'",
+        "pass": true
+      },
+      {
+        "name": "anchor L54 contains 'Labour Force Survey'",
+        "pass": true
+      },
+      {
+        "name": "anchor L56 contains 'A descriptive ecological analysis was conducted'",
+        "pass": true
+      },
+      {
+        "name": "anchor L60 contains 'National trends and the fatality-to-lost-time-claim count ratio'",
+        "pass": true
+      },
+      {
+        "name": "anchor L70 contains 'Newey-West (3-year lag)'",
+        "pass": true
+      },
+      {
+        "name": "anchor L72 contains 'All 14 sensitivity scenarios are given in Supplementary Table S2'",
+        "pass": true
+      },
+      {
+        "name": "anchor L74 contains 'Changes across the 12 jurisdictions are shown in Table 2 and Figure 2'",
+        "pass": true
+      },
+      {
+        "name": "anchor L93 contains 'X marks NWISP suppression of cells with values of 3 or less'",
+        "pass": true
+      },
+      {
+        "name": "anchor L95 contains 'Table 3 compares the 2024 NWISP and KSM values'",
+        "pass": true
+      },
+      {
+        "name": "anchor L107 contains 'For fatalities, NWISP 2024 was 1,046'",
+        "pass": true
+      },
+      {
+        "name": "anchor L109 contains 'Supplementary Table S3 presents convergence and concentration'",
+        "pass": true
+      },
+      {
+        "name": "anchor L111 contains 'Table 4 and Figure 3 compare the 2025 structures'",
+        "pass": true
+      },
+      {
+        "name": "anchor L113 contains 'For event, the top fatality category'",
+        "pass": true
+      },
+      {
+        "name": "anchor L115 contains 'Fatalities in information and finance were suppressed as X'",
+        "pass": true
+      },
+      {
+        "name": "anchor L117 contains 'For occupation, trades, transport and equipment operators'",
+        "pass": true
+      },
+      {
+        "name": "anchor L119 contains 'Table 4 Structural mismatch'",
+        "pass": true
+      },
+      {
+        "name": "anchor L128 contains 'Values in parentheses for the Spearman rank correlation'",
+        "pass": true
+      },
+      {
+        "name": "anchor L130 contains 'External comparisons are shown in Supplementary Table S4'",
+        "pass": true
+      },
+      {
+        "name": "anchor L134 contains 'Two official acceptance-count series from 12 Canadian jurisdictions were examined'",
+        "pass": true
+      },
+      {
+        "name": "anchor L136 contains 'Previous Canadian studies have reported'",
+        "pass": true
+      },
+      {
+        "name": "anchor L138 contains 'Several competing explanations are compatible with the results'",
+        "pass": true
+      },
+      {
+        "name": "anchor L140 contains 'This audit has several limitations'",
+        "pass": true
+      },
+      {
+        "name": "anchor L142 contains 'For researchers and data users'",
+        "pass": true
+      },
+      {
+        "name": "anchor L146 contains 'the repository link is provided on the separate title page'",
+        "pass": true
+      },
+      {
+        "name": "anchor L150 contains 'ethics approval was not required'",
+        "pass": true
+      },
+      {
+        "name": "anchor L154 contains \"1. Association of Workers' Compensation Boards of Canada\"",
+        "pass": true
+      },
+      {
+        "name": "anchor L180 contains '14. von Elm E'",
+        "pass": true
+      },
+      {
+        "name": "anchor L186 contains '17. Antonipillai V'",
+        "pass": true
+      },
+      {
+        "name": "anchor L190 contains '**Figure 1**'",
+        "pass": true
+      },
+      {
+        "name": "anchor L192 contains '**Figure 2**'",
+        "pass": true
+      },
+      {
+        "name": "anchor L194 contains '**Figure 3**'",
+        "pass": true
+      },
+      {
+        "name": "L44 carries the screening and missing-cell counts",
+        "pass": true
+      },
+      {
+        "name": "L52 carries the locked analysis plan",
+        "pass": true
+      },
+      {
+        "name": "L52 states the 2025 single-year cross-section",
+        "pass": true
+      },
+      {
+        "name": "L48 carries the bootstrap seed",
+        "pass": true
+      },
+      {
+        "name": "L48 carries the ratio CI method",
+        "pass": true
+      },
+      {
+        "name": "L48 labels the ratio a non-epidemiological administrative ratio",
+        "pass": true
+      },
+      {
+        "name": "L56 removes the FTE-rate contradiction",
+        "pass": true
+      },
+      {
+        "name": "L56 limits counts per 100,000 employed persons to an external benchmark",
+        "pass": true
+      },
+      {
+        "name": "L130 reports the 1.47 and 1.86 multiples",
+        "pass": true
+      },
+      {
+        "name": "L130 reports the implied FTE rounding intervals",
+        "pass": true
+      },
+      {
+        "name": "L130 states the shared FTE base assumption",
+        "pass": true
+      },
+      {
+        "name": "L138 states the 2025 testable implication wording",
+        "pass": true
+      },
+      {
+        "name": "L52 labels the public-source search as targeted and not a systematic review",
+        "pass": true
+      },
+      {
+        "name": "L130 qualifies the 1.47 and 1.86 multiples as calculated from unrounded values",
+        "pass": true
+      },
+      {
+        "name": "L130 limits the KSM rate decline to the 11 jurisdictions with data and L134 repeats the with-data wording",
+        "pass": true
+      },
+      {
+        "name": "L54 names both Pearson and Spearman correlations in Methods",
+        "pass": true
+      },
+      {
+        "name": "L54 drops the inactivity-rate hanging variable",
+        "pass": true
+      },
+      {
+        "name": "L74 reports the +8 as an implied residual",
+        "pass": true
+      },
+      {
+        "name": "L109 gives concentration endpoint years and the fatality sigma 95% CI",
+        "pass": true
+      },
+      {
+        "name": "L72 keeps the through-2023 sensitivity and the 2025 provisional comparison",
+        "pass": true
+      },
+      {
+        "name": "L60 frames the fatality bootstrap interval as pre-specified",
+        "pass": true
+      },
+      {
+        "name": "L48 uses the passive Poisson log-normal CI sentence",
+        "pass": true
+      },
+      {
+        "name": "v4.1 old wording or identity token cleared: 'inactivity rate'",
+        "pass": true
+      },
+      {
+        "name": "v4.1 old wording or identity token cleared: 'were treated as provisional'",
+        "pass": true
+      },
+      {
+        "name": "v4.1 old wording or identity token cleared: 'cross-ranks'",
+        "pass": true
+      },
+      {
+        "name": "v4.1 old wording or identity token cleared: 'This audit examined two official acceptance-count series'",
+        "pass": true
+      },
+      {
+        "name": "v4.1 old wording or identity token cleared: 'These findings are consistent with previous work'",
+        "pass": true
+      },
+      {
+        "name": "v4.1 old wording or identity token cleared: 'This study is a descriptive ecological analysis'",
+        "pass": true
+      },
+      {
+        "name": "v4.1 old wording or identity token cleared: 'the author'",
+        "pass": true
+      },
+      {
+        "name": "v4.1 old wording or identity token cleared: 'sole author'",
+        "pass": true
+      },
+      {
+        "name": "row 1a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 1b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 2 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 3 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 4 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 5 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 6a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 6b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 7 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 8 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 9 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 10 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 11 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12c has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12d has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12e has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 13a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 13b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 13c has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 14a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 14b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 14c has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 15 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 16a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 16b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 16c has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 17 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 18 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 19 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 20 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 21 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 22 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row count 34 == 34",
+        "pass": true
+      },
+      {
+        "name": "STROBE subitem identifiers complete and in order",
+        "pass": true
+      },
+      {
+        "name": "status counts (28, 1, 0, 5) == (28, 1, 0, 5)",
+        "pass": true
+      },
+      {
+        "name": "applicable subitems 29 == 29",
+        "pass": true
+      },
+      {
+        "name": "reported coverage of applicable subitems 96.6 == 96.6",
+        "pass": true
+      },
+      {
+        "name": "reported coverage >= 95%",
+        "pass": true
+      },
+      {
+        "name": "reported share of all 34 subitems 82.4 == 82.4",
+        "pass": true
+      },
+      {
+        "name": "no pipe characters inside row cells",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Chengxuan' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'cumt' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'ORCID' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Xuzhou' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'China University' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'wangchengxuanjunhui' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue '16263597' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'AJIM' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'American Journal of Industrial Medicine' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Manuscript_en_v3' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Manuscript_en_v4_HealthReports' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'build_strobe_v4_healthreports.py' in checklist",
+        "pass": true
+      }
+    ]
+  }
+}

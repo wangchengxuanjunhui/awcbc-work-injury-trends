@@ -1,0 +1,88 @@
+## v3 -> v4 fix verification  
+
+### Must-fix items (9/9 implemented correctly):  
+1. **Data and methods unit contradiction**: Fixed (line 56: "NWISP provides no full-time-equivalent employment denominator, so FTE-based rates are not computed; counts per 100,000 employed persons using LFS employment are reported only as an external benchmark").  
+2. **Discussion EV1 summary**: Fixed (line 134: "LFS work absence rose in most provinces while accepted claims fell in half of provinces; LFS absence covers all illness or disability, not work injuries, and serves as context only").  
+3. **Implied FTE intervals and shared-base assumption**: Fixed (line 130: "implied FTE intervals are 11.48 to 12.48 million and 0.44 to 0.47 million... assuming the KSM rate and the NWISP count share the same FTE base").  
+4. **Word-limit safety**: Fixed (main text 3,325 + box 167 = 3,492 ≤ 3,500; abstract 244 words with labels ≤ 250).  
+5. **Abstract revisions**: Fixed (adds "2025 values were provisional and the through-2023 subseries the main sensitivity" and "although power was limited").  
+6. **Ratio labeling**: Fixed (line 48: "non-epidemiological administrative ratio, not a fatality probability...").  
+7. **LFS absence context**: Fixed (lines 54, 134, S4: "LFS absence covers all illness or disability, not work injuries specifically, and serves only as context").  
+8. **EV2 implied FTE multiples**: Fixed (line 130: "1.47 and 1.86 times LFS employment").  
+9. **Pre-submission items (title page, funding, etc.)**: Partially fixed (not in text yet, but marked as pre-submission U5—no text error).  
+
+### Minor items (8/8 implemented correctly):  
+- ON slope wording: Fixed ("made the estimated annual decline shallower by about 0.44 percentage points").  
+- EV1 windows: Fixed ("ending in 2023, 2024 using published values, and 2025").  
+- "Return to baseline" replacement: Fixed ("anomalous values would not appear in 2025 was consistent with the 2025 values").  
+- What is already known: Fixed ("noted without jurisdiction-level reconciliation").  
+- Abstract "although power was limited": Fixed.  
+- Supplementary Table S5: Added and cited (Results line 95).  
+- "Targeted public-source search": Fixed.  
+- S2 pre-pandemic note: Implemented.  
+
+
+## Answers to four gate questions  
+
+### 1. Contribution in one sentence: Is it supported by the evidence?  
+The study is a rigorous methodological audit of two Canadian workers’ compensation count series (lost-time claims, fatalities), examining trends, cross-source discrepancies, structural mismatch, and external validity—supported by aggregate data reconciliation (528/396 cell validation), 14 sensitivity scenarios, jurisdiction-level crosswalks (Supplementary Table S5), and Statistics Canada/LFS benchmarks.  
+
+### 2. Strength vs. simplest benchmark:  
+The simplest benchmark would be descriptive trend analysis of the two series. This study exceeds it by: (1) **joint auditing** of claims and fatalities (not previously done); (2) **jurisdiction-level cross-source reconciliation** (2024 NWISP-KSM exact closure: 75,515 difference = ON+NL+YT); (3) **structural mismatch analysis** across age/event/industry/occupation (e.g., inverse age ranking); (4) **external validation** with LFS (divergent trends) and employment data; (5) **formal convergence tests** (no evidence of convergence); (6) **sensitivity to anomalies** (2024 jumps excluded in through-2023 subseries). Main analyses include appropriate comparisons (e.g., KSM correction, LFS as context) to address limitations.  
+
+### 3. Do conclusions exceed evidence?  
+**No**: Conclusions are proportionate. Key claims:  
+- "Accepted counts describe compensation acceptance rather than incidence": Supported by discussion of definitional differences (e.g., acceptance practices, exclusion of permanent disability claims without time loss in ON/NL).  
+- "Version differences, suppression, and breakpoints limit comparison": Supported by 2024 NWISP-KSM discrepancy, 55 X-suppressed fatality cells, and unexplained 2022 QC/2024 ON/NL/YT jumps.  
+- "Require reconciliation and explicit definitions": Supported by audit findings (e.g., structural mismatch, divergent trends).  
+Limitations are explicitly acknowledged (e.g., single-year structure, LFS non-work illness, KSM 2024 only, implied FTE assumptions). No causal claims—ecological analysis is framed appropriately.  
+
+### 4. Health Reports scope and hard requirements?  
+**Yes**:  
+- **Word count**: 3,325 main text + 167 box = 3,492 ≤ 3,500.  
+- **Structured abstract**: 244 words with fixed headings (Background/Data/Results/Interpretation).  
+- **Keywords**: 7 (meets 3–10).  
+- **Display items**: 4 tables + 3 figures = 7 (meets ≤7).  
+- **References**: 17 ≤ 50 (Vancouver style, 3 Health Reports self-citations).  
+- **Level-one headings**: Only Introduction/Data/Results/Discussion (no subheadings).  
+- **Passive voice**: Extensive (e.g., "were used," "were conducted").  
+- **What this paper adds**: Present (two parts).  
+- **Discussion**: Minimal numbers (12, 40%, 55) and no policy recommendations.  
+- **STROBE**: 28/34 sub-items passed (96% applicable coverage, 1 partial funding item).  
+- **Methodological Insights scope**: Aligns with Health Reports’ focus on data quality, definitional issues, and cross-source reconciliation.  
+
+
+## Arithmetic and internal consistency check  
+
+All key numbers reconcile perfectly (verified by user’s `check_numbers_en_v4_HealthReports.py` with 0 failures):  
+- **Cell counts**: 528 lost-time claims (44×12), 396 fatalities (33×12), 55 X cells (PE21+YT25+NT/NU9).  
+- **Trends**: 479,558→273,076 (-43.06%), 758→970 (+27.97%), ratio 17.84→35.52 (+99.09%).  
+- **2024 crosswalk**: NWISP-KSM difference = 75,515 (ON71,781+NL2,960+YT774); fatalities difference = 4 (YT).  
+- **2025 structure**: 560/970 fatalities (65+), 101,179/273,076 lost-time claims (bodily reaction), etc.  
+- **Abstract-text alignment**: All abstract numbers (e.g., -43.06%, +27.97%, 57.73%) appear in Results.  
+
+
+## Health Reports format and scope check  
+
+All hard requirements are met except **pre-submission items** (title page, funding statement, separate Excel tables/figures, repository sync)—these are marked as U5 and not yet done but do not affect text validity. The manuscript is double-anonymized, uses STROBE, and avoids policy recommendations.  
+
+
+## Problems (P0/P1/P2)  
+
+**No P0 remains** (fatal flaws: none).  
+
+**P1 (major, should fix)**:  
+- **Supplementary table citation**: S5 is cited in Results but not listed in the "Display items" section (user specified ≤7 display items—S5 is supplementary, so acceptable, but clarify in text if needed).  
+
+**P2 (minor/optional)**:  
+- **Keyword count**: Manuscript lists 7 keywords (meets 3–10; no issue).  
+- **STROBE funding**: Item 22 (funding) is partial (in title page, not manuscript text)—add to Data Availability/Ethics if applicable.  
+
+
+## Verdict  
+**Accept** (meets all Health Reports requirements for Methodological Insights).  
+
+## Top 3 fixes  
+1. **Finalize pre-submission items**: Add title page with funding, separate Excel tables/figures, and update repository link in Data Availability (to preserve blinding).  
+2. **Clarify supplementary table role**: Explicitly note S2–S5 are supplementary in the "Display items" section (if required).  
+3. **Address STROBE funding**: Include funding status in the manuscript text (e.g., "No external funding was received") to close STROBE item 22.

@@ -1,0 +1,180 @@
+{
+  "generated": "2026-12-30 16:58:51",
+  "source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v4.1_HealthReports.md",
+  "source_sha256": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa",
+  "source_lines": 194,
+  "source_bytes": 37048,
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\GateA_proof_Manuscript_en_v4.1_HealthReports.docx",
+  "docx_bytes": 1497925,
+  "docx_sha256": "3fd196e4fc821606a781fde8c5bc89d505b9f80be9984695ef6ed0c1c8951f93",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\GateA_proof_Manuscript_en_v4.1_HealthReports.pdf",
+  "pdf_bytes": 691670,
+  "pdf_sha256": "689991511000b8465182073a88b498c02d77553700f74f8c323490d46e1e34ed",
+  "word_pdf_pages": 20,
+  "word_words": 5212,
+  "pdf_pages": 20,
+  "info": {
+    "tables": 4,
+    "figures": 3,
+    "headings": [
+      "Abstract",
+      "What this paper adds",
+      "Introduction",
+      "Data and methods",
+      "Results",
+      "Discussion",
+      "Data Availability Statement",
+      "Ethics Statement",
+      "References",
+      "Figure Legends"
+    ],
+    "table_font_pt": {
+      "Table 1": 8.0,
+      "Table 2": 7.0,
+      "Table 3": 8.0,
+      "Table 4": 8.0
+    }
+  },
+  "docx_paragraphs_nonempty": 82,
+  "docx_tables": 4,
+  "table_rows": [
+    4,
+    13,
+    6,
+    5
+  ],
+  "table_cols": [
+    11,
+    10,
+    5,
+    7
+  ],
+  "table_cells_nonempty": 239,
+  "has_line_numbering": true,
+  "line_number_tokens": 465,
+  "line_number_first": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "line_number_last": [
+    419,
+    420,
+    421,
+    422,
+    423
+  ],
+  "page_map": [
+    {
+      "page": 1,
+      "chars": 1867,
+      "head": "Page 1 of 20 Measuring work-related injury through workers' compensation counts: a 2 methodological audit of accepted lost-time claims and a"
+    },
+    {
+      "page": 2,
+      "chars": 1667,
+      "head": "Page 2 of 20 Interpretation: Accepted counts describe compensation acceptance rather than incidence. 26 Version differences, suppression and"
+    },
+    {
+      "page": 3,
+      "chars": 2068,
+      "head": "Page 3 of 20 Introduction 49 Work-related injuries and diseases are a long-standing concern of population health 50 surveillance in Canada. "
+    },
+    {
+      "page": 4,
+      "chars": 2019,
+      "head": "Page 4 of 20 follows the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) 73 statement.14 74 Data and methods 7"
+    },
+    {
+      "page": 5,
+      "chars": 2171,
+      "head": "Page 5 of 20 national lost-time claims and 1,042 accepted fatalities (381 injury deaths and 661 97 occupational disease deaths), with Yukon "
+    },
+    {
+      "page": 6,
+      "chars": 2248,
+      "head": "Page 6 of 20 the QC 2022 and ON, NL and YT 2024 jumps. Convergence was assessed as sigma 122 convergence (standard deviation of ln values ac"
+    },
+    {
+      "page": 7,
+      "chars": 2455,
+      "head": "Page 7 of 20 reported only as an external benchmark. Intervals are unadjusted crude precision estimates of 147 series fluctuation, not proba"
+    },
+    {
+      "page": 8,
+      "chars": 2472,
+      "head": "Page 8 of 20 19.159) in 1993 and 35.521 (95% CI, 33.351 to 37.833) in 2025, an increase of 99.09% (95% CI, 81.02% to 170 118.96%), peaking a"
+    },
+    {
+      "page": 9,
+      "chars": 2677,
+      "head": "Page 9 of 20 ON claims was −2.66% compared with −3.10% through 2023, so the 2024 outlier made the 197 estimated annual decline shallower by "
+    },
+    {
+      "page": 10,
+      "chars": 2174,
+      "head": "Page 10 of 20 Table 3 Jurisdiction-level comparison of 2024 lost-time claims and fatalities between 218 NWISP and KSM 219 Jurisdiction NWISP"
+    },
+    {
+      "page": 11,
+      "chars": 2187,
+      "head": "Page 11 of 20 time claims and the top lost-time claim age group 9th in fatalities (Spearman −0.218; one top- 241 five overlap). 242 For even"
+    },
+    {
+      "page": 12,
+      "chars": 2440,
+      "head": "Page 12 of 20 Table 4 Structural mismatch across age, event, industry, and occupation in 2025 266 Dimension Top fatality category (n, %) Top"
+    },
+    {
+      "page": 13,
+      "chars": 2211,
+      "head": "Page 13 of 20 Discussion 285 Two official acceptance-count series from 12 Canadian jurisdictions were examined. The two 286 series moved in "
+    },
+    {
+      "page": 14,
+      "chars": 2230,
+      "head": "Page 14 of 20 injuries and diseases would then place most deaths in the disease component with a much 310 older age profile than lost-time c"
+    },
+    {
+      "page": 15,
+      "chars": 1761,
+      "head": "Page 15 of 20 For researchers and data users, the two series support trend description and cross-jurisdiction 334 comparison only when analy"
+    },
+    {
+      "page": 16,
+      "chars": 1841,
+      "head": "Page 16 of 20 3. Ekimci Deniz F, Töreyin ZN, Akgün M. Asymmetric impact of the 2012 Occupational 358 Health and Safety Law on occupational i"
+    },
+    {
+      "page": 17,
+      "chars": 1589,
+      "head": "Page 17 of 20 11. MacEachen E, Hopwood P, Crouch MK. Retirement pension poverty among injured 383 workers with long-term workers' compensati"
+    },
+    {
+      "page": 18,
+      "chars": 568,
+      "head": "Page 18 of 20 Figure Legends 404 405 Figure 1 Annual trends in national accepted lost-time claims, accepted fatalities, and the 406 fatality"
+    },
+    {
+      "page": 19,
+      "chars": 380,
+      "head": "Page 19 of 20 413 Figure 2 Long-term changes in accepted lost-time claims and accepted fatalities across 12 414 jurisdictions. Panel a shows"
+    },
+    {
+      "page": 20,
+      "chars": 323,
+      "head": "Page 20 of 20 419 Figure 3 Comparison of the structure of fatalities and lost-time claims across age, event, 420 industry, and occupation in"
+    }
+  ],
+  "text_checks_total": 73,
+  "text_checks_pass": 73,
+  "text_checks_missing": [],
+  "absent_checks_total": 29,
+  "absent_checks_pass": 29,
+  "absent_checks_failed": [],
+  "all_text_checks_pass": true,
+  "source_unchanged": true,
+  "doc_text_chars": 33177
+}

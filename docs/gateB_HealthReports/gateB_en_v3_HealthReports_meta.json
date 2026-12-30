@@ -1,0 +1,153 @@
+{
+ "deepseek": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 216.3,
+  "requested_at": "2026-12-30T15:38:48",
+  "usage": {
+   "prompt_tokens": 15507,
+   "completion_tokens": 14256,
+   "total_tokens": 29763,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 11917,
+    "safety_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 15507
+  },
+  "error": null,
+  "text_chars": 10174,
+  "text_file": "gateB_en_v3_HealthReports_deepseek_text.txt",
+  "text_bytes": 10264,
+  "text_sha256": "7b287e9761ad5d72f202ef74be81381d413fe77e797a7605cb3c672ccaec32c1",
+  "prompt_file": "gateB_en_v3_HealthReports_prompt_deepseek.txt",
+  "prompt_bytes": 58551,
+  "prompt_sha256": "77d217d13ab532258e05e4ba7c9b05e5e3b0359e8fa46394d3fbb1bb57e15793",
+  "raw_file": "gateB_en_v3_HealthReports_deepseek_raw.json",
+  "raw_bytes": 11034,
+  "raw_sha256": "959388ade0feebde1c856ac56ca1cd29d59a954fef354b75937d0d6664db622a",
+  "text_lines": 75
+ },
+ "kimi": {
+  "provider": "siliconflow",
+  "model": "Pro/moonshotai/Kimi-K2.6",
+  "ok": false,
+  "finish": null,
+  "elapsed_sec": 1800.2,
+  "requested_at": "2026-12-30T15:38:48",
+  "usage": null,
+  "error": "TimeoutError('The read operation timed out')",
+  "text_chars": 0,
+  "text_file": "gateB_en_v3_HealthReports_kimi_text.txt",
+  "text_bytes": 0,
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "prompt_file": "gateB_en_v3_HealthReports_prompt_kimi.txt",
+  "prompt_bytes": 58638,
+  "prompt_sha256": "6b13668b0ff8f9eb2e879d28bd134675e0a7ac38cb2e153bbe1d53e596a28d52",
+  "raw_file": "gateB_en_v3_HealthReports_kimi_raw.json",
+  "raw_bytes": 384,
+  "raw_sha256": "ef3fbd4ba89ba7034cd1ec6ca93ec5fb90b0de9e8993b3d1928288e56f6b9d3d",
+  "text_lines": 0
+ },
+ "glmsf": {
+  "provider": "siliconflow",
+  "model": "zai-org/GLM-5.3",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 420.3,
+  "requested_at": "2026-12-30T15:38:48",
+  "usage": {
+   "prompt_tokens": 15960,
+   "completion_tokens": 37421,
+   "total_tokens": 53381,
+   "completion_tokens_details": {
+    "reasoning_tokens": 34309
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 15960
+  },
+  "error": null,
+  "text_chars": 10841,
+  "text_file": "gateB_en_v3_HealthReports_glmsf_text.txt",
+  "text_bytes": 11013,
+  "text_sha256": "6616dfcbfda2c638e3ae1ae1096cf3d72196899355612c040008683904f7e779",
+  "prompt_file": "gateB_en_v3_HealthReports_prompt_glmsf.txt",
+  "prompt_bytes": 58839,
+  "prompt_sha256": "4261276b2cdf095a1572e065a1d8fc97276b9d61e22c40bf532ea43bb4d45734",
+  "raw_file": "gateB_en_v3_HealthReports_glmsf_raw.json",
+  "raw_bytes": 11778,
+  "raw_sha256": "e0190dbe36d53c85551f37c17f1103d8337810f99ce3550ecfabb0fc5f40d370",
+  "text_lines": 60
+ },
+ "qwen": {
+  "provider": "siliconflow",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 109.2,
+  "requested_at": "2026-12-30T15:38:48",
+  "usage": {
+   "prompt_tokens": 18356,
+   "completion_tokens": 5932,
+   "total_tokens": 24288,
+   "completion_tokens_details": {
+    "reasoning_tokens": 4124
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 18356
+  },
+  "error": null,
+  "text_chars": 6675,
+  "text_file": "gateB_en_v3_HealthReports_qwen_text.txt",
+  "text_bytes": 6711,
+  "text_sha256": "0728e4d876e57c22a396b5746fa3a5931d68112b3eba1cf8287d0cd47800b9ab",
+  "prompt_file": "gateB_en_v3_HealthReports_prompt_qwen.txt",
+  "prompt_bytes": 58584,
+  "prompt_sha256": "1eb2283441b475d1cc7686143ac4de1755966d9aead8efdb01a2a838cdd99101",
+  "raw_file": "gateB_en_v3_HealthReports_qwen_raw.json",
+  "raw_bytes": 7434,
+  "raw_sha256": "ef2d5a61e0f24bcd0606d3b9e6f18f968dafca163ed93a000aa61b079b411c2f",
+  "text_lines": 34
+ },
+ "ling": {
+  "provider": "siliconflow",
+  "model": "inclusionAI/Ling-flash-2.0",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 60.2,
+  "requested_at": "2026-12-30T15:38:48",
+  "usage": {
+   "prompt_tokens": 18414,
+   "completion_tokens": 2610,
+   "total_tokens": 21024,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 18414
+  },
+  "error": null,
+  "text_chars": 8659,
+  "text_file": "gateB_en_v3_HealthReports_ling_text.txt",
+  "text_bytes": 8714,
+  "text_sha256": "9a590e7643ec194ace5cf8b6eb581946ae1800c1a3c8c2a50f13f473834fce48",
+  "prompt_file": "gateB_en_v3_HealthReports_prompt_ling.txt",
+  "prompt_bytes": 58459,
+  "prompt_sha256": "b7e75865c0d1f924ff45ffe8a028f2df47b7e10f10568937d8238da3d08341c3",
+  "raw_file": "gateB_en_v3_HealthReports_ling_raw.json",
+  "raw_bytes": 9439,
+  "raw_sha256": "e96e9da337b1fbbc90e2e609d4618e84a6f4524c05476b8bddd7c2fd0b9edb84",
+  "text_lines": 86
+ }
+}

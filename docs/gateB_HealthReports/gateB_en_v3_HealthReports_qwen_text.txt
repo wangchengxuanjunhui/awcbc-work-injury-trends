@@ -1,0 +1,34 @@
+
+
+## Answers to four gate questions
+1. **Contribution:** The audit’s contribution is fully supported by the evidence, as it quantifies exact cross-source closures, jurisdictional divergence, and multi-dimensional structural mismatches that a standard trend table would obscure. The authors demonstrate that the two NWISP series capture distinct administrative processes rather than a unified injury incidence signal. This measurement boundary is clearly delineated and reproducible.
+
+2. **Strength vs benchmark:** It is substantially stronger than a plain national endpoint table because it performs jurisdiction-by-jurisdiction reconciliation, exact arithmetic closure of the 75,515 NWISP–KSM difference, convergence testing, and external benchmarking against LFS absence and KSM rates. The main analysis contains the appropriate comparison by aligning the two series, isolating version/definition artifacts, and testing sensitivity to the 2024 breakpoint. This transforms a descriptive summary into a rigorous measurement audit.
+
+3. **Conclusions proportionate:** The conclusions do not exceed the evidence; they explicitly restrict interpretation to compensation acceptance, acknowledge ecological and suppression limits, and avoid causal or incidence claims. Competing explanations (occupational disease aging, definitional shifts, economic cycles, data versioning) are handled transparently, and the LFS divergence is framed as a methodological caution rather than an epidemiological finding. The authors honestly exclude prevention-effect or policy implications.
+
+4. **Scope/format fit:** Health Reports should send this for review; it squarely targets Canadian national/provincial administrative databases, shares methodological audit techniques, and addresses data quality. It meets all hard requirements: main text 3,485 words (≤3,500), structured abstract 244 words with correct headings, 7 keywords, 7 display items, 17 Vancouver references, only four level-one headings, passive voice, "What this paper adds" box, minimal Discussion numbers, zero policy recommendations, and STROBE compliance.
+
+## Upgrade vs the AJIM rejection (is it substantive?)
+Yes, the upgrade is substantive, not merely cosmetic. U1 repositions the manuscript from a descriptive epidemiological report to a Methodological Insights measurement audit, explicitly defining what the counts can and cannot measure. U2 trims display items to 7, reduces references to 17, removes self-citations, and aligns formatting with Health Reports constraints. U3 introduces critical external validation (EV1 LFS absence correlation, EV2 implied FTE checks against KSM rates, EV3 LFS employment denominator) and expands robustness testing to 14 sensitivity scenarios, moving-block bootstrap, and convergence/resampling methods. These additions directly address the methodological depth expected for a Canadian administrative data audit and transform the manuscript’s analytical core.
+
+## Arithmetic and internal consistency check
+All reported numbers are arithmetically correct and internally consistent. Key verifications: 528 = 44 × 12; 396 = 33 × 12; 55 X cells = 21 + 25 + 9; 479,558 → 273,076 = −43.06%; 758 → 970 = +27.97%; 17.842 → 35.521 = +99.09%; 342,714 − 267,199 = 75,515; 71,781 + 2,960 + 774 = 75,515; 143,562 / 71,781 = 2.000; 5,920 / 2,960 = 2.000; 1,046 − 1,042 = 4; 273,076 vs 274,022 = −0.35%; 35.521 vs 38.574 = −7.91%; 123 + 67 = 190 = 89.62% of 212; 560 / 970 = 57.73%; 11,863 / 273,076 = 4.34%; 620 / 970 = 63.92%; 101,179 / 273,076 = 37.05%; 64,281 / 273,076 = 23.54%; 469 / 970 = 48.35%; 85,488 / 273,076 = 31.31%; 4,382.0 → 1,298.6 = −70.37%; 11.96 vs 8.15 = 1.47x; 0.46 vs 0.25 = 1.86x; 5.98 / 8.15 = 0.73; 0.23 / 0.25 = 0.93. Abstract numbers match text and Tables 1–4. Every abstract figure appears in the main text. No arithmetic or internal consistency errors detected.
+
+## Health Reports format and scope check
+The manuscript satisfies all Health Reports hard requirements. Main text is 3,485 words (≤3,500). Abstract is 244 words with Background, Data and methods, Results, Interpretation headings. Keywords: 7. Display items: 4 tables + 3 figures = 7. References: 17 in Vancouver superscript, numbered 1–17 in first-appearance order. Headings: only Introduction, Data and methods, Results, Discussion. Passive voice: 56 constructions, 0 first-person pronouns. "What this paper adds" box present. Discussion contains only three non-citation numbers (12, 40%, 55) and zero policy recommendations. STROBE compliance noted. Double-blind protocol described in Data Availability. Scope aligns with Canadian administrative databases, methodological sharing, and data quality. No formatting disqualifiers.
+
+## Problems (P0 / P1 / P2)
+- **P0:** No P0 remains.
+- **P1:** The "fatality-to-lost-time-claim count ratio" is mathematically sound but conceptually non-standard; despite disclaimers, it may still invite misinterpretation as a risk metric. Rename it to "fatality-to-claim count index" or explicitly label it as a "non-epidemiological administrative ratio" in the Methods (paragraph 4) and Table 1 note to prevent downstream misuse.
+- **P1:** The LFS benchmark uses "days lost per worker for illness or disability" (Table 14-10-0463-01), which conflates work-related and non-work-related absence. The authors acknowledge this but should explicitly state how this conflation biases the correlation downward, reinforcing why administrative claims require industry-specific denominators. Add one sentence to Data and methods (paragraph 6) and the Supplementary Table S4 description to clarify the directional bias.
+- **P2:** The moving-block bootstrap seed (20261226) is reported only in the Table 1 note; move it to the main Data and methods section (paragraph 3) to satisfy reproducibility standards for computational methods.
+- **P2:** The "What is already known" box states jumps were "noted without quantification," but the manuscript itself quantifies them. Update to "noted but not systematically reconciled across jurisdictions" to avoid self-contradiction.
+
+## Verdict
+Accept (before submission) / Minor revision preferred for P1/P2 clarifications. No P0 remains.
+
+## Top 3 fixes
+1. Rename the fatality-to-claim ratio to a non-epidemiological label and add a brief methodological justification to prevent misinterpretation as a risk metric.
+2. Clarify how the LFS illness/disability conflation specifically biases the external benchmark correlation downward, strengthening the methodological insight on denominator limitations.
+3. Move the bootstrap random seed from the table note to the main Data and methods section for full computational reproducibility compliance.

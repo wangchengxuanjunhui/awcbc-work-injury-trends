@@ -1,0 +1,478 @@
+{
+  "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-AWCBC索赔死亡趋势\\Manuscript_en_v4.1_HealthReports.md",
+  "bytes": 37048,
+  "sha256": "5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa",
+  "lines": 194,
+  "abstract_words_without_labels": 238,
+  "abstract_words_with_labels": 244,
+  "main_text_words": 3232,
+  "main_text_words_without_citation_tokens": 3207,
+  "what_this_paper_adds_words": 167,
+  "main_plus_box_words": 3399,
+  "passive_constructions": 53,
+  "discussion_non_year_tokens": [
+    "12",
+    "40%",
+    "55"
+  ],
+  "main_tables": 4,
+  "figures": 3,
+  "references": 17,
+  "health_reports_self_citations": 3,
+  "checks_total": 75,
+  "checks_pass": 75,
+  "checks_fail": 0,
+  "verdict": "PASS",
+  "checks": [
+    {
+      "id": "R41-1",
+      "claim": "EV2 multiples qualified as calculated from unrounded values",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-2",
+      "claim": "KSM rates wording now 'in every jurisdiction with data in 2024'",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-3",
+      "claim": "EV1 Methods: Pearson and Spearman correlations both named",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-4",
+      "claim": "EV1 Results: 2011-2024 claims change stated as KSM-corrected 2024",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-5",
+      "claim": "PE and YT non-comparable contribution reworded as implied residual",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-6",
+      "claim": "Concentration endpoint years stated (1982, 2025)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-7",
+      "claim": "Fatality sigma slope 95% CI added consistent with S3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-8",
+      "claim": "Hanging inactivity-rate variable removed from Methods (absent from manuscript)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-9",
+      "claim": "Four active-voice sentences converted to passive; old sentences gone",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-10",
+      "claim": "Redundancies removed (ratio label repeat, 'two series count different things', cross-ranks, 'were treated as provisional')",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-11",
+      "claim": "v4 core fixes retained (non-epidemiological ratio label, FTE denominator, EV1 boundary)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-12",
+      "claim": "ON slope direction sentence and EV1 windows list retained",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-13",
+      "claim": "return-to-baseline and WTA reconciliation wording retained",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R41-14",
+      "claim": "targeted search wording and LFS boundary retained",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S1",
+      "claim": "Health Reports section order unchanged",
+      "status": "PASS",
+      "detail": "[385, 2342, 3573, 5787, 12158, 26395, 31431, 31825, 32060, 35602]"
+    },
+    {
+      "id": "S2",
+      "claim": "level-1 headings only: no ### or deeper subheadings",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "S3",
+      "claim": "no AJIM label or old section headings",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S4",
+      "claim": "title remains the Health Reports methodological audit",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S5",
+      "claim": "running head present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S5b",
+      "claim": "v4.1 header line present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S6",
+      "claim": "What this paper adds has two boxes with 2-4 bullets each",
+      "status": "PASS",
+      "detail": "known=3 add=4"
+    },
+    {
+      "id": "S7",
+      "claim": "external-validation bullet summarises LFS divergence and implied FTE anomaly",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "A1",
+      "claim": "structured abstract uses Background, Data and methods, Results, Interpretation in order",
+      "status": "PASS",
+      "detail": "[2, 194, 717, 1567]"
+    },
+    {
+      "id": "A2",
+      "claim": "abstract <=245 words without and with labels",
+      "status": "PASS",
+      "detail": "nolab=238, labels=244"
+    },
+    {
+      "id": "A3",
+      "claim": "keywords 3-10",
+      "status": "PASS",
+      "detail": "7: [\"workers' compensation\", 'occupational injuries', 'occupational fatalities', 'surveillance', 'administrative data', 'data quality', 'Canada']"
+    },
+    {
+      "id": "A4",
+      "claim": "abstract names the study design as descriptive ecological analysis",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "A5",
+      "claim": "abstract Data and methods names external Labour Force Survey benchmarks",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "A6",
+      "claim": "every numeric value in the abstract also appears in the main text",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "W1",
+      "claim": "main text + What this paper adds box <=3,400 words (and <=3,500 hard limit)",
+      "status": "PASS",
+      "detail": "main=3232, box=167, total=3399"
+    },
+    {
+      "id": "W2",
+      "claim": "compression strengthened: 3,200 <= main text <= 3,340 words",
+      "status": "PASS",
+      "detail": "3232"
+    },
+    {
+      "id": "W3",
+      "claim": "compression net cut 80-110 words vs v4 (3,325 -> main)",
+      "status": "PASS",
+      "detail": "{'v4_main': 3325, 'v41_main': 3232, 'cut': 93}"
+    },
+    {
+      "id": "V1",
+      "claim": "no first-person pronouns in main text or abstract",
+      "status": "PASS",
+      "detail": "body=[] abs=[]"
+    },
+    {
+      "id": "V2",
+      "claim": "passive voice maintained (>=50 passive constructions)",
+      "status": "PASS",
+      "detail": "passive_constructions=53"
+    },
+    {
+      "id": "D1",
+      "claim": "Discussion reports few numbers (non-year, non-citation numeric tokens <=8)",
+      "status": "PASS",
+      "detail": "['12', '40%', '55']"
+    },
+    {
+      "id": "D2",
+      "claim": "no headline result statistics restated in Discussion",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "D3",
+      "claim": "Discussion gives no policy recommendations",
+      "status": "PASS",
+      "detail": "polic=['policies']"
+    },
+    {
+      "id": "D4",
+      "claim": "Discussion includes competing explanations, limitations, methodological implications",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "D5",
+      "claim": "Discussion notes LFS and KSM benchmark limitations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "N1",
+      "claim": "every numeric token in the main text traces to v4 AJIM, stage-2 results, S2/S3/S4/S5 or U3 results",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "N2",
+      "claim": "key result numbers remain present in v4.1 (text, main tables, or supplementary tables)",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "N3",
+      "claim": "U3 external validation JSON: 39 assertions all PASS",
+      "status": "PASS",
+      "detail": "{'total': 39, 'passed': 39, 'failed': 0}"
+    },
+    {
+      "id": "N4",
+      "claim": "U3 results JSON values match the numbers cited in v4.1 Results",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "N5",
+      "claim": "EV2 implied-FTE ratios 1.47 and 1.86 verified from U3 JSON ratios (unrounded) and S4 rounding intervals",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T1",
+      "claim": "main tables 1-4 match v4 blocks verbatim (only table number/title prefix renumbered)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T2",
+      "claim": "exactly 4 main tables numbered 1-4; total display items = 4 tables + 3 figures = 7 (<=7)",
+      "status": "PASS",
+      "detail": "tables=['1', '2', '3', '4'], figures=0"
+    },
+    {
+      "id": "T3",
+      "claim": "no Table 5 or Table 6 remains in the main document",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T4",
+      "claim": "old Table 2 (sensitivity) remains verbatim in Supplementary Table S2 with prefix renumbered",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T5",
+      "claim": "old Table 5 (convergence) remains verbatim in Supplementary Table S3 with prefix renumbered",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T6",
+      "claim": "Figure legends 1-3 carried over verbatim from v4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T7",
+      "claim": "main tables 1-4 and Figures 1-3 all cited in the text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T8",
+      "claim": "S2/S3/S4/S5 companion pointers synced to v4.1 filename and SHA-256; tables non-empty",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T9",
+      "claim": "S4 and S5 are cited in Results text; no missing supplementary table reference",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T10",
+      "claim": "S1-S5 all cited in main text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R1",
+      "claim": "Vancouver superscript markers used in main text; no bracket numeric citations remain",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R2",
+      "claim": "17 numbered references in Vancouver format, <=50 entries",
+      "status": "PASS",
+      "detail": "17"
+    },
+    {
+      "id": "R3",
+      "claim": "all 17 references cited in main text and first-citation order is 1-17",
+      "status": "PASS",
+      "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]"
+    },
+    {
+      "id": "R4",
+      "claim": "exactly 3 Health Reports self-citations (Christopher 2024, Liu 2026, Antonipillai 2024), all cited",
+      "status": "PASS",
+      "detail": "['12. Christopher G, Biswas A, Lang JJ, Prince SJ. Occupational and sex differences in active commuting among Canadian workers from 2006 to 2016. Health Rep. 2024;35(9):3-15. doi:10.25318/82-003-x202400900001-eng', '13. Liu L, Contreras G, Thompson W. Suicide mortality by occupation and industry in Canada: a population-based study, 2016 to 2023. Health Rep. 2026;37(12):20-39. doi:10.25318/82-003-x202601200002-eng', \"17. Antonipillai V, Ng E, Baumann A, Crea-Arsenio M, Kohen D. Work precarity, employment characteristics and health among Canada's long-term care and seniors' home workers during the COVID-19 pandemic. Health Rep. 2024;35(2):3-16. doi:10.25318/82-003-x202400200001-eng\"]"
+    },
+    {
+      "id": "R5",
+      "claim": "4 AJIM self-citations removed from reference list and text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R6",
+      "claim": "3 out-of-scope Chinese safety-journal references removed; no Chinese characters in references",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R7",
+      "claim": "reference list carries DOIs for journal articles and complete Vancouver fields",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "R8",
+      "claim": "Statistics Canada LFS references 15 and 16 present with DOIs and cited in Methods",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B1",
+      "claim": "no author name/affiliation/email/ORCID/repository URL in main text",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "B2",
+      "claim": "no Chinese characters in main text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B3",
+      "claim": "Data availability statement has no repository URL and points to the separate title page",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C1",
+      "claim": "count-ratio caveat and not-incidence boundary kept in main text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C2",
+      "claim": "descriptive ecological boundary and STROBE citation 14 kept (twice)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C3",
+      "claim": "no full-width Chinese punctuation leftovers",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C4",
+      "claim": "no TODO/TBD placeholders",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C5",
+      "claim": "external benchmark caveats kept in Limitations (LFS not work-injury-specific; KSM 2024 only)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C6",
+      "claim": "external-denominator statement present: LFS counts employed persons, not FTE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "C7",
+      "claim": "no old wording residues from v3/v4 (flat or falling; rates per 100,000 workers are not computed; return to baseline; without quantification; lowered the ON slope)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "F1",
+      "claim": "v1-v4 Health Reports, v4 frozen, v1-v4 AJIM unchanged (SHA-256 frozen)",
+      "status": "PASS",
+      "detail": "{'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v1_HealthReports.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v2_HealthReports.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v3_HealthReports.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v4_HealthReports.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v1_AJIM.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v2_AJIM.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v3_AJIM.md': True, 'C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-AWCBC索赔死亡趋势\\\\Manuscript_en_v4_AJIM.md': True}"
+    },
+    {
+      "id": "F2",
+      "claim": "v4.1 SHA-256 and counts match build meta",
+      "status": "PASS",
+      "detail": "{'sha': '5171907856628aabe9016fcc93ab0c1daf79550e09a6fe0288aff13d17b44daa', 'main': 3232, 'box': 167}"
+    },
+    {
+      "id": "F3",
+      "claim": "v4.1 differs from v4 (revision actually applied), line count 194, tables/figures/refs unchanged",
+      "status": "PASS",
+      "detail": "194"
+    },
+    {
+      "id": "F4",
+      "claim": "S2-S5 hashes match build meta (pointer-only change)",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿== 机械检查：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-AWCBC索赔死亡趋势\Supplementary_Table_S2_HealthReports.md（1983 字）==
+
+结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）

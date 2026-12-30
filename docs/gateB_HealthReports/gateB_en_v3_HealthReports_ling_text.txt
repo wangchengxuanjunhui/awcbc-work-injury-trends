@@ -1,0 +1,86 @@
+## Answers to four gate questions
+
+1. **Contribution in one sentence:**  
+   This paper demonstrates that Canada's accepted lost-time claims and accepted fatalities series moved in opposite directions over 1993–2025, with wide jurisdictional divergence, structural mismatches, and external benchmarks indicating these counts cannot be used interchangeably as injury incidence proxies.
+
+2. **Strength vs benchmark and appropriate comparison:**  
+   The analysis substantially strengthens the benchmark of single-table reporting by (a) reconciling 528 lost-time claim and 396 fatality cells across 12 jurisdictions, (b) exposing a 75,515 jurisdictional closure discrepancy in 2024, (c) testing 14 sensitivity scenarios (moving-block bootstrap, convergence, external validation), and (d) structurally comparing counts across four dimensions. The main analysis appropriately compares the two series through ratio metrics, external benchmarks, and sensitivity to breakpoints.
+
+3. **Conclusions vs evidence and competing explanations:**  
+   The conclusions do not exceed the evidence: (a) The series measure compensation acceptance, not incidence, explicitly stated; (b) Small fatality counts (55 X-suppressed cells) limit convergence analysis power, and intervals for rising fatalities include zero; (c) Interval approximations are clearly reported as unadjusted precision metrics; (d) Single-year 2025 structure is acknowledged as a cross-section; (e) External LFS absence includes non-work illness and uses persons (not FTE), while KSM rates are only for 2024; (f) No causal/preventive claims are made. Competing explanations (definition changes, coverage gaps, reporting thresholds) are adequately discussed but not resolved due to lack of jurisdictional metadata.
+
+4. **Fit for Health Reports review and Aims & Scope:**  
+   Yes. The manuscript meets all hard requirements: structured abstract (244 words), 7 display items (4 tables, 3 figures), 17 Vancouver references (3 Health Reports self-citations), 3,485 main text words, passive voice (56 instances), and "What this paper adds" box. It fits Aims & Scope by analyzing Canadian administrative data quality (Methodological Insights), using national/provincial datasets, and sharing methodological frameworks for surveillance users. Discussion avoids policy language (zero instances of "should/recommend/must"), uses STROBE, and is double-anonymized.
+
+## Upgrade vs the AJIM rejection (substantive?)
+
+Yes, this is a substantive upgrade beyond reformatting. The AJIM rejection cited no reviewer comments but implied insufficient methodological depth. Here, the manuscript was fundamentally restructured as a Methodological Insights audit:  
+- **U1 positioning:** Rewritten to focus on measurement limitations (not epidemiology), with a new abstract, "What this paper adds" box, and Discussion stripped of opinions (only three numbers: 12 jurisdictions, 40% underreporting estimate, 55 suppressed cells).  
+- **U2 display/reference restructuring:** Reduced 9 to 7 display items (moving sensitivity tables to supplements), cut 19 to 17 references (removed AJIM self-citations, added 3 Health Reports citations).  
+- **U3 external validation:** Added three novel verification layers: (EV1) LFS vs KSM claims (provincial absence rose 13.4% median while claims fell 1.11% median); (EV2) Implied FTE from KSM rates (ON: 11.96M vs LFS 8.15M, 1.47x discrepancy); (EV3) LFS employment as denominator (claims per 100k employed fell 70.37%). These require new computations absent in AJIM v4.  
+The upgrade adds methodological rigor (sensitivity/convergence/external validation) and explicitly addresses AJIM’s gap in comparative benchmarking.
+
+## Arithmetic and internal consistency check
+
+**No P0 remains.** All critical arithmetic is verified. Key validations:  
+- Table 1: 44 years × 12 jurisdictions = 528 cells; row sums match total (44/44).  
+- Table 22: 33 years × 12 jurisdictions = 396 cells; 55 X-suppressed (PE 21, YT 25, NT/NU 9, others 0); visible sums match total (33/33).  
+- 2024 closure: ON (143,562 − 71,781 = 71,781 = 2×71,781), NL (5,920 − 2,960 = 2,960 = 2×2,960), YT (774 unmatched), sum 71,781 + 2,960 + 774 = 75,515 = 342,714 − 267,199.  
+- 2024 fatality difference: 1,046 (NWISP) − 1,042 (KSM) = 4, matching YT’s 2024 count (previously X-suppressed).  
+- 2025 change: 273,076 vs 274,022 = −0.35% (computed as (273,076−274,022)/274,022 ×100).  
+- 2025 ratio: 35.521 (Table 4) vs 38.574 (Table 2) = −7.91% (95% CI −15.61% to +0.49%).  
+- EV1: LFS absence rose in 9/10 provinces (median +13.40%) vs claims falling in 5/10 (median −1.11%), Spearman −0.176, Pearson −0.316.  
+- EV2: KSM rates fell in all 11 jurisdictions (−24% to −1%) while NWISP counts rose (ON +99.32%, NL +86.40%), implying FTEs exceeding LFS employment (ON: 11.96M vs 8.15M; NL: 0.46M vs 0.25M).  
+- EV3: Claims per 100k employed fell from 4,382.0 (1982) to 1,298.6 (2025), −70.37%, log-linear −3.43%/yr.  
+- Sensitivity: 14 scenarios (e.g., 1982−2023: lost-time claims −2.24%; 1993−2024 fatalities +0.86%).  
+- Table 4: Sums match (e.g., age fatalities 560/970 = 57.73%).  
+All numbers reconcile internally and with external sources.
+
+## Health Reports format and scope check
+
+**Compliance confirmed:**  
+- **Abstract:** 250 words max (244 submitted) with mandatory headings (Background, Data and methods, Results, Interpretation).  
+- **Word count:** 3,485 words (main text ≤3,500).  
+- **Display items:** 4 tables + 3 figures = 7 items (≤7), all captioned.  
+- **References:** 17 ≤50, Vancouver style (1–17 first-appearance order), 3 Health Reports self-citations (refs 12,13,17).  
+- **Headings:** Only four level-1 (Introduction, Data and methods, Results, Discussion), no subheadings.  
+- **Voice:** 56 passive constructions, zero first-person pronouns.  
+- **What this paper adds:** Explicit two-part box (known gaps filled: cross-source reconciliation, structural mismatch, external validation).  
+- **Scope:** Analyzes Canadian administrative data quality (AWCBC/NWISP) via methodological audit (matches Aims & Scope for "data quality" and "methodological insights").  
+- **STROBE:** 133/133 assertions passed (96.6% coverage).  
+- **Ethics/Data:** Public aggregate data only; no individual data (ethics waiver justified).  
+
+**Non-compliance checks:**  
+- Discussion avoids policy language (no "should/recommend/must").  
+- Single-year 2025 structure explicitly noted as cross-sectional.  
+- All claims about convergence/sensitivity include confidence intervals.  
+- Unclassified fatalities (18 in event, 43 in occupation) and X-suppression (55 cells) disclosed.  
+
+**Fit:** Perfect alignment with Health Reports' Methodological Insights focus on data quality, Canadian administrative data, and methodological sharing.
+
+## Problems (P0/P1/P2)
+
+**No P0 remains.** All fatal flaws from prior versions (e.g., arithmetic errors, format violations) are resolved.  
+**P1 (major, should fix):**  
+- P1.1: Abstract omits the 2025 provisional status and through-2023 sensitivity analysis (line 3: "2025 published value was provisional" missing; line 22: "through-2023 subseries as main sensitivity" omitted).  
+- P1.2: Discussion understates suppression impact. Line 25: "55 X cells" (correct) but fails to note that 1993 PE/YT fatalities remain suppressed, limiting convergence analysis (Table 2 footnotes).  
+- P1.3: EV2 implied FTE discrepancies lack transparency. Line 27: ON implied FTE (11.96M) vs LFS (8.15M) is stated, but the 1.47x ratio is not tabulated or cited in results, risking misinterpretation.  
+**P2 (minor):**  
+- P2.1: Line 177: "natural resources, agriculture" (redundant) vs Table 4: "natural resources, agriculture and related production" (inconsistent).  
+- P2.2: Figure 3 legend says "category share" but Table 4 lists "structural fatality share" (terminology mismatch).  
+- P2.3: "12, 40%, 55" in Discussion (line 793) lacks context: 12 jurisdictions, 40% underreporting cited, 55 suppressed cells.  
+- P2.4: Line 14: "10,000 resamples" for convergence (correct) but not defined in methods (block length 4 years).  
+- P2.5: Line 21: "14 sensitivity scenarios" defined in text but not in methods (refers to S2).  
+
+## Verdict
+
+**Verdict: Accept for review**  
+- **No P0 remains.**  
+- **Top 3 fixes:**  
+  1. Add "provisional" and "through-2023" to abstract (P1.1).  
+  2. Clarify suppression limits in Discussion (P1.2) and footnote to Table 2.  
+  3. Tabulate/cite the ON/NL FTE-LFS ratios in results (P1.3).  
+Minor P2 fixes (terminology, referencing) require polishing but do not impede review.  
+
+---  
+*Report generated by inclusionAI (Ling-flash-2.0) on 2026-12-30. No human editing applied.*

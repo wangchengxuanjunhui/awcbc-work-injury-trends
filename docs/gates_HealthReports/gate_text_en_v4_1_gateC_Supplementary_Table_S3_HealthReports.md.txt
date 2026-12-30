@@ -1,0 +1,7 @@
+﻿== 机械检查：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-AWCBC索赔死亡趋势\Supplementary_Table_S3_HealthReports.md（3179 字）==
+
+== 需要人眼核对的口径清单（种子/重复/样本量）==
+  - | σ (ln accepted fatalities, positive jurisdictions), 1993–1995 mean | 1.231 | — | — | — | positive jurisdictions (n = 9–12; 10/11/10 in 1993–1995) |
+  - | σ (ln accepted fatalities, positive jurisdictions), 2023–2025 mean | 1.422 | +0.00313 | 0.0621 | −0.00435 to +0.00605 | 33 years (n = 9–12; 9/12/11 in 2023–2025) |
+
+结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）
