@@ -253,12 +253,21 @@ for tok in ["Chengxuan", "cumt.edu.cn", "ORCID", "github", "wangchengxuanjunhui"
 ref = api("GET", f"{API}/git/ref/heads/main")
 head_sha = ref["object"]["sha"]
 print("remote head:", head_sha, "| expected:", PREV_HEAD_EXPECTED)
-assert head_sha == PREV_HEAD_EXPECTED, "remote head differs from the recorded AJIM v4 head; stop and inspect"
 commit = api("GET", f"{API}/git/commits/{head_sha}")
 tree_sha = commit["tree"]["sha"]
 tree = api("GET", f"{API}/git/trees/{tree_sha}?recursive=1")
 remote = {e["path"]: e for e in tree["tree"] if e["type"] == "blob"}
 blob_count_before = len(remote)
+
+resume = False
+if head_sha == PREV_HEAD_EXPECTED:
+    resume = False
+elif commit.get("parents", [{}])[0].get("sha") == PREV_HEAD_EXPECTED and \
+        commit.get("message", "").startswith("Sync Health Reports English upgrade package v4.1"):
+    resume = True
+    print("resume mode: the v4.1 sync commit already exists; skipping upload")
+else:
+    raise AssertionError("remote head differs from the recorded AJIM v4 head and is not our sync commit")
 
 # ---------------- upload blobs for new/changed paths ----------------
 tree_entries = []
@@ -266,67 +275,114 @@ uploaded = []
 added = []
 updated = []
 unchanged = []
-for rel, (srcp, b, bsha) in blobs.items():
-    if rel in remote and remote[rel]["sha"] == bsha:
-        unchanged.append(rel)
-        continue
-    resp = api("POST", f"{API}/git/blobs",
-               {"content": base64.b64encode(b).decode("ascii"), "encoding": "base64"})
-    assert resp["sha"] == bsha, (rel, resp["sha"], bsha)
-    tree_entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": bsha})
-    uploaded.append(rel)
-    (updated if rel in remote else added).append(rel)
-
-new_commit = None
-new_sha = head_sha
-if tree_entries:
-    new_tree = api("POST", f"{API}/git/trees", {"base_tree": tree_sha, "tree": tree_entries})
-    now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    new_commit = api("POST", f"{API}/git/commits", {
-        "message": COMMIT_MSG,
-        "tree": new_tree["sha"],
-        "parents": [head_sha],
-        "author": {"name": REPO_OWNER, "email": REPO_OWNER + "@users.noreply.github.com", "date": now},
-        "committer": {"name": REPO_OWNER, "email": REPO_OWNER + "@users.noreply.github.com", "date": now},
-    })
-    new_sha = new_commit["sha"]
-    api("PATCH", f"{API}/git/refs/heads/main", {"sha": new_sha, "force": False})
+if resume:
+    parent_commit = api("GET", f"{API}/git/commits/{PREV_HEAD_EXPECTED}")
+    old_tree = api("GET", f"{API}/git/trees/{parent_commit['tree']['sha']}?recursive=1")
+    old_remote = {e["path"]: e["sha"] for e in old_tree["tree"] if e["type"] == "blob"}
+    blob_count_before = len(old_remote)
+    new_sha = head_sha
+    pending_entries = []
+    for rel, (srcp, b, bsha) in blobs.items():
+        old_sha = old_remote.get(rel)
+        if remote.get(rel, {}).get("sha") == bsha:
+            if old_sha == bsha:
+                unchanged.append(rel)
+            else:
+                uploaded.append(rel)
+                (updated if old_sha is not None else added).append(rel)
+        else:
+            resp = api("POST", f"{API}/git/blobs",
+                       {"content": base64.b64encode(b).decode("ascii"), "encoding": "base64"})
+            assert resp["sha"] == bsha, (rel, resp["sha"], bsha)
+            pending_entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": bsha})
+            uploaded.append(rel)
+            (updated if old_sha is not None else added).append(rel)
+    if pending_entries:
+        new_tree = api("POST", f"{API}/git/trees", {"base_tree": tree_sha, "tree": pending_entries})
+        now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        new_commit = api("POST", f"{API}/git/commits", {
+            "message": COMMIT_MSG + " (follow-up: refresh updated files)",
+            "tree": new_tree["sha"],
+            "parents": [head_sha],
+            "author": {"name": REPO_OWNER, "email": REPO_OWNER + "@users.noreply.github.com", "date": now},
+            "committer": {"name": REPO_OWNER, "email": REPO_OWNER + "@users.noreply.github.com", "date": now},
+        })
+        new_sha = new_commit["sha"]
+        api("PATCH", f"{API}/git/refs/heads/main", {"sha": new_sha, "force": False})
+        for e in pending_entries:
+            remote[e["path"]] = e
+        print("follow-up commit uploaded", len(pending_entries), "changed file(s):", new_sha)
 else:
-    print("nothing to upload")
+    for rel, (srcp, b, bsha) in blobs.items():
+        if rel in remote and remote[rel]["sha"] == bsha:
+            unchanged.append(rel)
+            continue
+        resp = api("POST", f"{API}/git/blobs",
+                   {"content": base64.b64encode(b).decode("ascii"), "encoding": "base64"})
+        assert resp["sha"] == bsha, (rel, resp["sha"], bsha)
+        tree_entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": bsha})
+        uploaded.append(rel)
+        (updated if rel in remote else added).append(rel)
+    new_sha = head_sha
+    if tree_entries:
+        new_tree = api("POST", f"{API}/git/trees", {"base_tree": tree_sha, "tree": tree_entries})
+        now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        new_commit = api("POST", f"{API}/git/commits", {
+            "message": COMMIT_MSG,
+            "tree": new_tree["sha"],
+            "parents": [head_sha],
+            "author": {"name": REPO_OWNER, "email": REPO_OWNER + "@users.noreply.github.com", "date": now},
+            "committer": {"name": REPO_OWNER, "email": REPO_OWNER + "@users.noreply.github.com", "date": now},
+        })
+        new_sha = new_commit["sha"]
+        api("PATCH", f"{API}/git/refs/heads/main", {"sha": new_sha, "force": False})
+    else:
+        print("nothing to upload")
 
-# ---------------- anonymous readback (no token) ----------------
-time.sleep(4)
+# ---------------- anonymous readback (no token): codeload archive channel ----------------
+# raw.githubusercontent.com is unreachable from this host (connection reset) and the
+# anonymous REST quota is shared, so the public codeload archive of main is the
+# byte-exact anonymous readback channel. One anonymous REST call still confirms
+# the public metadata and the head commit.
+time.sleep(3)
 repo_info = api("GET", API, auth=False)
 anon_commit = api("GET", f"{API}/commits/main", auth=False)
 anon_sha = anon_commit["sha"]
-anon_tree = api("GET", f"{API}/git/trees/main?recursive=1", auth=False)
-anon_map = {e["path"]: e["sha"] for e in anon_tree["tree"] if e["type"] == "blob"}
-blob_count = len(anon_map)
+
+zip_url = f"https://codeload.github.com/{REPO_OWNER}/{REPO_NAME}/zip/refs/heads/main?t={int(time.time())}"
+raw_zip = None
+last = None
+for i in range(5):
+    try:
+        req = urllib.request.Request(zip_url, headers={"User-Agent": "dsh-anon"})
+        with urllib.request.urlopen(req, timeout=180) as r:
+            raw_zip = r.read()
+        break
+    except Exception as e:  # noqa: BLE001
+        last = e
+        time.sleep(3 + 2 * i)
+if raw_zip is None:
+    raise last
+import io
+import zipfile
+zf = zipfile.ZipFile(io.BytesIO(raw_zip))
+entries = [n for n in zf.namelist() if not n.endswith("/")]
+root = entries[0].split("/")[0] + "/"
+zip_files = {n[len(root):]: zf.read(n) for n in entries}
+blob_count = len(zip_files)
+print("codeload zip bytes:", len(raw_zip), "| entries:", len(zip_files))
 
 readback = {}
 for srcp, rel in COPY:
     b = srcp.read_bytes()
-    rb = None
-    last = None
-    for i in range(3):
-        try:
-            req = urllib.request.Request(RAWBASE + urllib.parse.quote(rel), headers={"User-Agent": "dsh-anon"})
-            with urllib.request.urlopen(req, timeout=90) as r:
-                rb = r.read()
-            break
-        except Exception as e:  # noqa: BLE001
-            last = e
-            time.sleep(2 + 2 * i)
-    if rb is None:
-        raise last
+    rb = zip_files.get(rel)
     readback[rel] = {
-        "anon_bytes_match": len(rb) == len(b),
-        "anon_sha256_match": sha256_bytes(rb) == sha256_bytes(b),
-        "tree_sha_match": anon_map.get(rel) == git_blob_sha(b),
+        "anon_bytes_match": rb is not None and len(rb) == len(b),
+        "anon_sha256_match": rb is not None and sha256_bytes(rb) == sha256_bytes(b),
+        "tree_sha_match": rb is not None and git_blob_sha(rb) == git_blob_sha(b),
     }
-    time.sleep(0.05)
 
-anon_readme = api("GET", f"{API}/contents/README.md?ref=main", raw=True, auth=False).decode("utf-8")
+anon_readme = zip_files["README.md"].decode("utf-8")
 readme_checks = {
     "mentions_Health_Reports": "Health Reports (Statistics Canada)" in anon_readme,
     "mentions_v4_1_status": "Health Reports English upgrade package v4.1" in anon_readme,
@@ -341,8 +397,7 @@ readme_checks = {
     "no_phone_in_readme": PHONE not in anon_readme,
 }
 
-anon_manu = api("GET", f"{API}/contents/{urllib.parse.quote('manuscript/Manuscript_en_v4.1_HealthReports.md')}?ref=main",
-                raw=True, auth=False).decode("utf-8")
+anon_manu = zip_files["manuscript/Manuscript_en_v4.1_HealthReports.md"].decode("utf-8")
 anon_blind = {tok: (tok not in anon_manu) for tok in
               ["Chengxuan", "cumt.edu.cn", "ORCID", "github", "wangchengxuanjunhui", "16263597", PHONE,
                "China University of Mining", "Xuzhou"]}
@@ -360,7 +415,8 @@ result = {
     "repo_url": f"https://github.com/{REPO_OWNER}/{REPO_NAME}",
     "private": repo_info.get("private"),
     "pushed_at": repo_info.get("pushed_at"),
-    "previous_head": head_sha,
+    "previous_head": PREV_HEAD_EXPECTED,
+    "head_before_followup": head_sha if resume else None,
     "commit_sha": new_sha,
     "commit_message": COMMIT_MSG,
     "repo_blob_count_before": blob_count_before,
@@ -375,6 +431,10 @@ result = {
     "files": sorted(records, key=lambda r: r["path"]),
     "total_bytes": sum(r["bytes"] for r in records),
     "repo_blob_count_after": blob_count,
+    "readback_channel": "codeload zip archive of main (anonymous, no token)",
+    "readback_zip_bytes": len(raw_zip),
+    "readback_zip_sha256": sha256_bytes(raw_zip),
+    "resume_mode": resume,
     "readback": readback,
     "readme_checks": readme_checks,
     "anonymous_blind_manuscript_checks": anon_blind,
@@ -391,7 +451,7 @@ result = {
 out = R4 / "sync_repo_r04_healthreports_v4_1_result.json"
 out.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
 print("OK:", all_ok)
-print("commit:", new_sha, "parents:", head_sha)
+print("commit:", new_sha, "| prior AJIM v4 head:", PREV_HEAD_EXPECTED)
 print("uploaded:", len(uploaded), "added:", len(added), "updated:", len(updated), "unchanged:", len(unchanged),
       "total_bytes:", result["total_bytes"])
 print("repo blobs:", blob_count_before, "->", blob_count)

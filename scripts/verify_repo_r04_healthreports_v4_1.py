@@ -100,7 +100,22 @@ if api_ok and isinstance(meta, dict):
         ck(commit.get("sha") == SYNC_RESULT["commit_sha"], "anonymous head commit == sync commit")
         ck(commit["commit"]["message"].startswith("Sync Health Reports English upgrade package v4.1"),
            "head commit message names the Health Reports v4.1 sync")
-        ck(commit.get("parents", [{}])[0].get("sha") == PREV_HEAD, "head commit parent == previous AJIM v4 head")
+        chain = [commit]
+        ok_chain = commit["commit"]["message"].startswith("Sync Health Reports English upgrade package v4.1")
+        cur = commit
+        while ok_chain and cur.get("parents") and cur["parents"][0]["sha"] != PREV_HEAD and len(chain) < 3:
+            ok_p, parent = api_get(f"/repos/{REPO}/commits/{cur['parents'][0]['sha']}")
+            if not ok_p or not isinstance(parent, dict):
+                ok_chain = False
+                break
+            if not parent["commit"]["message"].startswith("Sync Health Reports English upgrade package v4.1"):
+                ok_chain = False
+                break
+            chain.append(parent)
+            cur = parent
+        reaches_prev = bool(cur.get("parents")) and cur["parents"][0]["sha"] == PREV_HEAD
+        ck(ok_chain and reaches_prev,
+           "sync commit chain (%d commit(s)) descends from the previous AJIM v4 head" % len(chain))
     else:
         api_note += " commit unavailable: %s" % str(commit)[:120]
     ok_tree, tree = api_get(f"/repos/{REPO}/git/trees/main?recursive=1&t={int(time.time())}")
